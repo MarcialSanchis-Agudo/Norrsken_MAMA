@@ -1,6 +1,12 @@
 .venv/
-cache/
-auto/
 .env
 __pycache__/
 *.pyc
+*.part
+
+# Results (auto/) and small API caches (cache/overpass, openmeteo, smhi, jrc, dem, per-country extracts)
+# are committed so the next person does not have to query the free APIs again.
+# Only the big files that can be re-downloaded in minutes stay out (and two are over GitHub's 100 MB limit):
+cache/hydrorivers/HydroRIVERS_v10_eu_shp.zip
+cache/hydrorivers/shp/
+cache/sword/sword_EU_v17c_nodes.parquet
