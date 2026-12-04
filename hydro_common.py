@@ -35,7 +35,8 @@ USER_AGENT = "hydrokinetic-screening-research/0.2 (non-commercial)"
 AUTO_TAG = "auto:"
 
 G, RHO, ETA = 9.81, 1000.0, 0.9
-SNAP_M = 500                  # search radius for the river line
+SNAP_M = 500                  # search radius for the river line (tier 1)
+FAR_SNAP_M = 2000             # tier 2: rivers >= Q_MIN only, flagged (Filip, 2026-12-04)
 Q_MIN = 20.0                  # m3/s; stage A drops smaller rivers, and a river this big is never "a side stream"
 Q_NEED = 5.0 * 1.3            # m2/s unit discharge the criterion implies
 YEARS = (2010, 2024)
@@ -135,28 +136,42 @@ def load_hydrorivers(cc, bbox):
 
 # ---------------------------------------------------------------- step 1: snap to river
 
-def snap_point(p, rivers, sindex, snap_m=SNAP_M, q_keep=Q_MIN):
+def snap_point(p, rivers, sindex, snap_m=SNAP_M, q_keep=Q_MIN, far_m=FAR_SNAP_M):
     """p: shapely Point in EPSG:3035. rivers: GeoDataFrame in EPSG:3035 with HR_FIELDS.
 
-    Rule: among segments within snap_m, a segment is eligible if it drains >= 0.5 x the largest
-    upland area nearby (main stem) OR carries >= q_keep m3/s itself (a real tributary). The nearest
-    eligible segment wins. So a point next to a tiny side stream moves to the main river (Forsmo
-    type), but a plant on a sizeable tributary near a confluence stays on its tributary. Both cases
-    are flagged because only a map can confirm them. Returns None if no line within snap_m.
+    Tier 1 (within snap_m): a segment is eligible if it drains >= 0.5 x the largest upland area
+    nearby (main stem) OR carries >= q_keep m3/s itself (a real tributary). The nearest eligible
+    segment wins. So a point next to a tiny side stream moves to the main river (Forsmo type), but a
+    plant on a sizeable tributary near a confluence stays on its tributary. Both cases are flagged.
+    Tier 2 (Filip, 2026-12-04): if tier 1 finds nothing, or only a stream below q_keep, the nearest
+    river >= q_keep within far_m wins, flagged "far snap". JRC points are powerhouses, often
+    underground with long tailrace tunnels (Stornorrfors: 1.7 km), and HydroRIVERS lines are coarse.
+    far_m=0 switches tier 2 off. Returns None if nothing is found.
     """
-    idx = list(sindex.query(p.buffer(snap_m)))
+    idx = list(sindex.query(p.buffer(max(snap_m, far_m))))
     if not idx:
         return None
-    cand = rivers.iloc[idx].copy()
-    cand["d"] = cand.distance(p)
-    cand = cand[cand.d <= snap_m]
-    if cand.empty:
-        return None
+    allc = rivers.iloc[idx].copy()
+    allc["d"] = allc.distance(p)
+    cand = allc[allc.d <= snap_m]
+    far = allc[(allc.d <= far_m) & (allc.DIS_AV_CMS >= q_keep)]
+    flags = []
+    if cand.empty or cand.DIS_AV_CMS.max() < q_keep:
+        if far.empty:
+            if cand.empty:
+                return None
+        else:
+            seg = far.loc[far.d.idxmin()]
+            near = (f"; nearest line within {snap_m} m carries only {cand.DIS_AV_CMS.max():.1f} m3/s"
+                    if len(cand) else f"; no line within {snap_m} m")
+            flags.append(f"far snap: river {seg.DIS_AV_CMS:.0f} m3/s is {seg.d:.0f} m from the JRC point{near}; "
+                         f"check tailrace")
+            sp = seg.geometry.interpolate(seg.geometry.project(p))
+            return _snap_result(seg, sp, flags)
     umax = cand.UPLAND_SKM.max()
     elig = cand[(cand.UPLAND_SKM >= 0.5 * umax) | (cand.DIS_AV_CMS >= q_keep)]
     seg = elig.loc[elig.d.idxmin()]
     nearest = cand.loc[cand.d.idxmin()]
-    flags = []
     if int(nearest.HYRIV_ID) != int(seg.HYRIV_ID):
         flags.append(f"snap moved past a nearer small stream ({nearest.DIS_AV_CMS:.1f} m3/s at {nearest.d:.0f} m) "
                      f"to {seg.DIS_AV_CMS:.0f} m3/s at {seg.d:.0f} m")
@@ -165,10 +180,14 @@ def snap_point(p, rivers, sindex, snap_m=SNAP_M, q_keep=Q_MIN):
         flags.append(f"near confluence: kept on own river ({seg.DIS_AV_CMS:.0f} m3/s) although a "
                      f"{big.DIS_AV_CMS:.0f} m3/s river is {big.d:.0f} m away")
     sp = seg.geometry.interpolate(seg.geometry.project(p))
+    return _snap_result(seg, sp, flags)
+
+
+def _snap_result(seg, sp, flags):
     return {"hyriv_id": int(seg.HYRIV_ID), "next_down": int(seg.NEXT_DOWN), "snap_dist_m": round(float(seg.d)),
             "upland_km2": float(seg.UPLAND_SKM), "Q_mean_hr": float(seg.DIS_AV_CMS),
             "snap_x": float(sp.x), "snap_y": float(sp.y), "main_riv": int(seg.MAIN_RIV), "dist_dn_km": float(seg.DIST_DN_KM),
-            "snap_flags": "; ".join(flags)}
+            "snap_tier": 2 if any(f.startswith("far snap") for f in flags) else 1, "snap_flags": "; ".join(flags)}
 
 
 def to_lonlat(x, y, crs=CRS_EU):
@@ -319,8 +338,17 @@ def selftest():
     # On the main stem: no flags
     s = snap_point(Point(8000, 20), rv, si)
     assert s["hyriv_id"] == 1 and s["snap_flags"] == "" and s["snap_dist_m"] == 20, s
-    # Nothing within 500 m
+    # Nothing within 2 km -> None; tier 2 off -> None at 1.2 km
     assert snap_point(Point(8000, 3000), rv, si) is None
+    assert snap_point(Point(8000, 1200), rv, si, far_m=0) is None
+    # Tier 2: underground powerhouse 1.2 km from the main river -> far snap, flagged
+    s = snap_point(Point(8000, 1200), rv, si)
+    assert s["hyriv_id"] == 1 and s["snap_tier"] == 2 and s["snap_flags"].startswith("far snap"), s
+    # Tier 2: only the tiny side stream within 500 m (5 m3/s at 0 m), main river 700 m away -> main, flagged
+    from shapely.affinity import translate
+    rv2 = rv.copy(); rv2.loc[1, "geometry"] = translate(rv2.geometry[1], 0, 540)        # side stream at y=600
+    s = snap_point(Point(1000, 650), rv2, rv2.sindex)
+    assert s["hyriv_id"] == 1 and s["snap_tier"] == 2 and "only 5.0 m3/s" in s["snap_flags"], s
     # Exceedance convention
     st = flow_stats(pd.Series(range(1, 366), dtype=float))
     assert st["Q95_exceeded"] < st["Q50"] < st["Q05_exceeded"]

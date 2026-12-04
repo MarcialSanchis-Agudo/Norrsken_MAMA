@@ -2,14 +2,15 @@
 """Stage A of the Europe-wide funnel (block 1, step 1): every JRC plant -> HydroRIVERS -> candidates.
 
 Offline after two downloads (JRC CSV, HydroRIVERS Europe), both cached in cache/.
-  1. Snap every JRC plant of each country to its river (hydro_common.snap_point; rule in its docstring).
+  1. Snap every JRC plant of each country to its river (hydro_common.snap_point; rule in its docstring:
+     500 m, then up to --far-snap-m (2 km) for rivers >= q-min, flagged "far snap").
      All plants are snapped, including small ones, because step 5 needs them as "next plant downstream".
   2. Cheap proxy from HydroRIVERS only:
        Q_mean  = DIS_AV_CMS at the snapped segment (WaterGAP long-term mean, model)
        W_est   = 4.0 * Q_mean**0.5     rough Leopold-Maddock hydraulic-geometry fit, NOT a measurement
        q_proxy = 0.8 * Q_mean / W_est  (0.8*Q_mean as a rough median), m2/s
      Note q_proxy = 0.2*sqrt(Q_mean), so the ranking is a ranking by mean flow. The real width comes in stage B.
-  3. Drop: no river within 500 m, Q_mean < --q-min (20 m3/s), P < --min-mw. Keep the top
+  3. Drop: no river found, Q_mean < --q-min (20 m3/s), P < --min-mw. Keep the top
      --candidates-per-country (40) per country by q_proxy. --include-ids forces plants in (flagged).
 
 Outputs:
@@ -31,7 +32,8 @@ import hydro_common as hc
 W_COEF, W_EXP = 4.0, 0.5
 Q50_OVER_QMEAN = 0.8
 EMPTY_SNAP = {"hyriv_id": None, "next_down": None, "snap_dist_m": None, "upland_km2": None, "Q_mean_hr": None,
-              "snap_x": None, "snap_y": None, "main_riv": None, "dist_dn_km": None, "snap_flags": ""}
+              "snap_x": None, "snap_y": None, "main_riv": None, "dist_dn_km": None, "snap_tier": None,
+              "snap_flags": ""}
 
 
 def proxy(q_mean):
@@ -39,12 +41,12 @@ def proxy(q_mean):
     return w, Q50_OVER_QMEAN * q_mean / w
 
 
-def snap_plants(plants, pts, rivers):
+def snap_plants(plants, pts, rivers, far_m=hc.FAR_SNAP_M):
     """plants: DataFrame (JRC rows); pts: shapely Points in EPSG:3035, same order. Returns DataFrame."""
     si = rivers.sindex
     rows = []
     for (_, r), p in zip(plants.iterrows(), pts):
-        s = hc.snap_point(p, rivers, si)
+        s = hc.snap_point(p, rivers, si, far_m=far_m)
         rows.append(dict(EMPTY_SNAP) if s is None else s)
     out = pd.concat([plants.reset_index(drop=True), pd.DataFrame(rows)], axis=1)
     if len(out):
@@ -62,7 +64,7 @@ def select_candidates(t, n=40, q_min=hc.Q_MIN, min_mw=10.0, include_ids=()):
     reason = pd.Series("", index=t.index)
     reason[t.installed_capacity_MW.fillna(0) < min_mw] = f"P < {min_mw:g} MW"
     reason[(reason == "") & (q < q_min)] = f"Q_mean < {q_min:g} m3/s"
-    reason[t.hyriv_id.isna()] = f"no river within {hc.SNAP_M} m"
+    reason[t.hyriv_id.isna()] = "no river found (tier 1 or 2)"
     t["drop_reason"] = reason
     ok = t[reason == ""].sort_values(["country_code", "q_proxy", "installed_capacity_MW"], ascending=[True, False, False])
     ok["rank_proxy"] = ok.groupby("country_code").cumcount() + 1
@@ -82,10 +84,10 @@ def select_candidates(t, n=40, q_min=hc.Q_MIN, min_mw=10.0, include_ids=()):
 
 CAND_COLS = ["id", "name", "country_code", "installed_capacity_MW", "type", "lat", "lon", "dam_height_m",
              "avg_annual_generation_GWh", "hyriv_id", "next_down", "main_riv", "dist_dn_km", "snap_lat", "snap_lon",
-             "snap_dist_m", "upland_km2", "Q_mean_hr", "W_est_m", "q_proxy", "H_implied_hr_m", "rank_proxy", "snap_flags"]
+             "snap_dist_m", "snap_tier", "upland_km2", "Q_mean_hr", "W_est_m", "q_proxy", "H_implied_hr_m", "rank_proxy", "snap_flags"]
 
 
-def run(countries, min_mw, n, q_min, include_ids):
+def run(countries, min_mw, n, q_min, include_ids, far_m=hc.FAR_SNAP_M):
     import geopandas as gpd
     jrc = hc.load_jrc()
     if countries != ["ALL"]:
@@ -98,7 +100,7 @@ def run(countries, min_mw, n, q_min, include_ids):
         t0 = time.time()
         rivers = hc.load_hydrorivers(cc, hc.country_bbox(plants))
         pts = gpd.GeoSeries(gpd.points_from_xy(plants.lon, plants.lat), crs=4326).to_crs(hc.CRS_EU)
-        parts.append(snap_plants(plants, list(pts), rivers))
+        parts.append(snap_plants(plants, list(pts), rivers, far_m))
         print(f"{cc}: {len(plants)} plants snapped against {len(rivers)} river segments in {time.time() - t0:.0f} s",
               file=sys.stderr)
     allp = select_candidates(pd.concat(parts, ignore_index=True), n, q_min, min_mw, include_ids)
@@ -110,11 +112,11 @@ def run(countries, min_mw, n, q_min, include_ids):
         cand[c] = cand[c].astype("Int64")
     cand.to_csv(hc.CANDIDATES_CSV, index=False)
     counts = {cc: {"plants": int((allp.country_code == cc).sum()), "candidates": int((cand.country == cc).sum()),
-                   "dropped": allp[allp.country_code == cc].drop_reason.str.replace(r"\d+", "N", regex=True)
+                   "dropped": allp[allp.country_code == cc].drop_reason
                    .value_counts().drop("", errors="ignore").to_dict()}
               for cc in sorted(allp.country_code.unique())}
     meta = {"date": time.strftime("%Y-%m-%d"), "countries": countries, "min_mw": min_mw,
-            "candidates_per_country": n, "q_min_m3s": q_min, "include_ids": list(include_ids),
+            "candidates_per_country": n, "q_min_m3s": q_min, "snap_m": hc.SNAP_M, "far_snap_m": far_m, "include_ids": list(include_ids),
             "proxy": f"q_proxy = {Q50_OVER_QMEAN}*Q_mean / ({W_COEF}*Q_mean^{W_EXP}); width is a rough Leopold-Maddock fit",
             "sources": {"plants": hc.JRC_URL, "rivers": hc.HYDRORIVERS_URL}, "counts": counts}
     (hc.AUTO / "candidates_meta.json").write_text(json.dumps(meta, indent=1))
@@ -122,10 +124,11 @@ def run(countries, min_mw, n, q_min, include_ids):
     with pd.option_context("display.max_colwidth", 45, "display.width", 200):
         print(cand[show].assign(name=cand.name.str[:22]).groupby("country").head(10).to_string(index=False))
     for cc, c in counts.items():
-        print(f"{cc}: {c['plants']} plants -> {c['candidates']} candidates; dropped {c['dropped']}")
+        print(f"{cc}: {c['plants']} plants -> {c['candidates']} candidates "
+              f"({int((cand[cand.country == cc].snap_tier == 2).sum())} by far snap); dropped {c['dropped']}")
     missing = [i for i in include_ids if i not in set(cand.id)]
     if missing:
-        print(f"WARNING --include-ids not added (no river within {hc.SNAP_M} m or not in these countries): {missing}",
+        print(f"WARNING --include-ids not added (no river found or not in these countries): {missing}",
               file=sys.stderr)
     return cand
 
@@ -175,12 +178,14 @@ def main():
     ap.add_argument("--min-mw", type=float, default=10.0)
     ap.add_argument("--candidates-per-country", type=int, default=40)
     ap.add_argument("--q-min", type=float, default=hc.Q_MIN)
+    ap.add_argument("--far-snap-m", type=float, default=hc.FAR_SNAP_M,
+                    help="tier-2 snap radius for rivers >= q-min, flagged; 0 = off")
     ap.add_argument("--include-ids", nargs="*", default=[], help="force these plants into candidates (flagged)")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
     if a.selftest:
         return selftest()
-    run([c.upper() for c in a.countries], a.min_mw, a.candidates_per_country, a.q_min, a.include_ids)
+    run([c.upper() for c in a.countries], a.min_mw, a.candidates_per_country, a.q_min, a.include_ids, a.far_snap_m)
 
 
 if __name__ == "__main__":
