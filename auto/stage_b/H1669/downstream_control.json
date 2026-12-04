@@ -1,0 +1,18 @@
+{
+ "id": "H1669",
+ "type": "free",
+ "level_m": null,
+ "source": "auto: no hydro plant within 15 km downstream and no reservoir polygon on the reach (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32633)",
+ "level_note": "DEM water level: task 4. Legal dämningsgräns/sänkningsgräns: not scriptable; 05_agent_enrich.py",
+ "next_plants_downstream": [],
+ "reservoir_fraction": 0.0,
+ "lake_fraction": 0.0,
+ "osm_hydro_features_near_line": 0,
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam)",
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "flags": [
+  "other JRC entries at the same site (within 1000 m): ['H805']",
+  "outlet not verified (snapped plant point)"
+ ]
+}

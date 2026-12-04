@@ -1,0 +1,118 @@
+{
+ "id": "H517",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "HydroRIVERS line (coarse, ~15 arc-seconds)",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   12.272606,
+   58.277083
+  ],
+  [
+   12.26875,
+   58.277083
+  ],
+  [
+   12.264583,
+   58.272917
+  ],
+  [
+   12.260417,
+   58.272917
+  ],
+  [
+   12.260379,
+   58.272879
+  ]
+ ],
+ "width_median_m": 100.0,
+ "n_osm": 6,
+ "n_sword": 0,
+ "n_sword_nodes_near": 10,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 67.9,
+   "osm_sd_m": 3.4,
+   "sword": {
+    "width": 41.7,
+    "sd": 73.7,
+    "source": "SWORD v17c node 24480100090095: SWOT width median, 160 obs",
+    "lakeflag": 0,
+    "dist_m": 106
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 115.0,
+   "osm_sd_m": 46.5,
+   "sword": {
+    "width": 261.2,
+    "sd": 137.9,
+    "source": "SWORD v17c node 24480100090085: SWOT width median, 152 obs",
+    "lakeflag": 0,
+    "dist_m": 260
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 138.4,
+   "osm_sd_m": 60.4,
+   "sword": {
+    "width": 89.5,
+    "sd": 71.0,
+    "source": "SWORD v17c node 24480100090075: SWOT width median, 159 obs",
+    "lakeflag": 0,
+    "dist_m": 136
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": 59.1,
+   "osm_sd_m": 7.4,
+   "sword": {
+    "width": 54.3,
+    "sd": 89.7,
+    "source": "SWORD v17c node 24480100090065: SWOT width median, 163 obs",
+    "lakeflag": 0,
+    "dist_m": 43
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": 95.3,
+   "osm_sd_m": 8.3,
+   "sword": {
+    "width": 97.5,
+    "sd": 104.1,
+    "source": "SWORD v17c node 24480100090055: SWOT width median, 148 obs",
+    "lakeflag": 0,
+    "dist_m": 59
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": 104.7,
+   "osm_sd_m": 5.2,
+   "sword": {
+    "width": 111.0,
+    "sd": 72.4,
+    "source": "SWORD v17c node 24480100090045: SWOT width median, 135 obs",
+    "lakeflag": 0,
+    "dist_m": 129
+   },
+   "used": "osm"
+  }
+ ],
+ "flags": [
+  "OSM centreline gives only 118 m below the outlet: reach follows HydroRIVERS",
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace"
+ ]
+}

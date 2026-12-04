@@ -1,0 +1,79 @@
+{
+ "id": "H940",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "HydroRIVERS line (coarse, ~15 arc-seconds)",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   17.432495,
+   60.565829
+  ],
+  [
+   17.435417,
+   60.56875
+  ],
+  [
+   17.435417,
+   60.572917
+  ],
+  [
+   17.43681,
+   60.574311
+  ]
+ ],
+ "width_median_m": 103.5,
+ "n_osm": 1,
+ "n_sword": 0,
+ "n_sword_nodes_near": 6,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 103.5,
+   "osm_sd_m": 13.8,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  }
+ ],
+ "flags": [
+  "OSM centreline gives only 335 m below the outlet: reach follows HydroRIVERS",
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace",
+  "5 of 6 stations without a width"
+ ]
+}

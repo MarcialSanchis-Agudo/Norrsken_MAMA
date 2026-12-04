@@ -1,0 +1,7 @@
+s_m,width_m,width_sd_m,source
+0,36.2,10.8,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/573184717), starting 260 m from the JRC plant point; local UTM EPSG:32634; pool level unknown"
+200,43.6,5.4,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/573184717), starting 260 m from the JRC plant point; local UTM EPSG:32634; pool level unknown"
+400,42.1,11.1,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/573184717), starting 260 m from the JRC plant point; local UTM EPSG:32634; pool level unknown"
+600,62.2,6.6,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/573184717), starting 260 m from the JRC plant point; local UTM EPSG:32634; pool level unknown"
+800,104.7,117.3,"auto: SWORD v17c node 24434001290071: SWOT width median, 54 obs, 36 m from station"
+1000,100.7,123.1,"auto: SWORD v17c node 24434001290061: SWOT width median, 43 obs, 13 m from station"

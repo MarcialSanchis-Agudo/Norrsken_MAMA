@@ -1,0 +1,109 @@
+{
+ "id": "H202",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/1025577693), starting 34 m from the JRC plant point",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   16.070789,
+   63.146524
+  ],
+  [
+   16.083271,
+   63.144877
+  ],
+  [
+   16.090047,
+   63.144459
+  ]
+ ],
+ "width_median_m": 36.1,
+ "n_osm": 0,
+ "n_sword": 6,
+ "n_sword_nodes_near": 11,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 160.8,
+    "sd": 100.0,
+    "source": "SWORD v17c node 24450200210441: SWOT width median, 57 obs",
+    "lakeflag": 0,
+    "dist_m": 89
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 32.8,
+    "sd": 126.1,
+    "source": "SWORD v17c node 24450200210431: SWOT width median, 40 obs",
+    "lakeflag": 0,
+    "dist_m": 105
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 39.4,
+    "sd": 51.4,
+    "source": "SWORD v17c node 24450200210421: SWOT width median, 38 obs",
+    "lakeflag": 0,
+    "dist_m": 143
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 48.2,
+    "sd": 56.5,
+    "source": "SWORD v17c node 24450200210411: SWOT width median, 40 obs",
+    "lakeflag": 0,
+    "dist_m": 156
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 26.7,
+    "sd": 40.7,
+    "source": "SWORD v17c node 24450200210391: SWOT width median, 68 obs",
+    "lakeflag": 0,
+    "dist_m": 122
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 27.3,
+    "sd": 34.4,
+    "source": "SWORD v17c node 24450200210381: SWOT width median, 71 obs",
+    "lakeflag": 0,
+    "dist_m": 95
+   },
+   "used": "sword"
+  }
+ ],
+ "flags": [
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace"
+ ]
+}

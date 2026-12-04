@@ -13,6 +13,7 @@
  "outlet_source": "auto: snapped plant point (HydroRIVERS)",
  "flags": [
   "river reaches the sea or a sink 1.9 km downstream: that level controls the tailwater",
+  "OSM features named like this plant ignored as 'next plant': ['Bergeforsens Kraftverk']",
   "outlet not verified (snapped plant point)"
  ]
 }

@@ -1,0 +1,7 @@
+s_m,width_m,width_sd_m,source
+0,80.6,18.2,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32634; pool level unknown"
+200,20.4,58.7,"auto: SWORD v17c node 24434001260014: SWOT width median, 42 obs, 269 m from station"
+400,2.1,0.1,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32634; pool level unknown"
+600,,,
+800,,,
+1000,,,

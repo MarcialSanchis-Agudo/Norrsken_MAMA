@@ -1,0 +1,51 @@
+{
+ "id": "H320",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 18.1,
+  "head_source": "auto: DEM water-surface step 250.0 -> 231.9 m between -2000 and -100 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 18.1,
+  "head_implied_m": 25.1,
+  "dam_height_m": 27.0,
+  "headwater_level_m": 250.0,
+  "tailwater_level_m": 231.9
+ },
+ "Q_max_m3s": {
+  "value": 969.9,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 155 MW, H 18.1 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 231.92,
+  "kind": "derived",
+  "source": "auto: Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; level on the acquisition days (2011-2015), not low water; +-2 m",
+  "used": "dem",
+  "dem_level_m": 231.92,
+  "sword": null,
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (HydroRIVERS line)",
+ "reach_drop_m": 2.5,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.002497,
+   "gsd": 2.5,
+   "kind": "derived",
+   "source": "auto: water-surface drop 2.50 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (HydroRIVERS line); water-surface slope used as bed slope; an end of the reach has no WBM water pixel (lowest DEM ground used): gsd widened to 2.5"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 63.248735,
+  "lon": 15.247099,
+  "verified": false,
+  "s_below_plant_m": -100.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "head step uses the valley floor, not WBM water pixels, at one end",
+  "100% of the stations within 3 km of the plant have no WBM water pixel within 600 m: profile there is the valley floor",
+  "level at the reach start is the lowest DEM ground near the line, not a WBM water pixel"
+ ]
+}

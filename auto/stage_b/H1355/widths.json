@@ -1,0 +1,119 @@
+{
+ "id": "H1355",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   16.476373,
+   60.175417
+  ],
+  [
+   16.479864,
+   60.17524
+  ],
+  [
+   16.484191,
+   60.175021
+  ],
+  [
+   16.493397,
+   60.175886
+  ],
+  [
+   16.494147,
+   60.175753
+  ]
+ ],
+ "width_median_m": 625.1,
+ "n_osm": 6,
+ "n_sword": 0,
+ "n_sword_nodes_near": 11,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 61.4,
+   "osm_sd_m": 17.9,
+   "sword": {
+    "width": 275.5,
+    "sd": 151.2,
+    "source": "SWORD v17c node 24460000240014: SWOT width median, 168 obs",
+    "lakeflag": 0,
+    "dist_m": 140
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 221.2,
+   "osm_sd_m": 17.5,
+   "sword": {
+    "width": 210.0,
+    "sd": 24.7,
+    "source": "SWORD v17c node 24460000230183: GRWL width (Landsat, near mean discharge)",
+    "lakeflag": 1,
+    "dist_m": 119
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 273.8,
+   "osm_sd_m": 25.8,
+   "sword": {
+    "width": 379.0,
+    "sd": 167.3,
+    "source": "SWORD v17c node 24460000230173: GRWL width (Landsat, near mean discharge)",
+    "lakeflag": 1,
+    "dist_m": 119
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": 1716.3,
+   "osm_sd_m": 85.8,
+   "sword": {
+    "width": 752.5,
+    "sd": 100.3,
+    "source": "SWORD v17c node 24460000230163: GRWL width (Landsat, near mean discharge)",
+    "lakeflag": 1,
+    "dist_m": 69
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": 1693.3,
+   "osm_sd_m": 84.7,
+   "sword": {
+    "width": 1336.0,
+    "sd": 317.5,
+    "source": "SWORD v17c node 24460000230153: GRWL width (Landsat, near mean discharge)",
+    "lakeflag": 1,
+    "dist_m": 111
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": 976.5,
+   "osm_sd_m": 48.8,
+   "sword": {
+    "width": 1336.0,
+    "sd": 317.5,
+    "source": "SWORD v17c node 24460000230153: GRWL width (Landsat, near mean discharge)",
+    "lakeflag": 1,
+    "dist_m": 213
+   },
+   "used": "osm"
+  }
+ ],
+ "flags": [
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace",
+  "width > 800 m at s = [600, 800, 1000]: transect crossed a lake or reservoir basin",
+  "SWORD marks part of the reach as lake"
+ ]
+}

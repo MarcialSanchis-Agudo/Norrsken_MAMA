@@ -1,0 +1,161 @@
+{
+ "id": "H68",
+ "utm_epsg": 32634,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/573184717), starting 260 m from the JRC plant point",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   19.793179,
+   66.956314
+  ],
+  [
+   19.792447,
+   66.956318
+  ],
+  [
+   19.791723,
+   66.956307
+  ],
+  [
+   19.790821,
+   66.955798
+  ],
+  [
+   19.790154,
+   66.955206
+  ],
+  [
+   19.788528,
+   66.953608
+  ],
+  [
+   19.78817,
+   66.952749
+  ],
+  [
+   19.787292,
+   66.952099
+  ],
+  [
+   19.785894,
+   66.951845
+  ],
+  [
+   19.783849,
+   66.951714
+  ],
+  [
+   19.783259,
+   66.951584
+  ],
+  [
+   19.782885,
+   66.951214
+  ],
+  [
+   19.782788,
+   66.950915
+  ],
+  [
+   19.782235,
+   66.950622
+  ],
+  [
+   19.781308,
+   66.949845
+  ],
+  [
+   19.781006,
+   66.949679
+  ]
+ ],
+ "width_median_m": 52.9,
+ "n_osm": 4,
+ "n_sword": 2,
+ "n_sword_nodes_near": 10,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 36.2,
+   "osm_sd_m": 10.8,
+   "sword": {
+    "width": 31.0,
+    "sd": 52.7,
+    "source": "SWORD v17c node 24434001290111: SWOT width median, 45 obs",
+    "lakeflag": 0,
+    "dist_m": 73
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 43.6,
+   "osm_sd_m": 5.4,
+   "sword": {
+    "width": 45.3,
+    "sd": 56.4,
+    "source": "SWORD v17c node 24434001290101: SWOT width median, 49 obs",
+    "lakeflag": 0,
+    "dist_m": 43
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 42.1,
+   "osm_sd_m": 11.1,
+   "sword": {
+    "width": 55.2,
+    "sd": 68.5,
+    "source": "SWORD v17c node 24434001290091: SWOT width median, 56 obs",
+    "lakeflag": 0,
+    "dist_m": 33
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": 62.2,
+   "osm_sd_m": 6.6,
+   "sword": {
+    "width": 69.7,
+    "sd": 59.0,
+    "source": "SWORD v17c node 24434001290081: SWOT width median, 46 obs",
+    "lakeflag": 0,
+    "dist_m": 31
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 104.7,
+    "sd": 117.3,
+    "source": "SWORD v17c node 24434001290071: SWOT width median, 54 obs",
+    "lakeflag": 0,
+    "dist_m": 36
+   },
+   "used": "sword"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": {
+    "width": 100.7,
+    "sd": 123.1,
+    "source": "SWORD v17c node 24434001290061: SWOT width median, 43 obs",
+    "lakeflag": 0,
+    "dist_m": 13
+   },
+   "used": "sword"
+  }
+ ],
+ "flags": [
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace"
+ ]
+}

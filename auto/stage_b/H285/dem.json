@@ -1,0 +1,58 @@
+{
+ "id": "H285",
+ "utm_epsg": 32634,
+ "plant": {
+  "head_m": 40.0,
+  "head_source": "auto: DEM water-surface step 204.5 -> 164.5 m between +300 and +400 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32634; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 40.0,
+  "head_implied_m": 39.1,
+  "dam_height_m": 35.0,
+  "headwater_level_m": 204.5,
+  "tailwater_level_m": 164.5
+ },
+ "Q_max_m3s": {
+  "value": 495.5,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 175 MW, H 40.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 179.93,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24434001230044 (87 m from the reach start): 10th percentile of 30 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 176.97,
+  "sword": {
+   "node_id": 24434001230044,
+   "dist_m": 87.0,
+   "wse_obs_p10": 179.93,
+   "wse_obs_p50": 188.72,
+   "n_obs": 30,
+   "wse_prior_m": 178.15
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 12.47,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.0002,
+   "gsd": 3.0,
+   "kind": "assumption",
+   "source": "auto: assumption 2e-4 (DEM drop 12.5 m over the reach includes the plant's step)"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 66.80625,
+  "lon": 19.896475,
+  "verified": false,
+  "s_below_plant_m": 400.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "level at the reach start is the lowest DEM ground near the line, not a WBM water pixel",
+  "the reach falls 12.5 m in 1 km: it starts above the tailwater (outlet not verified); see suggested_outlet, +400 m along the river from the plant",
+  "SWORD median level 188.7 m and DEM level 177.0 m differ by more than 3 m"
+ ]
+}

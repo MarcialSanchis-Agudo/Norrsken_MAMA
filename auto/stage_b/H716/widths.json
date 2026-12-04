@@ -34,48 +34,84 @@
  "width_median_m": 142.9,
  "n_osm": 6,
  "n_sword": 0,
- "n_sword_nodes_near": 0,
+ "n_sword_nodes_near": 11,
  "stations": [
   {
    "s_m": 0,
    "osm_width_m": 217.2,
    "osm_sd_m": 10.9,
-   "sword": null,
+   "sword": {
+    "width": 255.4,
+    "sd": 171.4,
+    "source": "SWORD v17c node 24440100020505: SWOT width median, 69 obs",
+    "lakeflag": 0,
+    "dist_m": 76
+   },
    "used": "osm"
   },
   {
    "s_m": 200,
    "osm_width_m": 172.5,
    "osm_sd_m": 94.0,
-   "sword": null,
+   "sword": {
+    "width": 280.3,
+    "sd": 189.0,
+    "source": "SWORD v17c node 24440100020495: SWOT width median, 95 obs",
+    "lakeflag": 0,
+    "dist_m": 72
+   },
    "used": "osm"
   },
   {
    "s_m": 400,
    "osm_width_m": 91.1,
    "osm_sd_m": 4.6,
-   "sword": null,
+   "sword": {
+    "width": 356.8,
+    "sd": 305.3,
+    "source": "SWORD v17c node 24440100020485: SWOT width median, 101 obs",
+    "lakeflag": 0,
+    "dist_m": 94
+   },
    "used": "osm"
   },
   {
    "s_m": 600,
    "osm_width_m": 103.2,
    "osm_sd_m": 5.2,
-   "sword": null,
+   "sword": {
+    "width": 279.2,
+    "sd": 320.7,
+    "source": "SWORD v17c node 24440100020475: SWOT width median, 110 obs",
+    "lakeflag": 0,
+    "dist_m": 74
+   },
    "used": "osm"
   },
   {
    "s_m": 800,
    "osm_width_m": 161.9,
    "osm_sd_m": 8.1,
-   "sword": null,
+   "sword": {
+    "width": 262.2,
+    "sd": 155.6,
+    "source": "SWORD v17c node 24440100020465: SWOT width median, 129 obs",
+    "lakeflag": 0,
+    "dist_m": 37
+   },
    "used": "osm"
   },
   {
    "s_m": 1000,
    "osm_width_m": 124.0,
    "osm_sd_m": 6.2,
-   "sword": null,
+   "sword": {
+    "width": 277.5,
+    "sd": 216.0,
+    "source": "SWORD v17c node 24440100020455: SWOT width median, 126 obs",
+    "lakeflag": 0,
+    "dist_m": 46
+   },
    "used": "osm"
   }
  ],

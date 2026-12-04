@@ -38,52 +38,89 @@
  "width_median_m": 74.8,
  "n_osm": 6,
  "n_sword": 0,
- "n_sword_nodes_near": 0,
+ "n_sword_nodes_near": 10,
  "stations": [
   {
    "s_m": 0,
    "osm_width_m": 92.1,
    "osm_sd_m": 5.2,
-   "sword": null,
+   "sword": {
+    "width": 41.1,
+    "sd": 99.1,
+    "source": "SWORD v17c node 24440300010351: SWOT width median, 88 obs",
+    "lakeflag": 0,
+    "dist_m": 78
+   },
    "used": "osm"
   },
   {
    "s_m": 200,
    "osm_width_m": 92.3,
    "osm_sd_m": 9.9,
-   "sword": null,
+   "sword": {
+    "width": 31.4,
+    "sd": 82.5,
+    "source": "SWORD v17c node 24440300010341: SWOT width median, 100 obs",
+    "lakeflag": 0,
+    "dist_m": 85
+   },
    "used": "osm"
   },
   {
    "s_m": 400,
    "osm_width_m": 75.8,
    "osm_sd_m": 7.4,
-   "sword": null,
+   "sword": {
+    "width": 35.4,
+    "sd": 102.9,
+    "source": "SWORD v17c node 24440300010331: SWOT width median, 88 obs",
+    "lakeflag": 0,
+    "dist_m": 80
+   },
    "used": "osm"
   },
   {
    "s_m": 600,
    "osm_width_m": 64.2,
    "osm_sd_m": 3.2,
-   "sword": null,
+   "sword": {
+    "width": 55.2,
+    "sd": 80.7,
+    "source": "SWORD v17c node 24440300010321: SWOT width median, 98 obs",
+    "lakeflag": 0,
+    "dist_m": 39
+   },
    "used": "osm"
   },
   {
    "s_m": 800,
    "osm_width_m": 73.7,
    "osm_sd_m": 3.7,
-   "sword": null,
+   "sword": {
+    "width": 92.5,
+    "sd": 88.7,
+    "source": "SWORD v17c node 24440300010311: SWOT width median, 98 obs",
+    "lakeflag": 0,
+    "dist_m": 41
+   },
    "used": "osm"
   },
   {
    "s_m": 1000,
    "osm_width_m": 50.6,
    "osm_sd_m": 2.5,
-   "sword": null,
+   "sword": {
+    "width": 170.0,
+    "sd": 119.8,
+    "source": "SWORD v17c node 24440300010301: SWOT width median, 97 obs",
+    "lakeflag": 0,
+    "dist_m": 23
+   },
    "used": "osm"
   }
  ],
  "flags": [
-  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace"
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace",
+  "OSM and SWORD widths disagree (median ratio 2.14)"
  ]
 }

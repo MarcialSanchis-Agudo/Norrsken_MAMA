@@ -1,0 +1,57 @@
+{
+ "id": "H517",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 29.0,
+  "head_source": "auto: DEM water-surface step 38.0 -> 9.0 m between -500 and -400 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 29.0,
+  "head_implied_m": 3.0,
+  "dam_height_m": 20.0,
+  "headwater_level_m": 38.0,
+  "tailwater_level_m": 9.0
+ },
+ "Q_max_m3s": {
+  "value": 406.2,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 104 MW, H 29.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 7.73,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24480100090095 (106 m from the reach start): 10th percentile of 160 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 9.0,
+  "sword": {
+   "node_id": 24480100090095,
+   "dist_m": 106.0,
+   "wse_obs_p10": 7.73,
+   "wse_obs_p50": 15.64,
+   "n_obs": 160,
+   "wse_prior_m": 14.67
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (HydroRIVERS line)",
+ "reach_drop_m": 1.0,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.001,
+   "gsd": 1.65,
+   "kind": "derived",
+   "source": "auto: water-surface drop 1.00 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (HydroRIVERS line); water-surface slope used as bed slope; gsd from +-0.5 m on the drop"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 58.280116,
+  "lon": 12.275949,
+  "verified": false,
+  "s_below_plant_m": -400.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "DEM step 29.0 m and H_implied 3.0 m differ by more than 2x",
+  "SWORD median level 15.6 m and DEM level 9.0 m differ by more than 3 m"
+ ]
+}

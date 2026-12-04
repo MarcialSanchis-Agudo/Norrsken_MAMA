@@ -1,0 +1,38 @@
+{
+ "id": "H27",
+ "type": "reservoir",
+ "level_m": null,
+ "source": "auto: next hydro plant downstream: Ligga kraftverk (OpenStreetMap) 10.05 km along the river (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32634)",
+ "level_note": "DEM water level: task 4. Legal dämningsgräns/sänkningsgräns: not scriptable; 05_agent_enrich.py",
+ "next_plants_downstream": [
+  {
+   "id": "osm:way/1136837474",
+   "name": "Ligga kraftverk",
+   "source": "OpenStreetMap",
+   "dist_km": 10.05
+  },
+  {
+   "id": "H285",
+   "name": "Ligga Ligga G3 - Ligga Hydroelectric Pow",
+   "source": "JRC H285, 175 MW",
+   "dist_km": 10.13
+  },
+  {
+   "id": "osm:node/1725590819",
+   "name": "Ligga",
+   "source": "OpenStreetMap",
+   "dist_km": 10.74
+  }
+ ],
+ "reservoir_fraction": 0.054,
+ "lake_fraction": 0.0,
+ "osm_hydro_features_near_line": 8,
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam); downstream_control is reservoir",
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "flags": [
+  "backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the DEM level)",
+  "OSM features named like this plant ignored as 'next plant': ['Harsprångets kraftverk']",
+  "outlet not verified (snapped plant point)"
+ ]
+}

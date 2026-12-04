@@ -13,7 +13,7 @@
  "outlet_source": "auto: snapped plant point (HydroRIVERS)",
  "flags": [
   "river reaches the sea or a sink 8.2 km downstream: that level controls the tailwater",
-  "other JRC entries at the same site (within 300 m): ['H450']",
+  "other JRC entries at the same site (within 1000 m): ['H450']",
   "outlet not verified (snapped plant point)"
  ]
 }

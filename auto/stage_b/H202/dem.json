@@ -1,0 +1,58 @@
+{
+ "id": "H202",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 53.0,
+  "head_source": "auto: DEM water-surface step 199.0 -> 146.0 m between -500 and +1200 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 53.0,
+  "head_implied_m": 48.8,
+  "dam_height_m": 20.0,
+  "headwater_level_m": 199.0,
+  "tailwater_level_m": 146.0
+ },
+ "Q_max_m3s": {
+  "value": 534.3,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 250 MW, H 53.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 204.01,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24450200210441 (89 m from the reach start): 10th percentile of 57 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 203.0,
+  "sword": {
+   "node_id": 24450200210441,
+   "dist_m": 89.0,
+   "wse_obs_p10": 204.01,
+   "wse_obs_p50": 204.58,
+   "n_obs": 57,
+   "wse_prior_m": 195.1
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 47.0,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.0002,
+   "gsd": 3.0,
+   "kind": "assumption",
+   "source": "auto: assumption 2e-4 (DEM drop 47.0 m over the reach includes the plant's step)"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 63.143751,
+  "lon": 16.096724,
+  "verified": false,
+  "s_below_plant_m": 1200.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "DEM step 53.0 m and JRC dam_height_m 20.0 m differ by more than 2x",
+  "head step uses the valley floor, not WBM water pixels, at one end",
+  "the reach falls 47.0 m in 1 km: it starts above the tailwater (outlet not verified); see suggested_outlet, +1200 m along the river from the plant"
+ ]
+}

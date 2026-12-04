@@ -1,14 +1,14 @@
-[SE 1/40] H305: FAILED TypeError: One of the Geometry inputs is of incorrect geometry type.
+[SE 1/40] H305 free
 [SE 2/40] H517 free
 [SE 3/40] H1064 reservoir
 [SE 4/40] H716 free
-[SE 5/40] H706 reservoir
+[SE 5/40] H706 free
 [SE 6/40] H1287 reservoir
 [SE 7/40] H48 free
 [SE 8/40] H275 free
 [SE 9/40] H307 free
 [SE 10/40] H577 reservoir
-[SE 11/40] H360: FAILED TypeError: One of the Geometry inputs is of incorrect geometry type.
+[SE 11/40] H360 free
 [SE 12/40] H388 reservoir
 [SE 13/40] H628 reservoir
 [SE 14/40] H594 free
@@ -20,3 +20,64 @@
 [SE 20/40] H940 free
 [SE 21/40] H1355 free
 [SE 22/40] H326 reservoir
+[SE 23/40] H385 free
+[SE 24/40] H1034 reservoir
+[SE 25/40] H901 free
+[SE 26/40] H1526 reservoir
+[SE 27/40] H71 free
+[SE 28/40] H285 reservoir
+[SE 29/40] H27 reservoir
+[SE 30/40] H68 reservoir
+[SE 31/40] H805 free
+[SE 32/40] H1669 free
+[SE 33/40] H839 free
+[SE 34/40] H234 reservoir
+[SE 35/40] H502 free
+[SE 36/40] H1351 free
+[SE 37/40] H938 free
+[SE 38/40] H127 free
+[SE 39/40] H530 free
+[SE 40/40] H361 free
+   id               name      type               next  dist_km  res_frac  lake_frac                                                                                      flags
+ H305 Hojum Hojum Hydroe      free                         NaN     0.000      0.000 other JRC entries at the same site (within 1000 m): ['H517']; OSM features named like this
+ H517 Olidan Olidan Hydr      free                         NaN     0.000      0.000 OSM features named like this plant ignored as 'next plant': ['Olidans kraftverk']; outlet 
+H1064             Vargön reservoir osm:node/269679482    11.58     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H716          Solleftea      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H706 Boden Boden Hydroe      free                         NaN     0.000      0.000 river reaches the sea or a sink 9.2 km downstream: that level controls the tailwater; OSM 
+H1287 Vittjärv Vittjarv  reservoir Boden Boden Hydroe     7.63     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+  H48 Stornorrfors Storn      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H275 Laxede Laxede Hydr      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H307 Bergeforsen Bergef      free                         NaN     0.000      0.000 river reaches the sea or a sink 1.9 km downstream: that level controls the tailwater; OSM 
+ H577         Järkvissle reservoir Sillre kraftstatio     4.84     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H360        Hölleforsen      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H388        Stadsforsen reservoir        Hölleforsen     5.00     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H628   Svarthalsforsens reservoir        Stadsforsen     7.03     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H594      Hammarforsens      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H641         Gammelänge reservoir      Hammarforsens    11.94     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H202 Krångede Krangede  reservoir         Gammelänge     5.94     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H320 Midskog Vermunt Hy reservoir           Näverede     5.18     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H707           Näverede      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H450 Älvkarleby Alvkarl      free                         NaN     0.000      0.000 river reaches the sea or a sink 8.2 km downstream: that level controls the tailwater; othe
+ H940              Untra      free                         NaN     0.000      0.000 river reaches the sea or a sink 8.2 km downstream: that level controls the tailwater; othe
+H1355 Näs Nas Hydroelect      free                         NaN     0.000      1.000 100% of the reach inside an OSM lake polygon: the lake outlet sets the level; outlet not v
+ H326 Forsmo Forsmo Hydr reservoir          Solleftea    12.44     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H385 Moforsen Hydroelec      free                         NaN     0.000      0.000 OSM features named like this plant ignored as 'next plant': ['Moforsen']; outlet not verif
+H1034             Skedvi reservoir osm:node/710910572     2.31     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H901        Kvarnsveden      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+H1526       Bullerforsen reservoir        Kvarnsveden     2.30     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+  H71 Messaure Messaure       free                         NaN     0.027      0.000 OSM features named like this plant ignored as 'next plant': ['Messaure kraftverk']; outlet
+ H285 Ligga Ligga G3 - L reservoir                         NaN     0.672      0.000 OSM features named like this plant ignored as 'next plant': ['Ligga', 'Ligga kraftverk']; 
+  H27 Harsprånget Harspr reservoir    Ligga kraftverk    10.05     0.054      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+  H68 Porjus Porjus G11  reservoir Harsprånget Harspr     7.83     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H805   Kattstrupeforsen      free                         NaN     0.000      0.000 other JRC entries at the same site (within 1000 m): ['H1669']; outlet not verified (snappe
+H1669               Sils      free                         NaN     0.000      0.000 other JRC entries at the same site (within 1000 m): ['H805']; outlet not verified (snapped
+ H839       Pengfors krv      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H234           Harrsele reservoir Pengfors kraftverk    10.07     0.000      0.000 backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the D
+ H502             Tuggen      free                         NaN     0.000      0.000 OSM features named like this plant ignored as 'next plant': ['Tuggens kraftstation']; outl
+H1351        Hällforsens      free                         NaN     0.000      0.000 OSM features named like this plant ignored as 'next plant': ['Hällforsens kraftstation']; 
+ H938            Rusfors      free                         NaN     0.000      0.000                                                  outlet not verified (snapped plant point)
+ H127 Vietas Vietas G1 -      free                         NaN     0.000      1.000 100% of the reach inside an OSM lake polygon: the lake outlet sets the level; outlet not v
+ H530          Grundfors      free                         NaN     0.000      0.000 OSM features named like this plant ignored as 'next plant': ['Grundfors kraftstation']; ou
+ H361             Lasele      free                         NaN     0.000      0.339                                                  outlet not verified (snapped plant point)
+
+free: 25, reservoir: 15

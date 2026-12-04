@@ -20,6 +20,7 @@
  "outlet_source": "auto: snapped plant point (HydroRIVERS)",
  "flags": [
   "backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the DEM level)",
+  "OSM features named like this plant ignored as 'next plant': ['Krångede kraftverk', 'Krångede kraftverk']",
   "outlet not verified (snapped plant point)"
  ]
 }

@@ -1,0 +1,56 @@
+{
+ "id": "H628",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 13.0,
+  "head_source": "auto: DEM water-surface step 103.5 -> 90.5 m between +200 and +300 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 13.0,
+  "head_implied_m": 9.8,
+  "dam_height_m": null,
+  "headwater_level_m": 103.5,
+  "tailwater_level_m": 90.5
+ },
+ "Q_max_m3s": {
+  "value": 697.0,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 80 MW, H 13.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 105.85,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24450200150024 (75 m from the reach start): 10th percentile of 89 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 103.5,
+  "sword": {
+   "node_id": 24450200150024,
+   "dist_m": 75.0,
+   "wse_obs_p10": 105.85,
+   "wse_obs_p50": 106.0,
+   "n_obs": 89,
+   "wse_prior_m": 100.1
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 13.0,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.0002,
+   "gsd": 3.0,
+   "kind": "assumption",
+   "source": "auto: assumption 2e-4 (DEM drop 13.0 m over the reach includes the plant's step)"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 63.031253,
+  "lon": 16.575322,
+  "verified": false,
+  "s_below_plant_m": 300.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "the reach falls 13.0 m in 1 km: it starts above the tailwater (outlet not verified); see suggested_outlet, +300 m along the river from the plant"
+ ]
+}

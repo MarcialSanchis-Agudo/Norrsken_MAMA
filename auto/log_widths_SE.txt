@@ -1,0 +1,83 @@
+[SE 1/40] H305 median width 79.3 m (OSM 6, SWORD 0)
+[SE 2/40] H517 median width 100.0 m (OSM 6, SWORD 0)
+[SE 3/40] H1064 median width 296.2 m (OSM 6, SWORD 0)
+[SE 4/40] H716 median width 142.9 m (OSM 6, SWORD 0)
+[SE 5/40] H706 median width 126.2 m (OSM 5, SWORD 0)
+[SE 6/40] H1287 median width 152.4 m (OSM 6, SWORD 0)
+[SE 7/40] H48 median width 56.9 m (OSM 6, SWORD 0)
+[SE 8/40] H275 median width None m (OSM 0, SWORD 0)
+[SE 9/40] H307 median width 362.3 m (OSM 6, SWORD 0)
+[SE 10/40] H577 median width 415.8 m (OSM 6, SWORD 0)
+[SE 11/40] H360 median width None m (OSM 0, SWORD 0)
+[SE 12/40] H388 median width 370.2 m (OSM 6, SWORD 0)
+[SE 13/40] H628 median width 138.2 m (OSM 6, SWORD 0)
+[SE 14/40] H594 median width None m (OSM 0, SWORD 0)
+[SE 15/40] H641 median width 115.5 m (OSM 6, SWORD 0)
+[SE 16/40] H202 median width 36.1 m (OSM 0, SWORD 6)
+[SE 17/40] H320 median width None m (OSM 0, SWORD 0)
+[SE 18/40] H707 median width 202.2 m (OSM 2, SWORD 0)
+[SE 19/40] H450 median width 87.9 m (OSM 3, SWORD 0)
+[SE 20/40] H940 median width 103.5 m (OSM 1, SWORD 0)
+[SE 21/40] H1355 median width 625.1 m (OSM 6, SWORD 0)
+[SE 22/40] H326 median width 74.8 m (OSM 6, SWORD 0)
+[SE 23/40] H385 median width 84.8 m (OSM 2, SWORD 0)
+[SE 24/40] H1034 median width 167.8 m (OSM 6, SWORD 0)
+[SE 25/40] H901 median width 140.7 m (OSM 6, SWORD 0)
+[SE 26/40] H1526 median width 179.8 m (OSM 6, SWORD 0)
+[SE 27/40] H71 median width 48.6 m (OSM 6, SWORD 0)
+[SE 28/40] H285 median width 48.5 m (OSM 6, SWORD 0)
+[SE 29/40] H27 median width 20.4 m (OSM 2, SWORD 1)
+[SE 30/40] H68 median width 52.9 m (OSM 4, SWORD 2)
+[SE 31/40] H805 median width 192.2 m (OSM 6, SWORD 0)
+[SE 32/40] H1669 median width 192.2 m (OSM 6, SWORD 0)
+[SE 33/40] H839 median width 270.1 m (OSM 6, SWORD 0)
+[SE 34/40] H234 median width 215.8 m (OSM 6, SWORD 0)
+[SE 35/40] H502 median width 133.5 m (OSM 6, SWORD 0)
+[SE 36/40] H1351 median width 506.9 m (OSM 6, SWORD 0)
+[SE 37/40] H938 median width 558.9 m (OSM 6, SWORD 0)
+[SE 38/40] H127 median width 727.7 m (OSM 6, SWORD 0)
+[SE 39/40] H530 median width 476.2 m (OSM 6, SWORD 0)
+[SE 40/40] H361 median width 135.2 m (OSM 6, SWORD 0)
+   id               name  Q_mean_hr  width_median_m  n_osm  n_sword                                                                                                          flags
+ H305 Hojum Hojum Hydroe    543.520            79.3      6        0 OSM centreline gives only 0 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plant 
+ H517 Olidan Olidan Hydr    543.520           100.0      6        0 OSM centreline gives only 118 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plan
+H1064             Vargön    525.291           296.2      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H716          Solleftea    512.775           142.9      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H706 Boden Boden Hydroe    505.337           126.2      5        0 OSM centreline gives only 338 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plan
+H1287 Vittjärv Vittjarv     501.423           152.4      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; OSM and SWORD widths 
+  H48 Stornorrfors Storn    494.067            56.9      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H275 Laxede Laxede Hydr    464.995             NaN      0        0 no OSM river centreline within 1000 m of the outlet: reach follows HydroRIVERS; outlet not verified (snapped p
+ H307 Bergeforsen Bergef    461.846           362.3      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H577         Järkvissle    454.054           415.8      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H360        Hölleforsen    448.864             NaN      0        0 OSM centreline gives only 0 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plant 
+ H388        Stadsforsen    448.351           370.2      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H628   Svarthalsforsens    447.980           138.2      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H594      Hammarforsens    440.477             NaN      0        0 no OSM river centreline within 1000 m of the outlet: reach follows HydroRIVERS; outlet not verified (snapped p
+ H641         Gammelänge    437.734           115.5      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H202 Krångede Krangede     437.300            36.1      0        6                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H320 Midskog Vermunt Hy    384.644             NaN      0        0 OSM centreline gives only 106 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plan
+ H707           Näverede    384.644           202.2      2        0 no OSM river centreline within 1000 m of the outlet: reach follows HydroRIVERS; outlet not verified (snapped p
+ H450 Älvkarleby Alvkarl    355.160            87.9      3        0 OSM centreline gives only 526 m below the outlet; outlet not verified (snapped plant point): reach may start a
+ H940              Untra    355.160           103.5      1        0 OSM centreline gives only 335 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plan
+H1355 Näs Nas Hydroelect    335.206           625.1      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; width > 800 m at s = 
+ H326 Forsmo Forsmo Hydr    334.046            74.8      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; OSM and SWORD widths 
+ H385 Moforsen Hydroelec    330.075            84.8      2        0 OSM centreline gives only 0 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plant 
+H1034             Skedvi    317.135           167.8      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H901        Kvarnsveden    278.831           140.7      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+H1526       Bullerforsen    278.831           179.8      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+  H71 Messaure Messaure     274.996            48.6      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H285 Ligga Ligga G3 - L    261.380            48.5      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; SWORD marks part of t
+  H27 Harsprånget Harspr    258.094            20.4      2        1 OSM centreline gives only 0 m below the outlet: reach follows HydroRIVERS; outlet not verified (snapped plant 
+  H68 Porjus Porjus G11     256.549            52.9      4        2                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H805   Kattstrupeforsen    244.185           192.2      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+H1669               Sils    244.185           192.2      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H839       Pengfors krv    243.518           270.1      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H234           Harrsele    241.882           215.8      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H502             Tuggen    231.181           133.5      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+H1351        Hällforsens    228.517           506.9      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H938            Rusfors    220.684           558.9      6        0                        outlet not verified (snapped plant point): reach may start at the dam, not the tailrace
+ H127 Vietas Vietas G1 -    199.155           727.7      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; width > 800 m at s = 
+ H530          Grundfors    188.924           476.2      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; width > 800 m at s = 
+ H361             Lasele    188.002           135.2      6        0 outlet not verified (snapped plant point): reach may start at the dam, not the tailrace; SWORD marks part of t
+
+40 sites: 30 with all 6 widths, 4 with none; SWORD used at 9 stations

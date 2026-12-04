@@ -1,0 +1,45 @@
+{
+ "id": "H707",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": null,
+  "head_source": null,
+  "head_method": null,
+  "head_dem_m": 1.2,
+  "head_implied_m": null,
+  "dam_height_m": null,
+  "headwater_level_m": 229.6,
+  "tailwater_level_m": 228.3
+ },
+ "Q_max_m3s": {
+  "value": null,
+  "kind": "derived",
+  "source": null
+ },
+ "downstream_control_level": {
+  "level_m": 224.0,
+  "kind": "derived",
+  "source": "auto: Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; level on the acquisition days (2011-2015), not low water; +-2 m",
+  "used": "dem",
+  "dem_level_m": 224.0,
+  "sword": null,
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (HydroRIVERS line)",
+ "reach_drop_m": -16.94,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.0002,
+   "gsd": 3.0,
+   "kind": "assumption",
+   "source": "auto: assumption 2e-4 (DEM drop -16.94 m over 1000 m is below what the DEM resolves)"
+  }
+ },
+ "suggested_outlet": null,
+ "flags": [
+  "no DEM water-surface step of at least 2 m near the plant",
+  "head unknown",
+  "DEM water surface rises 16.9 m along the reach (DEM noise or wrong direction)"
+ ]
+}

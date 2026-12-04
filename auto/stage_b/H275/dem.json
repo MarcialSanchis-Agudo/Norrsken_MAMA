@@ -1,0 +1,44 @@
+{
+ "id": "H275",
+ "utm_epsg": 32634,
+ "plant": {
+  "head_m": 24.2,
+  "head_source": "auto: H_implied = annual_GWh*1e9/8760/(1000*9.81*0.9*Q_mean), JRC 870.0 GWh, Q_mean 464.995 m3/s (HydroRIVERS DIS_AV_CMS (no GloFAS file yet))",
+  "head_method": "h_implied",
+  "head_dem_m": 0.5,
+  "head_implied_m": 24.2,
+  "dam_height_m": 21.0,
+  "headwater_level_m": 43.0,
+  "tailwater_level_m": 42.5
+ },
+ "Q_max_m3s": {
+  "value": 968.8,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 207 MW, H 24.2 m (h_implied)"
+ },
+ "downstream_control_level": {
+  "level_m": 62.86,
+  "kind": "derived",
+  "source": "auto: Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32634; level on the acquisition days (2011-2015), not low water; +-2 m",
+  "used": "dem",
+  "dem_level_m": 62.86,
+  "sword": null,
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (HydroRIVERS line)",
+ "reach_drop_m": 11.44,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.01144,
+   "gsd": 2.5,
+   "kind": "derived",
+   "source": "auto: water-surface drop 11.44 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (HydroRIVERS line); water-surface slope used as bed slope; an end of the reach has no WBM water pixel (lowest DEM ground used): gsd widened to 2.5"
+  }
+ },
+ "suggested_outlet": null,
+ "flags": [
+  "no DEM water-surface step of at least 2 m near the plant",
+  "level at the reach start is the lowest DEM ground near the line, not a WBM water pixel"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "H48",
+ "utm_epsg": 32634,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/28509559), starting 0 m from the snapped point",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   20.08125,
+   63.860417
+  ],
+  [
+   20.082035,
+   63.860115
+  ],
+  [
+   20.082709,
+   63.859714
+  ],
+  [
+   20.084094,
+   63.858889
+  ],
+  [
+   20.084254,
+   63.858822
+  ],
+  [
+   20.086256,
+   63.857992
+  ],
+  [
+   20.088562,
+   63.856802
+  ],
+  [
+   20.089663,
+   63.85595
+  ],
+  [
+   20.090936,
+   63.854764
+  ],
+  [
+   20.091735,
+   63.853758
+  ],
+  [
+   20.092017,
+   63.853559
+  ],
+  [
+   20.092642,
+   63.853118
+  ]
+ ],
+ "width_median_m": 56.9,
+ "n_osm": 6,
+ "n_sword": 0,
+ "n_sword_nodes_near": 0,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 79.0,
+   "osm_sd_m": 4.0,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 59.9,
+   "osm_sd_m": 4.9,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 53.1,
+   "osm_sd_m": 2.7,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": 49.8,
+   "osm_sd_m": 3.4,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": 64.5,
+   "osm_sd_m": 3.2,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": 53.9,
+   "osm_sd_m": 2.7,
+   "sword": null,
+   "used": "osm"
+  }
+ ],
+ "flags": [
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace"
+ ]
+}

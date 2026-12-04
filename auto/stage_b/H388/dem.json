@@ -1,0 +1,57 @@
+{
+ "id": "H388",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 26.0,
+  "head_source": "auto: DEM water-surface step 89.5 -> 63.5 m between -500 and +1100 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 26.0,
+  "head_implied_m": 23.8,
+  "dam_height_m": 22.0,
+  "headwater_level_m": 89.5,
+  "tailwater_level_m": 63.5
+ },
+ "Q_max_m3s": {
+  "value": 575.0,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 132 MW, H 26.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 89.73,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24450200120095 (119 m from the reach start): 10th percentile of 103 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 85.5,
+  "sword": {
+   "node_id": 24450200120095,
+   "dist_m": 119.0,
+   "wse_obs_p10": 89.73,
+   "wse_obs_p50": 90.33,
+   "n_obs": 103,
+   "wse_prior_m": 83.3
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 4.0,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.004,
+   "gsd": 1.3,
+   "kind": "derived",
+   "source": "auto: water-surface drop 4.00 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (OpenStreetMap waterway centreline); water-surface slope used as bed slope; gsd from +-0.5 m on the drop"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 62.980211,
+  "lon": 16.64375,
+  "verified": false,
+  "s_below_plant_m": 1100.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "head step uses the valley floor, not WBM water pixels, at one end",
+  "SWORD median level 90.3 m and DEM level 85.5 m differ by more than 3 m"
+ ]
+}

@@ -1,0 +1,7 @@
+s_m,width_m,width_sd_m,source
+0,67.9,3.4,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"
+200,115.0,46.5,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"
+400,138.4,60.4,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"
+600,59.1,7.4,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"
+800,95.3,8.3,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"
+1000,104.7,5.2,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along HydroRIVERS line (coarse, ~15 arc-seconds); local UTM EPSG:32633; pool level unknown"

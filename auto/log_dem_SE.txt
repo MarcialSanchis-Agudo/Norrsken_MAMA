@@ -1,0 +1,83 @@
+[SE 1/40] H305 head 29.0 m (dem)
+[SE 2/40] H517 head 29.0 m (dem)
+[SE 3/40] H1064 head 2.0 m (dem)
+[SE 4/40] H716 head 8.5 m (dem)
+[SE 5/40] H706 head 13.0 m (dem)
+[SE 6/40] H1287 head 5.5 m (dem)
+[SE 7/40] H48 head 67.5 m (h_implied)
+[SE 8/40] H275 head 24.2 m (h_implied)
+[SE 9/40] H307 head 19.5 m (dem)
+[SE 10/40] H577 head 13.5 m (dem)
+[SE 11/40] H360 head 20.5 m (h_implied)
+[SE 12/40] H388 head 26.0 m (dem)
+[SE 13/40] H628 head 13.0 m (dem)
+[SE 14/40] H594 head 16.8 m (h_implied)
+[SE 15/40] H641 head 17.5 m (dem)
+[SE 16/40] H202 head 53.0 m (dem)
+[SE 17/40] H320 head 18.1 m (dem)
+[SE 18/40] H707 head None m (None)
+[SE 19/40] H450 head 16.5 m (dem)
+[SE 20/40] H940 head 16.5 m (dem)
+[SE 21/40] H1355 head 5.0 m (dem)
+[SE 22/40] H326 head 31.5 m (dem)
+[SE 23/40] H385 head 25.0 m (dem)
+[SE 24/40] H1034 head 10.0 m (dem)
+[SE 25/40] H901 head 18.0 m (dem)
+[SE 26/40] H1526 head 25.0 m (dem)
+[SE 27/40] H71 head 84.5 m (dem)
+[SE 28/40] H285 head 40.0 m (dem)
+[SE 29/40] H27 head 106.5 m (dem)
+[SE 30/40] H68 head 61.0 m (dem)
+[SE 31/40] H805 head 21.7 m (dem)
+[SE 32/40] H1669 head 21.7 m (dem)
+[SE 33/40] H839 head 14.0 m (dem)
+[SE 34/40] H234 head 29.0 m (dem)
+[SE 35/40] H502 head 24.0 m (dem)
+[SE 36/40] H1351 head 5.0 m (dem)
+[SE 37/40] H938 head 11.0 m (dem)
+[SE 38/40] H127 head 38.0 m (dem)
+[SE 39/40] H530 head 34.0 m (dem)
+[SE 40/40] H361 head 52.0 m (dem)
+   id             name         MW  head        by  H_dem  H_impl   dam   Qmax  level    lvl_by  dem_lvl    slope slope_kind  n_flags
+ H305 Hojum Hojum Hydr 172.000000  29.0       dem   29.0    28.9  17.0  671.8  37.71 sword_p10    38.00 0.000200 assumption        1
+ H517 Olidan Olidan Hy 104.000000  29.0       dem   29.0     3.0  20.0  406.2   7.73 sword_p10     9.00 0.001000    derived        2
+H1064           Vargön  35.300000   2.0       dem    2.0     3.9  20.0 1999.1  39.63 sword_p10    41.50 0.000200 assumption        2
+ H716        Solleftea  62.000000   8.5       dem    8.5     NaN   NaN  826.2   0.69 sword_p10     1.50 0.000200 assumption        2
+ H706 Boden Boden Hydr  65.366872  13.0       dem   13.0     NaN   NaN  569.5  13.00       dem    13.00 0.000200 assumption        2
+H1287 Vittjärv Vittjar  25.141105   5.5       dem    5.5     NaN   NaN  517.7  14.97 sword_p10    19.00 0.000200 assumption        3
+  H48 Stornorrfors Sto 575.000000  67.5 h_implied    6.9    67.5  75.0  964.8  19.12       dem    19.12 0.004261    derived        2
+ H275 Laxede Laxede Hy 207.000000  24.2 h_implied    0.5    24.2  21.0  968.8  62.86       dem    62.86 0.011440    derived        2
+ H307 Bergeforsen Berg 160.000000  19.5       dem   19.5    20.6  36.0  929.3  13.02 sword_p10    20.00 0.000200 assumption        3
+ H577       Järkvissle  96.500000  13.5       dem   13.5    12.8   NaN  809.6  37.25 sword_p10    37.00 0.000200 assumption        1
+ H360      Hölleforsen 140.000000  20.5 h_implied    0.1    20.5  41.0  773.5  56.12       dem    56.12 0.000200 assumption        3
+ H388      Stadsforsen 132.000000  26.0       dem   26.0    23.8  22.0  575.0  89.73 sword_p10    85.50 0.004000    derived        2
+ H628 Svarthalsforsens  80.000000  13.0       dem   13.0     9.8   NaN  697.0 105.85 sword_p10   103.50 0.000200 assumption        1
+ H594    Hammarforsens  85.000000  16.8 h_implied    0.0    16.8  25.0  573.1 143.88       dem   143.88 0.000200 assumption        3
+ H641       Gammelänge  78.000000  17.5       dem   17.5     NaN   NaN  504.8 126.45 sword_p10   127.00 0.000200 assumption        2
+ H202 Krångede Kranged 250.000000  53.0       dem   53.0    48.8  20.0  534.3 204.01 sword_p10   203.00 0.000200 assumption        3
+ H320 Midskog Vermunt  155.000000  18.1       dem   18.1    25.1  27.0  969.9 231.92       dem   231.92 0.002497    derived        3
+ H707         Näverede  64.000000   NaN      None    1.2     NaN   NaN    NaN 224.00       dem   224.00 0.000200 assumption        3
+ H450 Älvkarleby Alvka 125.000000  16.5       dem   16.5    18.6   NaN  858.1  11.89       dem    11.89 0.000200 assumption        2
+ H940            Untra  42.000000  16.5       dem   16.5     NaN   NaN  288.3   1.00       dem     1.00 0.000200 assumption        1
+H1355 Näs Nas Hydroele  21.347134   5.0       dem    5.0     NaN   NaN  483.6  61.86 sword_p10    60.00 0.000200 assumption        1
+ H326 Forsmo Forsmo Hy 155.000000  31.5       dem   31.5    32.0  25.0  557.3  17.69 sword_p10    17.11 0.006608    derived        1
+ H385 Moforsen Hydroel 135.000000  25.0       dem   25.0    25.1  35.0  611.6  44.57 sword_p10    71.00 0.000200 assumption        2
+H1034           Skedvi  38.000000  10.0       dem   10.0     NaN   NaN  430.4  94.34 sword_p10    94.00 0.000200 assumption        1
+ H901      Kvarnsveden  45.639851  18.0       dem   18.0     NaN   NaN  287.2 105.03 sword_p10   106.00 0.000200 assumption        1
+H1526     Bullerforsen  16.691146  25.0       dem   25.0     NaN   NaN   75.6 114.56 sword_p10   124.00 0.000200 assumption        3
+  H71 Messaure Messaur 450.000000  84.5       dem   84.5    86.5 101.0  603.2 164.50       dem   164.50 0.000200 assumption        1
+ H285 Ligga Ligga G3 - 175.000000  40.0       dem   40.0    39.1  35.0  495.5 179.93 sword_p10   176.97 0.000200 assumption        3
+  H27 Harsprånget Hars 871.000000 106.5       dem  106.5   107.7 107.0  926.3 311.33 sword_p10   311.00 0.000200 assumption        1
+  H68 Porjus Porjus G1 455.000000  61.0       dem   61.0    60.0  60.0  844.8 344.28 sword_p10   330.71 0.009336    derived        2
+ H805 Kattstrupeforsen  56.000000  21.7       dem   21.7     NaN   NaN  292.3 258.23 sword_p10   258.00 0.000200 assumption        3
+H1669             Sils  12.000000  21.7       dem   21.7     NaN   NaN   62.6 258.23 sword_p10   258.00 0.000200 assumption        3
+ H839     Pengfors krv  51.000000  14.0       dem   14.0     NaN   NaN  412.6  75.89 sword_p10    76.00 0.000200 assumption        1
+ H234         Harrsele 210.000000  29.0       dem   29.0    51.7  29.0  820.2 115.32 sword_p10   114.50 0.000200 assumption        0
+ H502           Tuggen 105.000000  24.0       dem   24.0    24.6  27.0  495.5 204.07 sword_p10   201.00 0.000200 assumption        2
+H1351      Hällforsens  22.000000   5.0       dem    5.0     NaN   NaN  498.4 203.98 sword_p10   203.00 0.000200 assumption        1
+ H938          Rusfors  45.000000  11.0       dem   11.0    12.0  22.0  463.3 264.88 sword_p10   264.00 0.000200 assumption        0
+ H127 Vietas Vietas G1 330.000000  38.0       dem   38.0    65.6  83.0  983.6 372.00       dem   372.00 0.000200 assumption        2
+ H530        Grundfors 100.000000  34.0       dem   34.0    31.6  30.0  333.1 299.50       dem   299.50 0.000200 assumption        0
+ H361           Lasele 140.000000  52.0       dem   52.0    50.9  25.0  304.9 128.20 sword_p10   148.00 0.000200 assumption        3
+
+head by: dem: 35, h_implied: 4, None: 1; level by: sword_p10: 28, dem: 12; slope derived at 7 of 40

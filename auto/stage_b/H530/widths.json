@@ -1,0 +1,74 @@
+{
+ "id": "H530",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/28463770), starting 373 m from the JRC plant point",
+ "reach_len_m": 1000,
+ "reach_lonlat": [
+  [
+   17.550473,
+   64.970742
+  ],
+  [
+   17.558334,
+   64.966415
+  ],
+  [
+   17.561445,
+   64.963161
+  ]
+ ],
+ "width_median_m": 476.2,
+ "n_osm": 6,
+ "n_sword": 0,
+ "n_sword_nodes_near": 0,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 537.4,
+   "osm_sd_m": 26.9,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 466.1,
+   "osm_sd_m": 23.3,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 486.4,
+   "osm_sd_m": 24.3,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": 414.9,
+   "osm_sd_m": 20.7,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": 383.3,
+   "osm_sd_m": 19.2,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": 1387.8,
+   "osm_sd_m": 561.5,
+   "sword": null,
+   "used": "osm"
+  }
+ ],
+ "flags": [
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace",
+  "width > 800 m at s = [1000]: transect crossed a lake or reservoir basin"
+ ]
+}

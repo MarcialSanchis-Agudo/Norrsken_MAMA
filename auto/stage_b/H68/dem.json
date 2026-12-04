@@ -1,0 +1,57 @@
+{
+ "id": "H68",
+ "utm_epsg": 32634,
+ "plant": {
+  "head_m": 61.0,
+  "head_source": "auto: DEM water-surface step 372.0 -> 311.0 m between -300 and +700 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32634; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 61.0,
+  "head_implied_m": 60.0,
+  "dam_height_m": 60.0,
+  "headwater_level_m": 372.0,
+  "tailwater_level_m": 311.0
+ },
+ "Q_max_m3s": {
+  "value": 844.8,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 455 MW, H 61.0 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 344.28,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24434001290111 (73 m from the reach start): 10th percentile of 45 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 330.71,
+  "sword": {
+   "node_id": 24434001290111,
+   "dist_m": 73.0,
+   "wse_obs_p10": 344.28,
+   "wse_obs_p50": 347.15,
+   "n_obs": 45,
+   "wse_prior_m": 343.6
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 9.34,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.009336,
+   "gsd": 2.5,
+   "kind": "derived",
+   "source": "auto: water-surface drop 9.34 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (OpenStreetMap waterway centreline); water-surface slope used as bed slope; an end of the reach has no WBM water pixel (lowest DEM ground used): gsd widened to 2.5"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 66.945804,
+  "lon": 19.797917,
+  "verified": false,
+  "s_below_plant_m": 700.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "level at the reach start is the lowest DEM ground near the line, not a WBM water pixel",
+  "SWORD median level 347.1 m and DEM level 330.7 m differ by more than 3 m"
+ ]
+}

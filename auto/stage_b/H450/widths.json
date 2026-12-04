@@ -1,0 +1,125 @@
+{
+ "id": "H450",
+ "utm_epsg": 32633,
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "outlet_verified": false,
+ "reach_source": "OpenStreetMap waterway centreline (way/32846692), starting 257 m from the snapped point",
+ "reach_len_m": 526,
+ "reach_lonlat": [
+  [
+   17.436173,
+   60.564458
+  ],
+  [
+   17.436707,
+   60.564693
+  ],
+  [
+   17.437131,
+   60.564745
+  ],
+  [
+   17.437608,
+   60.564595
+  ],
+  [
+   17.437795,
+   60.56435
+  ],
+  [
+   17.438279,
+   60.56401
+  ],
+  [
+   17.438868,
+   60.563744
+  ],
+  [
+   17.439491,
+   60.563569
+  ],
+  [
+   17.440167,
+   60.563625
+  ],
+  [
+   17.44079,
+   60.563907
+  ],
+  [
+   17.441947,
+   60.564522
+  ],
+  [
+   17.442778,
+   60.565282
+  ]
+ ],
+ "width_median_m": 87.9,
+ "n_osm": 3,
+ "n_sword": 0,
+ "n_sword_nodes_near": 5,
+ "stations": [
+  {
+   "s_m": 0,
+   "osm_width_m": 50.0,
+   "osm_sd_m": 4.3,
+   "sword": null,
+   "used": "osm"
+  },
+  {
+   "s_m": 200,
+   "osm_width_m": 87.9,
+   "osm_sd_m": 49.1,
+   "sword": {
+    "width": 197.4,
+    "sd": 163.0,
+    "source": "SWORD v17c node 24460000020024: SWOT width median, 154 obs",
+    "lakeflag": 3,
+    "dist_m": 194
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 400,
+   "osm_width_m": 100.4,
+   "osm_sd_m": 14.2,
+   "sword": {
+    "width": 400.8,
+    "sd": 254.3,
+    "source": "SWORD v17c node 24460000020014: SWOT width median, 152 obs",
+    "lakeflag": 3,
+    "dist_m": 91
+   },
+   "used": "osm"
+  },
+  {
+   "s_m": 600,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 800,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  },
+  {
+   "s_m": 1000,
+   "osm_width_m": null,
+   "osm_sd_m": null,
+   "sword": null,
+   "used": null
+  }
+ ],
+ "flags": [
+  "OSM centreline gives only 526 m below the outlet",
+  "outlet not verified (snapped plant point): reach may start at the dam, not the tailrace",
+  "river line only 526 m below the outlet (sea or lake)",
+  "3 of 6 stations without a width",
+  "OSM and SWORD widths disagree (median ratio 0.45)"
+ ]
+}
