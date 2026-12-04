@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+pyarrow
+sympy
+pyswmm   # only for verify_external.py
