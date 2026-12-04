@@ -29,6 +29,14 @@ CANDIDATES_CSV = AUTO / "candidates.csv"
 JRC_URL = ("https://raw.githubusercontent.com/energy-modelling-toolkit/hydro-power-database/master/"
            "data/jrc-hydro-power-plant-database.csv")
 HYDRORIVERS_URL = "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_eu_shp.zip"
+SWORD_ZIP_URL = "https://zenodo.org/api/records/22259077/files/SWORD_v17c_parquet.zip/content"   # CC-BY 4.0
+SWORD_EU_NODES = "parquet/sword_EU_v17c_nodes.parquet"   # 295 MB compressed inside the 3.7 GB zip (range-fetched)
+SWORD_NODE_COLS = ["node_id", "reach_id", "x", "y", "width", "width_var", "n_chan_max", "lakeflag", "wse",
+                   "width_obs_p10", "width_obs_p50", "width_obs_p90", "width_obs_mad", "n_obs",
+                   "wse_obs_p10", "wse_obs_p50", "river_name"]
+OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+OVERPASS_MIRRORS = ["https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+                    OVERPASS_URL]   # same OSM data; tried in turn on 429/5xx (main server was at capacity 2026-12-04)
 HR_FIELDS = ["HYRIV_ID", "NEXT_DOWN", "MAIN_RIV", "DIST_DN_KM", "UPLAND_SKM", "DIS_AV_CMS", "LENGTH_KM"]  # checked 2026-12-04
 CRS_EU = 3035                 # LAEA Europe: snapping and per-country cache only, not for reach lengths
 USER_AGENT = "hydrokinetic-screening-research/0.2 (non-commercial)"
@@ -117,6 +125,73 @@ def country_bbox(plants, pad=BBOX_PAD_DEG):
     """lon/lat bbox of a country's plants plus a margin (no country-boundary download needed)."""
     return (float(plants.lon.min() - pad), float(plants.lat.min() - pad),
             float(plants.lon.max() + pad), float(plants.lat.max() + pad))
+
+
+def fetch_zip_member(url, member, dest):
+    """Download ONE member of a remote zip with HTTP range requests (central directory + one byte range),
+    so the rest of the archive is never transferred. Supports stored and deflated members."""
+    import requests, zlib
+    dest = pathlib.Path(dest)
+    if dest.exists() and dest.stat().st_size > 0:
+        return dest
+
+    class _Remote:   # minimal file object for zipfile: only used to read the central directory
+        def __init__(self, s, u):
+            r = s.head(u, allow_redirects=True, timeout=60); r.raise_for_status()
+            self.s, self.u, self.size, self.pos = s, r.url, int(r.headers["Content-Length"]), 0
+        def seekable(self): return True
+        def tell(self): return self.pos
+        def seek(self, off, whence=0):
+            self.pos = off if whence == 0 else (self.pos + off if whence == 1 else self.size + off); return self.pos
+        def read(self, n=-1):
+            end = self.size - 1 if n is None or n < 0 else min(self.pos + n, self.size) - 1
+            if end < self.pos:
+                return b""
+            r = self.s.get(self.u, headers={"Range": f"bytes={self.pos}-{end}"}, timeout=120); r.raise_for_status()
+            self.pos = end + 1; return r.content
+
+    s = requests.Session(); s.headers["User-Agent"] = USER_AGENT
+    rf = _Remote(s, url)
+    info = zipfile.ZipFile(rf).getinfo(member)
+    rf.seek(info.header_offset); hdr = rf.read(30)
+    start = info.header_offset + 30 + int.from_bytes(hdr[26:28], "little") + int.from_bytes(hdr[28:30], "little")
+    end = start + info.compress_size - 1
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(dest.suffix + ".part")
+    print(f"downloading {member} ({info.compress_size / 1e6:.0f} MB) from {url} (once) ...", file=sys.stderr)
+    dec = zlib.decompressobj(-15) if info.compress_type == zipfile.ZIP_DEFLATED else None
+    with s.get(rf.u, headers={"Range": f"bytes={start}-{end}"}, stream=True, timeout=900) as r, open(tmp, "wb") as f:
+        r.raise_for_status()
+        for chunk in r.iter_content(1 << 20):
+            f.write(dec.decompress(chunk) if dec else chunk)
+        if dec:
+            f.write(dec.flush())
+    if tmp.stat().st_size != info.file_size:
+        raise RuntimeError(f"{member}: got {tmp.stat().st_size} bytes, expected {info.file_size}")
+    tmp.rename(dest)
+    return dest
+
+
+def load_sword_nodes(cc, bbox):
+    """SWORD v17c nodes (about every 200 m on rivers wider than ~30 m) inside bbox (lon/lat), cached per country.
+    Missing values (-9999) become NaN. Returns a GeoDataFrame in EPSG:4326."""
+    import geopandas as gpd, numpy as np, pyarrow.parquet as pq
+    out = CACHE / "sword" / f"sword_nodes_{cc}.parquet"
+    if out.exists():
+        return gpd.read_parquet(out)
+    f = fetch_zip_member(SWORD_ZIP_URL, SWORD_EU_NODES, CACHE / "sword" / "sword_EU_v17c_nodes.parquet")
+    cols = pq.read_schema(f).names
+    missing = [c for c in SWORD_NODE_COLS if c not in cols]
+    if missing:
+        sys.exit(f"SWORD node columns missing: {missing}; found {cols}")
+    w, s_, e, n = bbox
+    t = pq.read_table(f, columns=SWORD_NODE_COLS,
+                      filters=[("x", ">=", w), ("x", "<=", e), ("y", ">=", s_), ("y", "<=", n)]).to_pandas()
+    num = [c for c in SWORD_NODE_COLS if c not in ("node_id", "reach_id", "river_name")]
+    t[num] = t[num].astype(float).where(t[num].astype(float) > -9998, np.nan)
+    g = gpd.GeoDataFrame(t, geometry=gpd.points_from_xy(t.x, t.y), crs=4326)
+    g.to_parquet(out)
+    return g
 
 
 def load_hydrorivers(cc, bbox):
@@ -229,9 +304,11 @@ def cache_key(url, params):
     return hashlib.sha1(s.encode()).hexdigest()
 
 
-def http_json(session, url, params=None, subdir="http", retries=5, pause=1.0, timeout=120):
-    """GET with an on-disk cache. Returns (data, meta). meta has 'cached' and, if live, rate-limit headers."""
-    cf = CACHE / subdir / f"{cache_key(url, params)}.json"
+def http_json(session, url, params=None, subdir="http", retries=5, pause=1.0, timeout=120, valid=None, cache_url=None):
+    """GET with an on-disk cache. Returns (data, meta). meta has 'cached' and, if live, rate-limit headers.
+    valid(data) -> error string or None; an invalid response is retried and never cached.
+    cache_url: key the cache on this instead of url (mirrors of one service share a cache)."""
+    cf = CACHE / subdir / f"{cache_key(cache_url or url, params)}.json"
     if cf.exists():
         return json.loads(cf.read_text()), {"cached": True}
     last = None
@@ -245,7 +322,15 @@ def http_json(session, url, params=None, subdir="http", retries=5, pause=1.0, ti
             time.sleep(max(float(r.headers.get("Retry-After", 0) or 0), 10 * 2 ** attempt)); continue
         if r.status_code >= 400:
             raise RuntimeError(f"HTTP {r.status_code} for {r.url}: {r.text[:300]}")
-        data = r.json()
+        try:
+            data = r.json()
+        except ValueError:      # HTML/XML error page with status 200 (seen on Overpass mirrors): retry, never cache
+            import re
+            last = "non-JSON reply: " + re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", r.text))[:200]
+            time.sleep(5 * 2 ** attempt); continue
+        bad = valid(data) if valid else None
+        if bad:
+            last = bad; time.sleep(10 * 2 ** attempt); continue
         cf.parent.mkdir(parents=True, exist_ok=True)
         cf.write_text(json.dumps(data))
         time.sleep(pause)
