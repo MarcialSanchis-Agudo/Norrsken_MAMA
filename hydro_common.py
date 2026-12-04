@@ -159,13 +159,20 @@ def fetch_zip_member(url, member, dest):
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_suffix(dest.suffix + ".part")
     print(f"downloading {member} ({info.compress_size / 1e6:.0f} MB) from {url} (once) ...", file=sys.stderr)
-    dec = zlib.decompressobj(-15) if info.compress_type == zipfile.ZIP_DEFLATED else None
-    with s.get(rf.u, headers={"Range": f"bytes={start}-{end}"}, stream=True, timeout=900) as r, open(tmp, "wb") as f:
-        r.raise_for_status()
-        for chunk in r.iter_content(1 << 20):
-            f.write(dec.decompress(chunk) if dec else chunk)
-        if dec:
-            f.write(dec.flush())
+    for attempt in range(4):      # Zenodo stalls now and then: short read timeout and start over (a deflate stream cannot resume)
+        dec = zlib.decompressobj(-15) if info.compress_type == zipfile.ZIP_DEFLATED else None
+        try:
+            with s.get(rf.u, headers={"Range": f"bytes={start}-{end}"}, stream=True, timeout=(30, 90)) as r, open(tmp, "wb") as f:
+                r.raise_for_status()
+                for chunk in r.iter_content(1 << 20):
+                    f.write(dec.decompress(chunk) if dec else chunk)
+                if dec:
+                    f.write(dec.flush())
+            break
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if attempt == 3:
+                raise
+            print(f"download stalled ({type(e).__name__}), retry {attempt + 1}/3 ...", file=sys.stderr); time.sleep(10)
     if tmp.stat().st_size != info.file_size:
         raise RuntimeError(f"{member}: got {tmp.stat().st_size} bytes, expected {info.file_size}")
     tmp.rename(dest)
