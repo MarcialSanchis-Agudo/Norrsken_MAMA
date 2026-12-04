@@ -2,7 +2,7 @@
 """Stage B, step 5 (downstream-control part): what controls the water level below the plant.
 
 Per candidate, along the HydroRIVERS chain downstream of the outlet, in local UTM (stage_b/reach_osm):
-  reservoir  if another hydro plant lies 300 m to 15 km downstream along the chain: a JRC plant
+  reservoir  if another hydro plant lies 1 to 15 km downstream along the chain: a JRC plant
              (any size, snapped in stage A, auto/stage_a_all.csv) or an OSM power=plant/generator with
              hydro source within 500 m of the line; or if >= 50 % of the 1 km reach lies inside an OSM
              water=reservoir / landuse=reservoir polygon,
@@ -11,7 +11,8 @@ Per candidate, along the HydroRIVERS chain downstream of the outlet, in local UT
   unknown    if the chain could not be traced.
 level_m stays null: the DEM water level comes in task 4; legal dämningsgräns / sänkningsgräns are not
 scriptable at scale (05_agent_enrich.py can look them up for the top sites).
-Plants within 300 m along the river of the outlet are treated as the same site (twin JRC entries). OSM
+Plants within 1 km along the river of the outlet are treated as the same plant complex (twin JRC entries,
+or e.g. Hojum and Olidan at Trollhättan) and flagged, not counted as downstream control. OSM
 plants within OWN_OSM_M of the JRC point are skipped: that is usually the plant itself (powerhouse).
 Writes auto/stage_b/<id>/downstream_control.json (with regulated_low_flow updated for a reservoir).
 Usage:
@@ -30,7 +31,8 @@ import hydro_common as hc  # noqa: E402
 import reach_osm as ro  # noqa: E402
 
 WINDOW_M = 15000
-SAME_SITE_M = 300
+SAME_SITE_UP_M = 300       # ... and upstream of the outlet only this close (twin JRC entries)
+SAME_SITE_M = 1000         # a JRC plant closer than this along the river is treated as the same plant complex
 OWN_OSM_M = 1000
 LINE_TOL_M = 1000          # a JRC plant's snapped point must be this close to the traced line
 RES_FRACTION = 0.5
@@ -50,11 +52,22 @@ def plants_downstream(line, s_outlet, plants, own_xy=None, window=WINDOW_M, same
         if own_xy is not None and own_skip and p["pt"].distance(own_xy) < own_skip:
             continue
         ds = line.project(p["pt"]) - s_outlet
-        if abs(ds) <= same:
+        if -SAME_SITE_UP_M <= ds <= same:
             twins.append(p["id"])
         elif same < ds <= window:
             down.append({"id": p["id"], "name": p["name"], "source": p["source"], "dist_km": round(ds / 1000, 2)})
     return sorted(down, key=lambda d: d["dist_km"]), twins
+
+
+def same_name(a, b):
+    """Loose plant-name match: the first word of the JRC name (>= 4 letters, trailing genitive s dropped)
+    appears at the start of a word of the OSM name. 'Boden Boden Hydroelectric ...' ~ 'Bodens Kraftstation'."""
+    import re, unicodedata
+    def words(x):
+        x = unicodedata.normalize("NFKD", str(x or "")).encode("ascii", "ignore").decode().casefold()
+        return [w.rstrip("s") for w in re.findall(r"[a-z]+", x)]
+    wa, wb = words(a), words(b)
+    return bool(wa and len(wa[0]) >= 4 and any(w.startswith(wa[0]) or wa[0].startswith(w) and len(w) >= 4 for w in wb))
 
 
 def fraction_inside(reach, polys):
@@ -107,12 +120,15 @@ def run_site(row, by_id, allp, session, use_osm=True):
     plants = jrc_plants_utm(allp, geo["chain_ids"], crs, row.id)
     own = gpd.GeoSeries([Point(float(row.lon), float(row.lat))], crs=4326).to_crs(crs).iloc[0]
     down, twins = plants_downstream(line, s0, plants)
-    osm_n = 0
+    osm_n, mine = 0, []
     if use_osm:
         seg = hc.downstream_piece(line, geo["outlet"], WINDOW_M + 500)
         osm = [{"id": i, "name": n, "source": "OpenStreetMap", "pt": p} for i, n, p in ro.osm_hydro_plants(seg, crs, session)]
         osm_n = len(osm)
         skip = max(OWN_OSM_M, float(getattr(row, "snap_dist_m", 0) or 0) + SAME_SITE_M)
+        mine = [o for o in osm if same_name(row.name, o["name"])]
+        if mine:
+            osm = [o for o in osm if o not in mine]
         d2, _ = plants_downstream(line, s0, osm, own_xy=own, own_skip=skip, line_tol=ro.PLANT_AROUND_M)
         down = sorted(down + d2, key=lambda d: d["dist_km"])
     water, lines = ro.osm_water_and_lines(ro.bbox_lonlat(reach, crs), session)
@@ -129,6 +145,8 @@ def run_site(row, by_id, allp, session, use_osm=True):
     t, basis, flags = classify_control(down, rf, lf, ends_km)
     if twins:
         flags.append(f"other JRC entries at the same site (within {SAME_SITE_M} m): {twins}")
+    if use_osm and mine:
+        flags.append(f"OSM features named like this plant ignored as 'next plant': {[o['name'] for o in mine][:3]}")
     if not geo["outlet_verified"]:
         flags.append("outlet not verified (snapped plant point)")
     reg = hc.regulated_low_flow(getattr(row, "type", None), t)
@@ -155,11 +173,18 @@ def selftest():
           {"id": "OFF", "name": "off", "source": "JRC", "pt": Point(5000, 3000)}]    # far from the line
     down, twins = plants_downstream(line, 1000, pl)
     assert [d["id"] for d in down] == ["B"] and down[0]["dist_km"] == 8.0 and twins == ["TWIN"], (down, twins)
+    d_o, t_o = plants_downstream(line, 1000, [{"id": "OLIDAN", "name": "o", "source": "JRC", "pt": Point(1630, 0)}])
+    assert d_o == [] and t_o == ["OLIDAN"]                                       # 0.63 km: same complex
     # own OSM powerhouse 700 m from the JRC point is skipped, a real one 5 km down is kept
     osm = [{"id": "osm:own", "name": "own", "source": "OSM", "pt": Point(1700, 100)},
            {"id": "osm:far", "name": "far", "source": "OSM", "pt": Point(6000, 50)}]
     d2, _ = plants_downstream(line, 1000, osm, own_xy=Point(1000, 0), own_skip=1000, line_tol=500)
     assert [d["id"] for d in d2] == ["osm:far"]
+    # own plant in OSM under a slightly different name is recognised; other plants are not
+    assert same_name("Boden Boden Hydroelectric Power Station Sweden", "Bodens Kraftstaton")
+    assert same_name("Hojum Hojum Hydroelectric", "Hojums kraftverk") and same_name("Älvkarleby", "Älvkarleby kraftverk")
+    assert not same_name("Vittjärv Vittjarv Hydro", "Bodens Kraftstaton") and not same_name("Näs", "Näsby kraftverk")
+    assert not same_name("Olidan", None)
     # reservoir polygon covering 600 m of a 1 km reach
     reach = LineString([(1000, 0), (2000, 0)])
     poly = Polygon([(1400, -100), (3000, -100), (3000, 100), (1400, 100)])

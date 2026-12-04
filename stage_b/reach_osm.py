@@ -210,6 +210,9 @@ def refine_reach(geo, lines, max_d=REFINE_MAX_M, length=1000.0):
     line = LineString(coords)
     s0 = line.project(ref)
     reach = substring(line, s0, min(s0 + length, line.length))
+    if reach.geom_type != "LineString" or reach.length < 0.5 * length:
+        g["reach_flags"].append(f"OSM centreline gives only {reach.length:.0f} m below the outlet: reach follows HydroRIVERS")
+        return g
     hr = geo["line"]                       # the whole traced HydroRIVERS line, not just its 1 km reach
     a_, b_ = reach.interpolate(0), reach.interpolate(reach.length)
     back = hr.project(b_) < hr.project(a_) - 100 if reach.length > 300 else False
@@ -305,6 +308,10 @@ def selftest():
     assert all(abs(y - (y0 - 600)) < 0.5 for y in ys) and abs(r["reach"].coords[0][0] - (x0 + 500)) < 0.5
     r = refine_reach(g2, ways(-600, reverse=True))
     assert r["reach_source"].startswith("HydroRIVERS") and "against" in r["reach_flags"][0], r["reach_flags"]
+    # centreline that ends at the outlet point (Hojum case): zero-length piece -> HydroRIVERS, no crash
+    r = refine_reach(g2, ways(-600).iloc[:1].assign(geometry=lambda d: d.geometry.apply(
+        lambda ln: __import__("shapely.ops", fromlist=["substring"]).substring(ln, 0, ln.length * 0.4))))
+    assert r["reach_source"].startswith("HydroRIVERS") and "only" in r["reach_flags"][0], r["reach_flags"]
     r = refine_reach(g2, None)
     assert r["reach_source"].startswith("HydroRIVERS") and r["reach_flags"]
     r = refine_reach(g2, ways(-2500))
