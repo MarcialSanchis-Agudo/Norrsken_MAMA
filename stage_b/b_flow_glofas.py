@@ -99,8 +99,10 @@ def flow_priors(q50, q95, band, src, regulated=(False, "")):
             e = {"dist": "lognormal", "median": round(val / b["median_divisor"], 2), "gsd": b["gsd"], "kind": "model",
                  "source": (f"{src}; band from GloFAS/measured {key} at SMHI {', '.join(band['stations'])} "
                             f"({band['years'][0]}-{band['years'][1]}), ratios {b['ratios']}, gsd covers them"
-                            + (f"; median corrected downward by mean ratio {b['median_divisor']} (GloFAS overestimated "
-                               f"{key} at all stations)" if b["corrected"] else "; no median correction"))}
+                            + (f"; median = GloFAS / {b['median_divisor']} (mean ratio): GloFAS "
+                               f"{'overestimated' if b['median_divisor'] > 1 else 'underestimated'} {key} at all "
+                               f"{len(b['ratios'])} stations; correction comes from {len(b['ratios'])} regulated Swedish "
+                               f"stations, applied Europe-wide" if b["corrected"] else "; no median correction"))}
         else:
             e = {"dist": "point", "value": round(val, 2), "kind": "model",
                  "source": f"{src}; no flow band yet (run validate_smhi_obs.py)"}
@@ -256,11 +258,11 @@ def selftest():
     assert abs(compare(1.5 * s, s)["mean_ratio"] - 1.5) < 1e-9
     # priors with band: lognormal around GloFAS / divisor; regulated sites say "do not use Q95 for depth"
     band = {"stations": ["A 1", "B 2"], "years": [2010, 2024],
-            "Q50": {"ratios": [0.8, 0.9], "median_divisor": 1.0, "gsd": 1.25, "corrected": False},
+            "Q50": {"ratios": [0.8, 0.9], "median_divisor": 0.85, "gsd": 1.25, "corrected": True},
             "Q95": {"ratios": [1.4, 1.6], "median_divisor": 1.5, "gsd": 1.07, "corrected": True}}
     pr = flow_priors(300.0, 150.0, band, "src", (True, "JRC type HDAM (storage dam)"))
-    assert pr["Q50_m3s"]["median"] == 300.0 and pr["Q95_m3s"]["median"] == 100.0 and pr["Q95_m3s"]["kind"] == "model"
-    assert "corrected downward" in pr["Q95_m3s"]["source"] and "do not use Q95" in pr["Q95_m3s"]["source"]
+    assert abs(pr["Q50_m3s"]["median"] - 352.94) < 0.01 and "underestimated Q50" in pr["Q50_m3s"]["source"] and pr["Q95_m3s"]["median"] == 100.0 and pr["Q95_m3s"]["kind"] == "model"
+    assert "overestimated Q95" in pr["Q95_m3s"]["source"] and "regulated Swedish" in pr["Q95_m3s"]["source"] and "do not use Q95" in pr["Q95_m3s"]["source"]
     assert "do not use Q95" not in pr["Q50_m3s"]["source"]
     pr = flow_priors(300.0, 150.0, None, "src")
     assert pr["Q50_m3s"]["dist"] == "point" and pr["Q95_m3s"]["value"] < pr["Q50_m3s"]["value"]

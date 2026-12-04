@@ -8,8 +8,9 @@ Stations (SMHI open hydro-obs API, parameter 1 = daily, corrected-archive):
 Needs auto/stage_b/<id>/discharge.csv and smhi_compare.json, i.e. run first:
   python stage_b/b_flow_glofas.py --ids H716 H361 H48 --validate-smhi
 Writes auto/flow_band.json: GloFAS/measured ratios and the lognormal band that b_flow_glofas.py puts into
-priors.json (Q50_m3s, Q95_m3s). Band rule (Filip, 2026-12-04): spread covers the observed ratios;
-the Q95 median is divided by the mean ratio only if GloFAS overestimates Q95 at all stations.
+priors.json (Q50_m3s, Q95_m3s). Band rule (Filip, 2026-12-04): gsd covers the observed (uncorrected)
+ratios; the median is divided by the mean ratio only if GloFAS errs the same way at all stations:
+Q50 if it underestimates everywhere, Q95 if it overestimates everywhere.
 Usage: python validate_smhi_obs.py [--selftest]
 """
 import io, json, math, sys
@@ -46,13 +47,15 @@ def stats3(s):
     return {"mean": st["Q_mean"], "Q50": st["Q50"], "Q95": st["Q95_exceeded"]}
 
 
-def band(ratios, allow_correction):
-    """Lognormal band from model/measured ratios. Returns divisor for the median and gsd that covers all ratios."""
-    corr = allow_correction and all(r > 1 for r in ratios)
+def band(ratios, direction):
+    """Lognormal band from model/measured ratios. direction: 'over' corrects only if all ratios > 1,
+    'under' only if all < 1, None never. gsd covers the uncorrected ratios (kept wide on purpose)."""
+    corr = (direction == "over" and all(r > 1 for r in ratios)) or (direction == "under" and all(r < 1 for r in ratios))
     c = sum(ratios) / len(ratios) if corr else 1.0
-    gsd = max(GSD_FLOOR, math.exp(max(abs(math.log(r / c)) for r in ratios)))
+    gsd = max(GSD_FLOOR, math.exp(max(abs(math.log(r)) for r in ratios)))
     return {"ratios": [round(r, 3) for r in ratios], "mean_ratio": round(sum(ratios) / len(ratios), 3),
-            "corrected": corr, "median_divisor": round(c, 3), "gsd": round(gsd, 3)}
+            "corrected": corr, "direction": direction, "median_divisor": round(c, 3), "gsd": round(gsd, 3),
+            "n_stations": len(ratios)}
 
 
 def run():
@@ -80,18 +83,25 @@ def run():
             r[f"shype/obs_{k}"] = round(ss[k] / so[k], 3)
         r["r_daily_glofas"] = round(float(j.glofas.corr(j.obs)), 3)
         r["r_daily_shype"] = round(float(j.shype.corr(j.obs)), 3)
+        ar = sc.get("area_ratio_smhi_hr")
+        r["note"] = (f"S-HYPE subcatchment {sc['subid']} drains {ar:.2f} x the HydroRIVERS area: likely the wrong "
+                     f"subcatchment (04_auto_screen.pick_by_area); S-HYPE ratios here are not meaningful. "
+                     f"Does not affect the main pipeline (GloFAS)." if ar and not (1 / 1.5 <= ar <= 1.5) else "")
         rows.append(r)
     t = pd.DataFrame(rows)
     out = {"date": pd.Timestamp.now().strftime("%Y-%m-%d"), "years": list(hc.YEARS),
            "stations": [r["station"] for r in rows], "per_station": rows,
-           "Q50": band(list(t["glofas/obs_Q50"]), allow_correction=False),
-           "Q95": band(list(t["glofas/obs_Q95"]), allow_correction=True)}
+           "Q50": band(list(t["glofas/obs_Q50"]), "under"),
+           "Q95": band(list(t["glofas/obs_Q95"]), "over")}
     hc.AUTO.mkdir(exist_ok=True)
     BAND_JSON.write_text(json.dumps(out, indent=1, ensure_ascii=False))
     cols = ["station", "plant", "n_days", "obs_mean", "glofas/obs_mean", "shype/obs_mean", "glofas/obs_Q50",
             "shype/obs_Q50", "glofas/obs_Q95", "shype/obs_Q95", "r_daily_glofas", "r_daily_shype", "shype_area_ratio"]
     with pd.option_context("display.width", 250):
         print(t[cols].to_string(index=False))
+    for r in rows:
+        if r["note"]:
+            print(f"NOTE {r['station']} ({r['plant']}): {r['note']}")
     print(f"\nQ50 band: {out['Q50']}\nQ95 band: {out['Q95']}\nwritten {BAND_JSON}")
 
 
@@ -103,12 +113,15 @@ def selftest():
     s, meta, q = parse_obs(txt)
     assert list(s.values) == [343.0, 459.5] and meta["StationsId"] == "1" and q == {"G": 3}
     st = stats3(pd.Series(range(1, 366), dtype=float)); assert st["Q95"] < st["Q50"]
-    b = band([1.3, 1.6, 1.2], True)                   # all overestimate -> corrected by mean 1.367
-    assert b["corrected"] and abs(b["median_divisor"] - 4.1 / 3) < 1e-3
+    b = band([1.3, 1.6, 1.2], "over")                 # all overestimate -> corrected by mean 1.367
+    assert b["corrected"] and abs(b["median_divisor"] - 4.1 / 3) < 1e-3 and abs(b["gsd"] - 1.6) < 1e-9
     assert all(1 / b["gsd"] - 1e-9 <= r / b["median_divisor"] <= b["gsd"] + 1e-9 for r in b["ratios"])
-    b = band([1.3, 0.8, 1.2], True)                   # mixed -> no correction, spread covers 0.8 and 1.3
+    assert not band([1.3, 1.6, 1.2], "under")["corrected"]
+    b = band([0.803, 0.861, 0.985], "under")          # the observed Q50 case: divisor 0.883, gsd 1.245
+    assert b["corrected"] and abs(b["median_divisor"] - 0.883) < 1e-3 and abs(b["gsd"] - 1.245) < 1e-3
+    b = band([1.3, 0.8, 1.2], "over")                 # mixed -> no correction, spread covers 0.8 and 1.3
     assert not b["corrected"] and b["median_divisor"] == 1.0 and abs(b["gsd"] - 1.3) < 1e-9
-    assert band([1.0, 1.02, 0.99], False)["gsd"] == GSD_FLOOR
+    assert band([1.0, 1.02, 0.99], None)["gsd"] == GSD_FLOOR
     print("validate_smhi_obs selftest ok")
 
 
