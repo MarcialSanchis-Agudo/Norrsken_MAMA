@@ -1,0 +1,63 @@
+{
+ "id": "H2031",
+ "name": "Svartafors",
+ "river": "Motalaström",
+ "plant": {
+  "P_MW": 4.62483826327775,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.450011,
+  "lon": 15.491865,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 4516,
+  "upstream_km2": 3420.7428959999997,
+  "point_subid": 4516,
+  "needs_map_check": true,
+  "alternatives": [
+   4505,
+   4600
+  ],
+  "chain": [
+   {
+    "subid": 4516,
+    "name": "Mynnar i Svartån",
+    "area_km2": 8.858922,
+    "up_km2": 3411.883974,
+    "degree_of_regulation": 0.33215813561998586,
+    "has_lake": false,
+    "down": 4505
+   },
+   {
+    "subid": 4505,
+    "name": "Svartån",
+    "area_km2": 13.616388,
+    "up_km2": 3420.742896,
+    "degree_of_regulation": 0.33124050790033666,
+    "has_lake": false,
+    "down": 4600
+   },
+   {
+    "subid": 4600,
+    "name": "Utloppet av Roxen",
+    "area_km2": 230.401491,
+    "up_km2": 12926.988534713644,
+    "degree_of_regulation": 0.4634952981287346,
+    "has_lake": true,
+    "down": 4627
+   }
+  ]
+ }
+}

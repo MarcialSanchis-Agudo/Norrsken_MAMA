@@ -1,0 +1,63 @@
+{
+ "id": "H1009",
+ "name": "Granfors",
+ "river": "Sävarån",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.1833333,
+  "lon": 20.3833333,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16730,
+  "upstream_km2": 943.5565230000001,
+  "point_subid": 16931,
+  "needs_map_check": true,
+  "alternatives": [
+   16931,
+   16340
+  ],
+  "chain": [
+   {
+    "subid": 16931,
+    "name": "Gravan",
+    "area_km2": 25.809057,
+    "up_km2": 64.258533,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16730
+   },
+   {
+    "subid": 16730,
+    "name": "Sävarån",
+    "area_km2": 72.531459,
+    "up_km2": 871.025064,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16340
+   },
+   {
+    "subid": 16340,
+    "name": "Namn saknas",
+    "area_km2": 0.902183,
+    "up_km2": 1097.462606,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16321
+   }
+  ]
+ }
+}

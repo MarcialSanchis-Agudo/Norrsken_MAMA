@@ -1,0 +1,63 @@
+{
+ "id": "H773",
+ "name": "Kymmen",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 56.0,
+  "type": "HPHS",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.974327,
+  "lon": 12.757321,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 8120,
+  "upstream_km2": 672.34237999,
+  "point_subid": 8120,
+  "needs_map_check": true,
+  "alternatives": [
+   8118,
+   8145
+  ],
+  "chain": [
+   {
+    "subid": 8120,
+    "name": "Utloppet av Kymmen",
+    "area_km2": 49.49103,
+    "up_km2": 622.85134999,
+    "degree_of_regulation": 0.31095609016681797,
+    "has_lake": true,
+    "down": 8118
+   },
+   {
+    "subid": 8118,
+    "name": "Kymsälven",
+    "area_km2": 5.4611,
+    "up_km2": 6.723423799900006,
+    "degree_of_regulation": 0.18255477900570075,
+    "has_lake": false,
+    "down": 8145
+   },
+   {
+    "subid": 8145,
+    "name": "Granån",
+    "area_km2": 17.647534,
+    "up_km2": 35.2704181199,
+    "degree_of_regulation": 0.04401550722279424,
+    "has_lake": false,
+    "down": 8047
+   }
+  ]
+ }
+}

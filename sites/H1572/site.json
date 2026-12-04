@@ -1,0 +1,63 @@
+{
+ "id": "H1572",
+ "name": "Traryd",
+ "river": "Lagan",
+ "plant": {
+  "P_MW": 14.4,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 56.584337,
+  "lon": 13.756098,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 968,
+  "upstream_km2": 5165.25493,
+  "point_subid": 968,
+  "needs_map_check": false,
+  "alternatives": [
+   871,
+   806
+  ],
+  "chain": [
+   {
+    "subid": 968,
+    "name": "Namn saknas",
+    "area_km2": 22.906155,
+    "up_km2": 5142.348775,
+    "degree_of_regulation": 0.22924556432749077,
+    "has_lake": true,
+    "down": 871
+   },
+   {
+    "subid": 871,
+    "name": "Vid mätstation Lagan, nedströms Timfors",
+    "area_km2": 57.21345,
+    "up_km2": 5212.699895,
+    "degree_of_regulation": 0.22425096252965931,
+    "has_lake": false,
+    "down": 806
+   },
+   {
+    "subid": 806,
+    "name": "Mynnar i Tånnerydsdammen",
+    "area_km2": 4.664957,
+    "up_km2": 5410.507202,
+    "degree_of_regulation": 0.21785356868830782,
+    "has_lake": false,
+    "down": 805
+   }
+  ]
+ }
+}

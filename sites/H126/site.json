@@ -1,0 +1,63 @@
+{
+ "id": "H126",
+ "name": "Trängslet Trangslet G1 - Trängslet Hydroelectric Power Plant Sweden",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 330.0,
+  "type": "HDAM",
+  "dam_height_m": 125.0,
+  "annual_GWh": 670.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.3816449999999,
+  "lon": 13.731379,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 11215,
+  "upstream_km2": 4527.245076,
+  "point_subid": 11215,
+  "needs_map_check": false,
+  "alternatives": [
+   10922,
+   10840
+  ],
+  "chain": [
+   {
+    "subid": 11215,
+    "name": "Utloppet av Trängseldammen",
+    "area_km2": 253.129936,
+    "up_km2": 4274.11514,
+    "degree_of_regulation": 0.4331346748842237,
+    "has_lake": true,
+    "down": 10922
+   },
+   {
+    "subid": 10922,
+    "name": "Österdalälven",
+    "area_km2": 26.30084,
+    "up_km2": 4493.7104092399995,
+    "degree_of_regulation": 0.4256439623061163,
+    "has_lake": false,
+    "down": 10840
+   },
+   {
+    "subid": 10840,
+    "name": "Namn saknas",
+    "area_km2": 26.864965,
+    "up_km2": 4645.51595284,
+    "degree_of_regulation": 0.4215465733420112,
+    "has_lake": true,
+    "down": 10807
+   }
+  ]
+ }
+}

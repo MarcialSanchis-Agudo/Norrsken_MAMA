@@ -1,0 +1,63 @@
+{
+ "id": "H175",
+ "name": "Porsi Porsi G3 - Porsi Hydroelectric Power Plant Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 274.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": 1147.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.428961,
+  "lon": 20.653796,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22084,
+  "upstream_km2": 21717.22194902765,
+  "point_subid": 22084,
+  "needs_map_check": false,
+  "alternatives": [
+   21298,
+   20929
+  ],
+  "chain": [
+   {
+    "subid": 22084,
+    "name": "Luleälven",
+    "area_km2": 100.143184,
+    "up_km2": 21617.07876502765,
+    "degree_of_regulation": 0.7060217537573852,
+    "has_lake": true,
+    "down": 21298
+   },
+   {
+    "subid": 21298,
+    "name": "Luleälven",
+    "area_km2": 233.519917,
+    "up_km2": 23938.32518402765,
+    "degree_of_regulation": 0.6614745392622965,
+    "has_lake": true,
+    "down": 20929
+   },
+   {
+    "subid": 20929,
+    "name": "Vid mätstation VITTJÄRVS KRV",
+    "area_km2": 0.030158,
+    "up_km2": 24178.035665027648,
+    "degree_of_regulation": 0.6613816762199675,
+    "has_lake": false,
+    "down": 20885
+   }
+  ]
+ }
+}

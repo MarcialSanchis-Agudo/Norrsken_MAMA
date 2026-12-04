@@ -1,0 +1,63 @@
+{
+ "id": "H1445",
+ "name": "Yngeredsfors",
+ "river": "Ätran",
+ "plant": {
+  "P_MW": 18.8,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 57.0531,
+  "lon": 12.778165,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 1724,
+  "upstream_km2": 2570.284074,
+  "point_subid": 1724,
+  "needs_map_check": true,
+  "alternatives": [
+   1668,
+   1679
+  ],
+  "chain": [
+   {
+    "subid": 1724,
+    "name": "Vid mätstation YNGEREDSFORSEN",
+    "area_km2": 12.892048,
+    "up_km2": 2557.392026,
+    "degree_of_regulation": 0.07221702493785911,
+    "has_lake": false,
+    "down": 1668
+   },
+   {
+    "subid": 1668,
+    "name": "Yngeredsforsfallet",
+    "area_km2": 3.915577,
+    "up_km2": 311.74940708194254,
+    "degree_of_regulation": 0.06946969477105014,
+    "has_lake": false,
+    "down": 1679
+   },
+   {
+    "subid": 1679,
+    "name": "Utloppet av Ätraforsdammen",
+    "area_km2": 16.524251,
+    "up_km2": 2579.33033,
+    "degree_of_regulation": 0.07134582424761997,
+    "has_lake": false,
+    "down": 1711
+   }
+  ]
+ }
+}

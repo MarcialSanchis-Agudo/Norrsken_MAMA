@@ -1,0 +1,63 @@
+{
+ "id": "H395",
+ "name": "Korsselbränna",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 130.0,
+  "type": "HROR",
+  "dam_height_m": 20.0,
+  "annual_GWh": 428.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.4674469999999,
+  "lon": 15.532646,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 17525,
+  "upstream_km2": 2363.41666254075,
+  "point_subid": 17525,
+  "needs_map_check": false,
+  "alternatives": [
+   17044,
+   16722
+  ],
+  "chain": [
+   {
+    "subid": 17525,
+    "name": "Saxån",
+    "area_km2": 100.121294,
+    "up_km2": 2263.29536854075,
+    "degree_of_regulation": 0.4975702464041651,
+    "has_lake": false,
+    "down": 17044
+   },
+   {
+    "subid": 17044,
+    "name": "Utloppet av Tåsjön",
+    "area_km2": 258.440739,
+    "up_km2": 2662.90640383,
+    "degree_of_regulation": 0.5815240255673979,
+    "has_lake": true,
+    "down": 16722
+   },
+   {
+    "subid": 16722,
+    "name": "Mynnar i Tåsjöån",
+    "area_km2": 0.32364,
+    "up_km2": 2921.34714283,
+    "degree_of_regulation": 0.5814914821347072,
+    "has_lake": false,
+    "down": 16687
+   }
+  ]
+ }
+}

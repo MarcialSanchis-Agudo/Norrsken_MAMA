@@ -1,0 +1,63 @@
+{
+ "id": "H326",
+ "name": "Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power Plant Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 155.0,
+  "type": "HDAM",
+  "dam_height_m": 25.0,
+  "annual_GWh": 753.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.266912,
+  "lon": 17.204441,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14467,
+  "upstream_km2": 20385.141867621733,
+  "point_subid": 14548,
+  "needs_map_check": true,
+  "alternatives": [
+   14548,
+   14386
+  ],
+  "chain": [
+   {
+    "subid": 14548,
+    "name": "Mynnar i Ångermanälven",
+    "area_km2": 5.243431,
+    "up_km2": 1286.0565931302895,
+    "degree_of_regulation": 0.3215470796045646,
+    "has_lake": false,
+    "down": 14467
+   },
+   {
+    "subid": 14467,
+    "name": "Ångermanälven",
+    "area_km2": 17.895088,
+    "up_km2": 20367.24677962173,
+    "degree_of_regulation": 0.321677490959903,
+    "has_lake": false,
+    "down": 14386
+   },
+   {
+    "subid": 14386,
+    "name": "Ångermanälven",
+    "area_km2": 31.300388,
+    "up_km2": 29224.05957986953,
+    "degree_of_regulation": 0.3453000300725606,
+    "has_lake": false,
+    "down": 14358
+   }
+  ]
+ }
+}

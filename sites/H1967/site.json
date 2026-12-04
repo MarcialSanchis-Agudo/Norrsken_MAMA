@@ -1,0 +1,63 @@
+{
+ "id": "H1967",
+ "name": "Balforsens krv",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 7.30237620517539,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.655189,
+  "lon": 18.48563,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18089,
+  "upstream_km2": 11557.644655999999,
+  "point_subid": 18089,
+  "needs_map_check": true,
+  "alternatives": [
+   17992,
+   17955
+  ],
+  "chain": [
+   {
+    "subid": 18089,
+    "name": "Namn saknas",
+    "area_km2": 52.770125,
+    "up_km2": 11504.874531,
+    "degree_of_regulation": 0.5283828662648921,
+    "has_lake": true,
+    "down": 17992
+   },
+   {
+    "subid": 17992,
+    "name": "Namn saknas",
+    "area_km2": 0.117414,
+    "up_km2": 445.99748732459784,
+    "degree_of_regulation": 0.5283015142148356,
+    "has_lake": false,
+    "down": 17955
+   },
+   {
+    "subid": 17955,
+    "name": "Namn saknas",
+    "area_km2": 21.951671,
+    "up_km2": 11585.964102,
+    "degree_of_regulation": 0.5269911856586601,
+    "has_lake": true,
+    "down": 17947
+   }
+  ]
+ }
+}

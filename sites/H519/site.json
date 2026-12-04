@@ -1,0 +1,63 @@
+{
+ "id": "H519",
+ "name": "Umluspen",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 100.0,
+  "type": "HDAM",
+  "dam_height_m": 24.0,
+  "annual_GWh": 374.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.095,
+  "lon": 17.101667,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19269,
+  "upstream_km2": 8373.83450383,
+  "point_subid": 19269,
+  "needs_map_check": true,
+  "alternatives": [
+   18922,
+   18861
+  ],
+  "chain": [
+   {
+    "subid": 19269,
+    "name": "Utloppet av Storuman,Stuora Ubmeje",
+    "area_km2": 485.271596,
+    "up_km2": 7888.56290783,
+    "degree_of_regulation": 0.6411028413830334,
+    "has_lake": true,
+    "down": 18922
+   },
+   {
+    "subid": 18922,
+    "name": "Mynnar i Stenselet,Geärggiesuvvane",
+    "area_km2": 1.83343,
+    "up_km2": 320.11771715163405,
+    "degree_of_regulation": 0.6390253573510003,
+    "has_lake": false,
+    "down": 18861
+   },
+   {
+    "subid": 18861,
+    "name": "Utloppet av Stenselet,Geärggiesuvvane",
+    "area_km2": 34.124195,
+    "up_km2": 9119.82016283,
+    "degree_of_regulation": 0.6019200771559645,
+    "has_lake": true,
+    "down": 18862
+   }
+  ]
+ }
+}

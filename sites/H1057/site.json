@@ -1,0 +1,63 @@
+{
+ "id": "H1057",
+ "name": "Letten",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 36.0,
+  "type": "HPHS",
+  "dam_height_m": 16.0,
+  "annual_GWh": 65.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.7122069999999,
+  "lon": 12.667535,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9898,
+  "upstream_km2": 213.4140179608801,
+  "point_subid": 9898,
+  "needs_map_check": true,
+  "alternatives": [
+   9977,
+   10038
+  ],
+  "chain": [
+   {
+    "subid": 9898,
+    "name": "Utloppet av Letten",
+    "area_km2": 63.766817,
+    "up_km2": 149.6472009608801,
+    "degree_of_regulation": 2.001230735259697,
+    "has_lake": true,
+    "down": 9977
+   },
+   {
+    "subid": 9977,
+    "name": "Lettan",
+    "area_km2": 27.678662,
+    "up_km2": 2.134140179608803,
+    "degree_of_regulation": 0.1601461936760451,
+    "has_lake": false,
+    "down": 10038
+   },
+   {
+    "subid": 10038,
+    "name": "Klarälven",
+    "area_km2": 132.744048,
+    "up_km2": 6968.02167492,
+    "degree_of_regulation": 0.1777289013685712,
+    "has_lake": false,
+    "down": 9840
+   }
+  ]
+ }
+}

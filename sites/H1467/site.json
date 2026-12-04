@@ -1,0 +1,63 @@
+{
+ "id": "H1467",
+ "name": "Turinge",
+ "river": "Norrström",
+ "plant": {
+  "P_MW": 18.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.2,
+  "lon": 17.45,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 6113,
+  "upstream_km2": 84.343121,
+  "point_subid": 6113,
+  "needs_map_check": false,
+  "alternatives": [
+   6184,
+   6203
+  ],
+  "chain": [
+   {
+    "subid": 6113,
+    "name": "Turingeån",
+    "area_km2": 23.49983,
+    "up_km2": 60.843291,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 6184
+   },
+   {
+    "subid": 6184,
+    "name": "Utloppet av Turingen",
+    "area_km2": 19.42752,
+    "up_km2": 84.343121,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 6203
+   },
+   {
+    "subid": 6203,
+    "name": "Mynnar i Mälaren",
+    "area_km2": 3.527595,
+    "up_km2": 103.770641,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 6324
+   }
+  ]
+ }
+}

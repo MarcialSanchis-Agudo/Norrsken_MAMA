@@ -1,0 +1,63 @@
+{
+ "id": "H1033",
+ "name": "Sikfors",
+ "river": "Piteälven",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.525764,
+  "lon": 21.183168,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19971,
+  "upstream_km2": 11230.526305,
+  "point_subid": 19971,
+  "needs_map_check": false,
+  "alternatives": [
+   19784,
+   19716
+  ],
+  "chain": [
+   {
+    "subid": 19971,
+    "name": "Vid mätstation Pite älv Bölebyn",
+    "area_km2": 68.238431,
+    "up_km2": 11162.287874,
+    "degree_of_regulation": 0.04111340947959961,
+    "has_lake": false,
+    "down": 19784
+   },
+   {
+    "subid": 19784,
+    "name": "Piteälven",
+    "area_km2": 0.684408,
+    "up_km2": 11233.401086,
+    "degree_of_regulation": 0.041106407534291525,
+    "has_lake": false,
+    "down": 19716
+   },
+   {
+    "subid": 19716,
+    "name": "Mynnar i Inrefjärden",
+    "area_km2": 66.825315,
+    "up_km2": 12211.252117,
+    "degree_of_regulation": 0.03839168434854833,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

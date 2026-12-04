@@ -1,0 +1,63 @@
+{
+ "id": "H977",
+ "name": "Dönje",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.389765,
+  "lon": 16.388557,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10962,
+  "upstream_km2": 1682.6702665127139,
+  "point_subid": 10990,
+  "needs_map_check": true,
+  "alternatives": [
+   10990,
+   10872
+  ],
+  "chain": [
+   {
+    "subid": 10990,
+    "name": "Rösteån",
+    "area_km2": 21.84117,
+    "up_km2": 447.87058437999997,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 10962
+   },
+   {
+    "subid": 10962,
+    "name": "Ljusnan",
+    "area_km2": 35.61689,
+    "up_km2": 1647.0533765127138,
+    "degree_of_regulation": 0.15499108002851328,
+    "has_lake": false,
+    "down": 10872
+   },
+   {
+    "subid": 10872,
+    "name": "Namn saknas",
+    "area_km2": 48.101018,
+    "up_km2": 17968.53531301532,
+    "degree_of_regulation": 0.18963008631782077,
+    "has_lake": true,
+    "down": 10820
+   }
+  ]
+ }
+}

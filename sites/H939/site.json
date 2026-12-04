@@ -1,0 +1,63 @@
+{
+ "id": "H939",
+ "name": "Bjurfors övre krv",
+ "river": "Norrström",
+ "plant": {
+  "P_MW": 42.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.0650492615305,
+  "lon": 15.9236633777618,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 8242,
+  "upstream_km2": 220.700535,
+  "point_subid": 8242,
+  "needs_map_check": false,
+  "alternatives": [
+   8138,
+   8073
+  ],
+  "chain": [
+   {
+    "subid": 8242,
+    "name": "Snytsboån",
+    "area_km2": 54.522912,
+    "up_km2": 166.177623,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 8138
+   },
+   {
+    "subid": 8138,
+    "name": "Utloppet av Snyten",
+    "area_km2": 22.653273,
+    "up_km2": 220.700535,
+    "degree_of_regulation": 0.0,
+    "has_lake": true,
+    "down": 8073
+   },
+   {
+    "subid": 8073,
+    "name": "Vid mätstation Kolbäcksån Ängelsberg",
+    "area_km2": 0.571212,
+    "up_km2": 243.353808,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 8061
+   }
+  ]
+ }
+}

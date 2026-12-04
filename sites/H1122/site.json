@@ -1,0 +1,63 @@
+{
+ "id": "H1122",
+ "name": "Karsefors",
+ "river": "Lagan",
+ "plant": {
+  "P_MW": 31.4,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 56.501729,
+  "lon": 13.11362,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 840,
+  "upstream_km2": 4730.949075667831,
+  "point_subid": 840,
+  "needs_map_check": false,
+  "alternatives": [
+   842,
+   858
+  ],
+  "chain": [
+   {
+    "subid": 840,
+    "name": "Namn saknas",
+    "area_km2": 1.141136,
+    "up_km2": 4729.80793966783,
+    "degree_of_regulation": 0.14099918850158438,
+    "has_lake": false,
+    "down": 842
+   },
+   {
+    "subid": 842,
+    "name": "Vid mätstation LAHOLMS KRV",
+    "area_km2": 9.506972,
+    "up_km2": 4774.80147566783,
+    "degree_of_regulation": 0.13948840424552592,
+    "has_lake": false,
+    "down": 858
+   },
+   {
+    "subid": 858,
+    "name": "Vid mätstation Lagan, nedströms Laholm",
+    "area_km2": 11.388993,
+    "up_km2": 4785.073390667831,
+    "degree_of_regulation": 0.13927013080621667,
+    "has_lake": false,
+    "down": 861
+   }
+  ]
+ }
+}

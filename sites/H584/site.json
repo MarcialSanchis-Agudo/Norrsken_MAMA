@@ -1,0 +1,63 @@
+{
+ "id": "H584",
+ "name": "Mittan",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 88.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.455954,
+  "lon": 13.197702,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12920,
+  "upstream_km2": 2568.72669448,
+  "point_subid": 12920,
+  "needs_map_check": false,
+  "alternatives": [
+   12868,
+   12897
+  ],
+  "chain": [
+   {
+    "subid": 12920,
+    "name": "Namn saknas",
+    "area_km2": 28.789612,
+    "up_km2": 2539.93708248,
+    "degree_of_regulation": 0.6288592677641464,
+    "has_lake": false,
+    "down": 12868
+   },
+   {
+    "subid": 12868,
+    "name": "Mynnar i Halvfardammen",
+    "area_km2": 3.339351,
+    "up_km2": 2568.72669448,
+    "degree_of_regulation": 0.6283034159365126,
+    "has_lake": false,
+    "down": 12897
+   },
+   {
+    "subid": 12897,
+    "name": "Utloppet av Halvfardammen",
+    "area_km2": 51.417093,
+    "up_km2": 2742.83048,
+    "degree_of_regulation": 0.5961381057767353,
+    "has_lake": true,
+    "down": 12875
+   }
+  ]
+ }
+}

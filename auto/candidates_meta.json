@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-04",
+ "countries": [
+  "SE"
+ ],
+ "min_mw": 10.0,
+ "candidates_per_country": 40,
+ "q_min_m3s": 20.0,
+ "snap_m": 500,
+ "far_snap_m": 2000,
+ "include_ids": [],
+ "proxy": "q_proxy = 0.8*Q_mean / (4.0*Q_mean^0.5); width is a rough Leopold-Maddock fit",
+ "sources": {
+  "plants": "https://raw.githubusercontent.com/energy-modelling-toolkit/hydro-power-database/master/data/jrc-hydro-power-plant-database.csv",
+  "rivers": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_eu_shp.zip"
+ },
+ "counts": {
+  "SE": {
+   "plants": 147,
+   "candidates": 40,
+   "dropped": {
+    "not in top 40 of country": 67,
+    "no river found (tier 1 or 2)": 17,
+    "Q_mean < 20 m3/s": 14,
+    "P < 10 MW": 9
+   }
+  }
+ }
+}

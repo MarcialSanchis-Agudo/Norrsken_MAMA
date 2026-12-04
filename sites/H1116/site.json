@@ -1,0 +1,63 @@
+{
+ "id": "H1116",
+ "name": "Laforsen",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 32.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.937373,
+  "lon": 15.521949,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 11880,
+  "upstream_km2": 12607.436540857534,
+  "point_subid": 11880,
+  "needs_map_check": false,
+  "alternatives": [
+   11782,
+   11705
+  ],
+  "chain": [
+   {
+    "subid": 11880,
+    "name": "Vid mätstation LJUSDAL",
+    "area_km2": 71.526137,
+    "up_km2": 12535.910403857533,
+    "degree_of_regulation": 0.20844427442806282,
+    "has_lake": false,
+    "down": 11782
+   },
+   {
+    "subid": 11782,
+    "name": "Ljusnan",
+    "area_km2": 29.801815,
+    "up_km2": 12669.553693857533,
+    "degree_of_regulation": 0.20756376933569667,
+    "has_lake": false,
+    "down": 11705
+   },
+   {
+    "subid": 11705,
+    "name": "Namn saknas",
+    "area_km2": 8.210781,
+    "up_km2": 12712.512476857533,
+    "degree_of_regulation": 0.207368285268289,
+    "has_lake": false,
+    "down": 11569
+   }
+  ]
+ }
+}

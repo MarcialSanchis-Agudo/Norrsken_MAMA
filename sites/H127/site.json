@@ -1,0 +1,63 @@
+{
+ "id": "H127",
+ "name": "Vietas Vietas G1 - Vietas Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 330.0,
+  "type": "HDAM",
+  "dam_height_m": 83.0,
+  "annual_GWh": 1010.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 67.493432,
+  "lon": 18.353512,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 24242,
+  "upstream_km2": 7784.761926,
+  "point_subid": 24406,
+  "needs_map_check": true,
+  "alternatives": [
+   24406,
+   24102
+  ],
+  "chain": [
+   {
+    "subid": 24406,
+    "name": "Viedásädno",
+    "area_km2": 21.812514,
+    "up_km2": 35.41425773100001,
+    "degree_of_regulation": 0.39796776305695636,
+    "has_lake": false,
+    "down": 24242
+   },
+   {
+    "subid": 24242,
+    "name": "Utloppet av Langas,Láŋas",
+    "area_km2": 239.790949,
+    "up_km2": 7544.970977,
+    "degree_of_regulation": 1.0619901791306303,
+    "has_lake": true,
+    "down": 24102
+   },
+   {
+    "subid": 24102,
+    "name": "Mynnar i Stora Lulevatten,Stuor Julevu",
+    "area_km2": 0.22062,
+    "up_km2": 7784.761926,
+    "degree_of_regulation": 1.0619813605130672,
+    "has_lake": false,
+    "down": 23779
+   }
+  ]
+ }
+}

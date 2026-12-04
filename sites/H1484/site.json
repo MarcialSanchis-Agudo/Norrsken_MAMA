@@ -1,0 +1,63 @@
+{
+ "id": "H1484",
+ "name": "Flasjön",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 17.3866100123223,
+  "type": "HDAM",
+  "dam_height_m": 55.0,
+  "annual_GWh": 64.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.0833333,
+  "lon": 13.9833333,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 8276,
+  "upstream_km2": 53.681452,
+  "point_subid": 8276,
+  "needs_map_check": false,
+  "alternatives": [
+   8260,
+   8346
+  ],
+  "chain": [
+   {
+    "subid": 8276,
+    "name": "Klammaälven",
+    "area_km2": 53.681452,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 8260
+   },
+   {
+    "subid": 8260,
+    "name": "Utloppet av Ulriksbergstjärnen",
+    "area_km2": 19.085237,
+    "up_km2": 61.828511,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 8346
+   },
+   {
+    "subid": 8346,
+    "name": "Utloppet av Deglunden",
+    "area_km2": 39.467502,
+    "up_km2": 80.913748,
+    "degree_of_regulation": 0.7958701182150449,
+    "has_lake": true,
+    "down": 8371
+   }
+  ]
+ }
+}

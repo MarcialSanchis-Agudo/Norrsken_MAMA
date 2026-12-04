@@ -1,0 +1,63 @@
+{
+ "id": "H361",
+ "name": "Lasele",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 140.0,
+  "type": "HDAM",
+  "dam_height_m": 25.0,
+  "annual_GWh": 700.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.5554079999999,
+  "lon": 16.8403049999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15074,
+  "upstream_km2": 19589.622817679752,
+  "point_subid": 15171,
+  "needs_map_check": true,
+  "alternatives": [
+   15171,
+   14954
+  ],
+  "chain": [
+   {
+    "subid": 15171,
+    "name": "Mynnar i Ångermanälven",
+    "area_km2": 6.631549,
+    "up_km2": 1265.9032592660437,
+    "degree_of_regulation": 0.28364363665400705,
+    "has_lake": false,
+    "down": 15074
+   },
+   {
+    "subid": 15074,
+    "name": "Ångermanälven",
+    "area_km2": 26.622293,
+    "up_km2": 19563.000524679752,
+    "degree_of_regulation": 0.3283613766128841,
+    "has_lake": false,
+    "down": 14954
+   },
+   {
+    "subid": 14954,
+    "name": "Ångermanälven",
+    "area_km2": 26.111334,
+    "up_km2": 19960.796708621732,
+    "degree_of_regulation": 0.3257397730747962,
+    "has_lake": true,
+    "down": 14916
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "H450",
+ "name": "Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 125.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": 510.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.5636805,
+  "lon": 17.44205,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9661,
+  "upstream_km2": 28872.1346892527,
+  "point_subid": 9661,
+  "needs_map_check": false,
+  "alternatives": [],
+  "chain": [
+   {
+    "subid": 9661,
+    "name": "Dalälven",
+    "area_km2": 17.624031,
+    "up_km2": 28854.5106582527,
+    "degree_of_regulation": 0.23732966514927725,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

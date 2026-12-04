@@ -1,0 +1,63 @@
+{
+ "id": "H530",
+ "name": "Grundfors",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 100.0,
+  "type": "HDAM",
+  "dam_height_m": 30.0,
+  "annual_GWh": 462.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.9687,
+  "lon": 17.54421,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18774,
+  "upstream_km2": 9425.89767583,
+  "point_subid": 18774,
+  "needs_map_check": false,
+  "alternatives": [
+   18679,
+   18532
+  ],
+  "chain": [
+   {
+    "subid": 18774,
+    "name": "Utloppet av Barselet,Bárjieksuvvane",
+    "area_km2": 60.980798,
+    "up_km2": 9364.916877829999,
+    "degree_of_regulation": 0.59062723661018,
+    "has_lake": true,
+    "down": 18679
+   },
+   {
+    "subid": 18679,
+    "name": "Umeälven",
+    "area_km2": 2.571394,
+    "up_km2": 9576.66108683,
+    "degree_of_regulation": 0.5840443186599195,
+    "has_lake": false,
+    "down": 18532
+   },
+   {
+    "subid": 18532,
+    "name": "Utloppet av Blåviken",
+    "area_km2": 246.257404,
+    "up_km2": 11228.987747,
+    "degree_of_regulation": 0.5307957875844685,
+    "has_lake": true,
+    "down": 18146
+   }
+  ]
+ }
+}

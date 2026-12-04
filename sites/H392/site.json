@@ -1,0 +1,63 @@
+{
+ "id": "H392",
+ "name": "Vargfors Vargfors Hydroelectric Power Station Sweden - Vargfors Hydroelectric Power Station Sweden",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 131.0,
+  "type": "HDAM",
+  "dam_height_m": 45.0,
+  "annual_GWh": 410.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.0222165,
+  "lon": 19.682859,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19017,
+  "upstream_km2": 7679.128070000001,
+  "point_subid": 19017,
+  "needs_map_check": true,
+  "alternatives": [
+   18912,
+   18903
+  ],
+  "chain": [
+   {
+    "subid": 19017,
+    "name": "Utloppet av Vargforsdammen",
+    "area_km2": 47.705651,
+    "up_km2": 7631.422419,
+    "degree_of_regulation": 0.7404630111286257,
+    "has_lake": true,
+    "down": 18912
+   },
+   {
+    "subid": 18912,
+    "name": "Mynnar i Skellefteälven",
+    "area_km2": 0.341966,
+    "up_km2": 29.945128507112592,
+    "degree_of_regulation": 0.7354751221200745,
+    "has_lake": false,
+    "down": 18903
+   },
+   {
+    "subid": 18903,
+    "name": "Skellefteälven",
+    "area_km2": 2.994268,
+    "up_km2": 7726.623655,
+    "degree_of_regulation": 0.7378311674891929,
+    "has_lake": false,
+    "down": 18809
+   }
+  ]
+ }
+}

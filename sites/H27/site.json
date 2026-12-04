@@ -1,0 +1,63 @@
+{
+ "id": "H27",
+ "name": "Harsprånget Harspranget G1 - Harspranget Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 871.0,
+  "type": "HDAM",
+  "dam_height_m": 107.0,
+  "annual_GWh": 2150.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.8853089999999,
+  "lon": 19.818399,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 23181,
+  "upstream_km2": 10277.013719,
+  "point_subid": 23277,
+  "needs_map_check": true,
+  "alternatives": [
+   23277,
+   23106
+  ],
+  "chain": [
+   {
+    "subid": 23277,
+    "name": "Namn saknas",
+    "area_km2": 11.316434,
+    "up_km2": 5.267243866734056,
+    "degree_of_regulation": 0.4667317493036839,
+    "has_lake": false,
+    "down": 23181
+   },
+   {
+    "subid": 23181,
+    "name": "Namn saknas",
+    "area_km2": 30.583675,
+    "up_km2": 10246.430044,
+    "degree_of_regulation": 1.0105689129003472,
+    "has_lake": true,
+    "down": 23106
+   },
+   {
+    "subid": 23106,
+    "name": "Namn saknas",
+    "area_km2": 1.493111,
+    "up_km2": 102.77013719000009,
+    "degree_of_regulation": 1.0035446784042905,
+    "has_lake": false,
+    "down": 23111
+   }
+  ]
+ }
+}

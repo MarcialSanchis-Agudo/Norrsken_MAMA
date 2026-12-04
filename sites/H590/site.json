@@ -1,0 +1,63 @@
+{
+ "id": "H590",
+ "name": "Randi",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 86.0,
+  "type": "HDAM",
+  "dam_height_m": 20.0,
+  "annual_GWh": 214.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.706406,
+  "lon": 19.516481,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22835,
+  "upstream_km2": 5662.7312227987995,
+  "point_subid": 22835,
+  "needs_map_check": false,
+  "alternatives": [
+   22872,
+   22853
+  ],
+  "chain": [
+   {
+    "subid": 22835,
+    "name": "Utloppet av Unna Sievnak",
+    "area_km2": 6.248678,
+    "up_km2": 5656.4825447988,
+    "degree_of_regulation": 0.5131226227633211,
+    "has_lake": false,
+    "down": 22872
+   },
+   {
+    "subid": 22872,
+    "name": "Mynnar i Klubbuddsjön,Sluppojávrre",
+    "area_km2": 0.59749,
+    "up_km2": 5471.974365787678,
+    "degree_of_regulation": 0.4900007534226835,
+    "has_lake": false,
+    "down": 22853
+   },
+   {
+    "subid": 22853,
+    "name": "Utloppet av Klubbuddsjön,Sluppojávrre",
+    "area_km2": 44.844704,
+    "up_km2": 5602.391048787677,
+    "degree_of_regulation": 0.366736383824492,
+    "has_lake": true,
+    "down": 22719
+   }
+  ]
+ }
+}

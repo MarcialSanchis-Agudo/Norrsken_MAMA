@@ -1,0 +1,63 @@
+{
+ "id": "H882",
+ "name": "Stensele",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 50.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.054381,
+  "lon": 17.231956,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18861,
+  "upstream_km2": 9153.94435783,
+  "point_subid": 18861,
+  "needs_map_check": false,
+  "alternatives": [
+   18862,
+   18774
+  ],
+  "chain": [
+   {
+    "subid": 18861,
+    "name": "Utloppet av Stenselet,Geärggiesuvvane",
+    "area_km2": 34.124195,
+    "up_km2": 9119.82016283,
+    "degree_of_regulation": 0.6019200771559645,
+    "has_lake": true,
+    "down": 18862
+   },
+   {
+    "subid": 18862,
+    "name": "Mynnar i Barselet,Bárjieksuvvane",
+    "area_km2": 23.429313,
+    "up_km2": 9154.36537983,
+    "degree_of_regulation": 0.6009886291095057,
+    "has_lake": true,
+    "down": 18774
+   },
+   {
+    "subid": 18774,
+    "name": "Utloppet av Barselet,Bárjieksuvvane",
+    "area_km2": 60.980798,
+    "up_km2": 9364.916877829999,
+    "degree_of_regulation": 0.59062723661018,
+    "has_lake": true,
+    "down": 18679
+   }
+  ]
+ }
+}

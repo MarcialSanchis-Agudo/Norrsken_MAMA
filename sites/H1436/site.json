@@ -1,0 +1,63 @@
+{
+ "id": "H1436",
+ "name": "Parki",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 20.0,
+  "type": "HDAM",
+  "dam_height_m": 28.0,
+  "annual_GWh": 86.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.830913,
+  "lon": 18.97472,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 23148,
+  "upstream_km2": 4787.232734,
+  "point_subid": 23148,
+  "needs_map_check": false,
+  "alternatives": [
+   22950,
+   22873
+  ],
+  "chain": [
+   {
+    "subid": 23148,
+    "name": "Utloppet av Skálkká",
+    "area_km2": 146.988636,
+    "up_km2": 4640.244098,
+    "degree_of_regulation": 0.5014998857474418,
+    "has_lake": true,
+    "down": 22950
+   },
+   {
+    "subid": 22950,
+    "name": "Utloppet av Bárgávrre",
+    "area_km2": 48.943589,
+    "up_km2": 4803.541599,
+    "degree_of_regulation": 0.5457508550622238,
+    "has_lake": true,
+    "down": 22873
+   },
+   {
+    "subid": 22873,
+    "name": "Utloppet av Ráddnávrre",
+    "area_km2": 120.78388,
+    "up_km2": 5592.83485212,
+    "degree_of_regulation": 0.5133678655853469,
+    "has_lake": true,
+    "down": 22702
+   }
+  ]
+ }
+}

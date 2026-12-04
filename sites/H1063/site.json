@@ -1,0 +1,63 @@
+{
+ "id": "H1063",
+ "name": "Sveg Sveg Hydroelectric Power Plant Sweden - Sveg Hydroelectric Power Plant Sweden",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 35.5414012738853,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.01812,
+  "lon": 14.2453105,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12182,
+  "upstream_km2": 8475.178633000001,
+  "point_subid": 12182,
+  "needs_map_check": false,
+  "alternatives": [
+   12142,
+   12186
+  ],
+  "chain": [
+   {
+    "subid": 12182,
+    "name": "Utloppet av Svegssjön",
+    "area_km2": 218.488691,
+    "up_km2": 8256.689942,
+    "degree_of_regulation": 0.31585913772794844,
+    "has_lake": true,
+    "down": 12142
+   },
+   {
+    "subid": 12142,
+    "name": "Ljusnan",
+    "area_km2": 56.040253,
+    "up_km2": 8880.296325,
+    "degree_of_regulation": 0.30427522707791266,
+    "has_lake": false,
+    "down": 12186
+   },
+   {
+    "subid": 12186,
+    "name": "Ljusnan",
+    "area_km2": 20.529231,
+    "up_km2": 9224.098697,
+    "degree_of_regulation": 0.2938990274602591,
+    "has_lake": false,
+    "down": 12167
+   }
+  ]
+ }
+}

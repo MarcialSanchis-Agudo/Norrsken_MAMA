@@ -1,0 +1,63 @@
+{
+ "id": "H502",
+ "name": "Tuggen",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 105.0,
+  "type": "HDAM",
+  "dam_height_m": 27.0,
+  "annual_GWh": 440.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.479423,
+  "lon": 18.878073,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 17683,
+  "upstream_km2": 12402.559449,
+  "point_subid": 17683,
+  "needs_map_check": false,
+  "alternatives": [
+   17256,
+   16908
+  ],
+  "chain": [
+   {
+    "subid": 17683,
+    "name": "Namn saknas",
+    "area_km2": 57.776738,
+    "up_km2": 12344.782711,
+    "degree_of_regulation": 0.5053170095197757,
+    "has_lake": true,
+    "down": 17256
+   },
+   {
+    "subid": 17256,
+    "name": "Umeälven",
+    "area_km2": 150.972011,
+    "up_km2": 12780.314302,
+    "degree_of_regulation": 0.49268311214186505,
+    "has_lake": false,
+    "down": 16908
+   },
+   {
+    "subid": 16908,
+    "name": "Namn saknas",
+    "area_km2": 28.785852,
+    "up_km2": 12931.286313,
+    "degree_of_regulation": 0.49197373215371504,
+    "has_lake": true,
+    "down": 16817
+   }
+  ]
+ }
+}

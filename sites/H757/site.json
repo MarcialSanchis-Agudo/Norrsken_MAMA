@@ -1,0 +1,63 @@
+{
+ "id": "H757",
+ "name": "Edensforsen",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 60.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.690491,
+  "lon": 16.872475,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15508,
+  "upstream_km2": 11070.936468499254,
+  "point_subid": 15508,
+  "needs_map_check": true,
+  "alternatives": [
+   15405,
+   15304
+  ],
+  "chain": [
+   {
+    "subid": 15508,
+    "name": "Ångermanälven",
+    "area_km2": 59.863824,
+    "up_km2": 11011.072644499254,
+    "degree_of_regulation": 0.2963360272638371,
+    "has_lake": true,
+    "down": 15405
+   },
+   {
+    "subid": 15405,
+    "name": "Ångermanälven",
+    "area_km2": 0.28017,
+    "up_km2": 951.65991301949,
+    "degree_of_regulation": 0.2963044167748866,
+    "has_lake": false,
+    "down": 15304
+   },
+   {
+    "subid": 15304,
+    "name": "Ångermanälven",
+    "area_km2": 30.595539,
+    "up_km2": 11791.328172499254,
+    "degree_of_regulation": 0.2846189226857149,
+    "has_lake": true,
+    "down": 15171
+   }
+  ]
+ }
+}

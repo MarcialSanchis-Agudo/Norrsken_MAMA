@@ -1,0 +1,63 @@
+{
+ "id": "H1355",
+ "name": "Näs Nas Hydroelectric Power Plant Sweden - Nas Hydroelectric Power Plant Sweden",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 21.3471337579617,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.1749285,
+  "lon": 16.476273,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 8675,
+  "upstream_km2": 27024.9475622527,
+  "point_subid": 8675,
+  "needs_map_check": false,
+  "alternatives": [
+   8622,
+   8676
+  ],
+  "chain": [
+   {
+    "subid": 8675,
+    "name": "Bysjön",
+    "area_km2": 41.401583,
+    "up_km2": 26983.5459792527,
+    "degree_of_regulation": 0.24360078228333348,
+    "has_lake": false,
+    "down": 8622
+   },
+   {
+    "subid": 8622,
+    "name": "Mynnar i Bysjön",
+    "area_km2": 3.790437,
+    "up_km2": 27024.947562252702,
+    "degree_of_regulation": 0.24358356190381908,
+    "has_lake": false,
+    "down": 8676
+   },
+   {
+    "subid": 8676,
+    "name": "Bysjön",
+    "area_km2": 45.525473,
+    "up_km2": 27070.2308702527,
+    "degree_of_regulation": 0.24319838358083057,
+    "has_lake": false,
+    "down": 8703
+   }
+  ]
+ }
+}

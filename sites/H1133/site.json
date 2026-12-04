@@ -1,0 +1,63 @@
+{
+ "id": "H1133",
+ "name": "Sädvajaur sädva",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 31.0,
+  "type": "HDAM",
+  "dam_height_m": 31.0,
+  "annual_GWh": 118.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.467003,
+  "lon": 16.549485,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22149,
+  "upstream_km2": 1470.325214,
+  "point_subid": 22149,
+  "needs_map_check": true,
+  "alternatives": [
+   22099,
+   22107
+  ],
+  "chain": [
+   {
+    "subid": 22149,
+    "name": "Utloppet av Sädvvájávrre",
+    "area_km2": 141.056123,
+    "up_km2": 1329.269091,
+    "degree_of_regulation": 0.5302731568512735,
+    "has_lake": true,
+    "down": 22099
+   },
+   {
+    "subid": 22099,
+    "name": "Mynnar i Simselet,Vuojatsavvun",
+    "area_km2": 0.610488,
+    "up_km2": 14.703252140000014,
+    "degree_of_regulation": 0.5205544587545657,
+    "has_lake": false,
+    "down": 22107
+   },
+   {
+    "subid": 22107,
+    "name": "Utloppet av Simselet,Vuojatsavvun",
+    "area_km2": 6.122163,
+    "up_km2": 168.32528014000002,
+    "degree_of_regulation": 0.06155677229393899,
+    "has_lake": false,
+    "down": 22105
+   }
+  ]
+ }
+}

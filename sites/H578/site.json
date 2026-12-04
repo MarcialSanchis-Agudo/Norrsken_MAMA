@@ -1,0 +1,63 @@
+{
+ "id": "H578",
+ "name": "Grundsjoarna",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 88.0,
+  "type": "HDAM",
+  "dam_height_m": 44.0,
+  "annual_GWh": 200.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.532083,
+  "lon": 13.092083,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13145,
+  "upstream_km2": 725.49520948,
+  "point_subid": 13145,
+  "needs_map_check": true,
+  "alternatives": [
+   13033,
+   13017
+  ],
+  "chain": [
+   {
+    "subid": 13145,
+    "name": "Utloppet av Grundsjön,Kreananjaevrie",
+    "area_km2": 99.686146,
+    "up_km2": 625.80906348,
+    "degree_of_regulation": 0.7208390960242745,
+    "has_lake": true,
+    "down": 13033
+   },
+   {
+    "subid": 13033,
+    "name": "Mynnar i Mittån",
+    "area_km2": 5.761295,
+    "up_km2": 7.254952094800006,
+    "degree_of_regulation": 0.4651379750211637,
+    "has_lake": false,
+    "down": 13017
+   },
+   {
+    "subid": 13017,
+    "name": "Mittån",
+    "area_km2": 24.286674,
+    "up_km2": 61.51149409480001,
+    "degree_of_regulation": 0.08235229585427294,
+    "has_lake": false,
+    "down": 12920
+   }
+  ]
+ }
+}

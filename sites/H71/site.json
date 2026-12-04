@@ -1,0 +1,63 @@
+{
+ "id": "H71",
+ "name": "Messaure Messaure G1 - Messaure Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 450.0,
+  "type": "HDAM",
+  "dam_height_m": 101.0,
+  "annual_GWh": 1840.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.691226,
+  "lon": 20.345341,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22705,
+  "upstream_km2": 11500.499267918769,
+  "point_subid": 22859,
+  "needs_map_check": true,
+  "alternatives": [
+   22859,
+   22436
+  ],
+  "chain": [
+   {
+    "subid": 22859,
+    "name": "Namn saknas",
+    "area_km2": 3.486588,
+    "up_km2": 89.040002,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 22705
+   },
+   {
+    "subid": 22705,
+    "name": "Namn saknas",
+    "area_km2": 63.126642,
+    "up_km2": 11437.37262591877,
+    "degree_of_regulation": 0.951044403391296,
+    "has_lake": false,
+    "down": 22436
+   },
+   {
+    "subid": 22436,
+    "name": "Namn saknas",
+    "area_km2": 100.69682,
+    "up_km2": 20959.269221027647,
+    "degree_of_regulation": 0.7187101902404303,
+    "has_lake": true,
+    "down": 22084
+   }
+  ]
+ }
+}

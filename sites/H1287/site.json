@@ -1,0 +1,63 @@
+{
+ "id": "H1287",
+ "name": "Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 25.1411047743267,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.8460274999999,
+  "lon": 21.5538235,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 20885,
+  "upstream_km2": 24631.06839058765,
+  "point_subid": 20885,
+  "needs_map_check": false,
+  "alternatives": [
+   20629,
+   20455
+  ],
+  "chain": [
+   {
+    "subid": 20885,
+    "name": "Luleälven",
+    "area_km2": 16.822768,
+    "up_km2": 24614.24562258765,
+    "degree_of_regulation": 0.6581127609188375,
+    "has_lake": false,
+    "down": 20629
+   },
+   {
+    "subid": 20629,
+    "name": "Luleälven",
+    "area_km2": 77.496317,
+    "up_km2": 24759.81331202765,
+    "degree_of_regulation": 0.6557483989769709,
+    "has_lake": false,
+    "down": 20455
+   },
+   {
+    "subid": 20455,
+    "name": "Utloppet av Gammelstadsfjärden",
+    "area_km2": 27.939099,
+    "up_km2": 24926.72477402765,
+    "degree_of_regulation": 0.6545206763620064,
+    "has_lake": false,
+    "down": 20381
+   }
+  ]
+ }
+}

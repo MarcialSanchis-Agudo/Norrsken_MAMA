@@ -1,0 +1,63 @@
+{
+ "id": "H676",
+ "name": "Storfinfors Storfinnforsen Hydroelectric Power Station Sweden - Storfinnforsen Hydroelectric Power Station Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 112.0,
+  "type": "HROR",
+  "dam_height_m": 49.5,
+  "annual_GWh": 536.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.597923,
+  "lon": 16.1205894999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15337,
+  "upstream_km2": 6709.04569141,
+  "point_subid": 15337,
+  "needs_map_check": false,
+  "alternatives": [
+   15298,
+   15274
+  ],
+  "chain": [
+   {
+    "subid": 15337,
+    "name": "Utloppet av Stor-Finnsjön",
+    "area_km2": 52.495787,
+    "up_km2": 6656.54990441,
+    "degree_of_regulation": 0.44798542728060026,
+    "has_lake": true,
+    "down": 15298
+   },
+   {
+    "subid": 15298,
+    "name": "Faxälven",
+    "area_km2": 3.528445,
+    "up_km2": 6580.787174247801,
+    "degree_of_regulation": 0.4393013911942358,
+    "has_lake": false,
+    "down": 15274
+   },
+   {
+    "subid": 15274,
+    "name": "Utloppet av Ramselesjön",
+    "area_km2": 43.99954,
+    "up_km2": 6984.570568247801,
+    "degree_of_regulation": 0.42655983594128344,
+    "has_lake": true,
+    "down": 15214
+   }
+  ]
+ }
+}

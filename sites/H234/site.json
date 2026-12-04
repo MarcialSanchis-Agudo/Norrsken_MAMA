@@ -1,0 +1,63 @@
+{
+ "id": "H234",
+ "name": "Harrsele",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 210.0,
+  "type": "HROR",
+  "dam_height_m": 29.0,
+  "annual_GWh": 968.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.000342,
+  "lon": 19.566667,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16535,
+  "upstream_km2": 152.87055315202684,
+  "point_subid": 16535,
+  "needs_map_check": true,
+  "alternatives": [
+   16465,
+   16408
+  ],
+  "chain": [
+   {
+    "subid": 16535,
+    "name": "Namn saknas",
+    "area_km2": 15.429127,
+    "up_km2": 137.44142615202685,
+    "degree_of_regulation": 0.44705994299102436,
+    "has_lake": true,
+    "down": 16465
+   },
+   {
+    "subid": 16465,
+    "name": "Namn saknas",
+    "area_km2": 0.397429,
+    "up_km2": 152.87055315202687,
+    "degree_of_regulation": 0.4462425707773666,
+    "has_lake": false,
+    "down": 16408
+   },
+   {
+    "subid": 16408,
+    "name": "Namn saknas",
+    "area_km2": 23.215231,
+    "up_km2": 13400.432578,
+    "degree_of_regulation": 0.48061799754658396,
+    "has_lake": true,
+    "down": 16295
+   }
+  ]
+ }
+}

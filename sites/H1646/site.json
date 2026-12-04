@@ -1,0 +1,63 @@
+{
+ "id": "H1646",
+ "name": "Lottefors",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 13.76,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.4166667,
+  "lon": 16.4,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 11010,
+  "upstream_km2": 13709.747347857532,
+  "point_subid": 11010,
+  "needs_map_check": true,
+  "alternatives": [
+   10962,
+   10872
+  ],
+  "chain": [
+   {
+    "subid": 11010,
+    "name": "Utloppet av Växsjön",
+    "area_km2": 32.050318,
+    "up_km2": 13677.697029857532,
+    "degree_of_regulation": 0.20415758832691733,
+    "has_lake": true,
+    "down": 10962
+   },
+   {
+    "subid": 10962,
+    "name": "Ljusnan",
+    "area_km2": 35.61689,
+    "up_km2": 1647.0533765127138,
+    "degree_of_regulation": 0.15499108002851328,
+    "has_lake": false,
+    "down": 10872
+   },
+   {
+    "subid": 10872,
+    "name": "Namn saknas",
+    "area_km2": 48.101018,
+    "up_km2": 17968.53531301532,
+    "degree_of_regulation": 0.18963008631782077,
+    "has_lake": true,
+    "down": 10820
+   }
+  ]
+ }
+}

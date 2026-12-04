@@ -1,0 +1,63 @@
+{
+ "id": "H2489",
+ "name": "Prästforsens krv",
+ "river": "Gavleån",
+ "plant": {
+  "P_MW": 3.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.668611,
+  "lon": 17.076944,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9813,
+  "upstream_km2": 2305.89040646,
+  "point_subid": 9813,
+  "needs_map_check": false,
+  "alternatives": [
+   9790,
+   9791
+  ],
+  "chain": [
+   {
+    "subid": 9813,
+    "name": "Vid mätstation TOLVFORS KRV",
+    "area_km2": 3.429955,
+    "up_km2": 2302.46045146,
+    "degree_of_regulation": 0.31689284420790326,
+    "has_lake": false,
+    "down": 9790
+   },
+   {
+    "subid": 9790,
+    "name": "Vid mätstation Gavleån Gävle stadspark",
+    "area_km2": 1.622265,
+    "up_km2": 2448.84306846,
+    "degree_of_regulation": 0.29845430485128566,
+    "has_lake": false,
+    "down": 9791
+   },
+   {
+    "subid": 9791,
+    "name": "Mynnar i Inre fjärden",
+    "area_km2": 2.820475,
+    "up_km2": 2450.4653334600002,
+    "degree_of_regulation": 0.2981230346258226,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

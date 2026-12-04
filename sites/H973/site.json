@@ -1,0 +1,63 @@
+{
+ "id": "H973",
+ "name": "Tasan",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": 269.0,
+  "annual_GWh": 100.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.386351,
+  "lon": 13.569723,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 6540,
+  "upstream_km2": 2652.1218317820003,
+  "point_subid": 6540,
+  "needs_map_check": true,
+  "alternatives": [
+   6531,
+   6505
+  ],
+  "chain": [
+   {
+    "subid": 6540,
+    "name": "Vid mätstation Klarälven Karlstad, Kaplansåd nedst rvk",
+    "area_km2": 1.721593,
+    "up_km2": 2650.400238782,
+    "degree_of_regulation": 0.21798174888249272,
+    "has_lake": false,
+    "down": 6531
+   },
+   {
+    "subid": 6531,
+    "name": "Mynnar i Vänern",
+    "area_km2": 0.267571,
+    "up_km2": 2652.121831782,
+    "degree_of_regulation": 0.2179680188781977,
+    "has_lake": false,
+    "down": 6505
+   },
+   {
+    "subid": 6505,
+    "name": "Vänern",
+    "area_km2": 61.916175,
+    "up_km2": 11008.708515128,
+    "degree_of_regulation": 0.21671091873612575,
+    "has_lake": false,
+    "down": 6444
+   }
+  ]
+ }
+}

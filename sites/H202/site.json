@@ -1,0 +1,63 @@
+{
+ "id": "H202",
+ "name": "Krångede Krangede Hydroelectric Power Plant Sweden - Krangede Hydroelectric Power Plant Sweden",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 250.0,
+  "type": "HDAM",
+  "dam_height_m": 20.0,
+  "annual_GWh": 1650.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.14623,
+  "lon": 16.0706,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14280,
+  "upstream_km2": 20169.087903724496,
+  "point_subid": 14300,
+  "needs_map_check": true,
+  "alternatives": [
+   14300,
+   14295
+  ],
+  "chain": [
+   {
+    "subid": 14300,
+    "name": "Namn saknas",
+    "area_km2": 1.930604,
+    "up_km2": 201.4387858572451,
+    "degree_of_regulation": 0.37060552727862517,
+    "has_lake": false,
+    "down": 14280
+   },
+   {
+    "subid": 14280,
+    "name": "Namn saknas",
+    "area_km2": 23.278714,
+    "up_km2": 20145.809189724496,
+    "degree_of_regulation": 0.371710855349664,
+    "has_lake": false,
+    "down": 14295
+   },
+   {
+    "subid": 14295,
+    "name": "Namn saknas",
+    "area_km2": 0.738828,
+    "up_km2": 20169.087903724496,
+    "degree_of_regulation": 0.37170697305961004,
+    "has_lake": false,
+    "down": 14287
+   }
+  ]
+ }
+}

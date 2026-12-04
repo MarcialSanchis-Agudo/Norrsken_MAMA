@@ -1,0 +1,63 @@
+{
+ "id": "H320",
+ "name": "Midskog Vermunt Hydroelectric Power Plant Austria - Midskog Hydroelectric Power Plant Sweden",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 155.0,
+  "type": "HDAM",
+  "dam_height_m": 27.0,
+  "annual_GWh": 748.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.2411585,
+  "lon": 15.2339025,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14441,
+  "upstream_km2": 19220.481226724496,
+  "point_subid": 14461,
+  "needs_map_check": true,
+  "alternatives": [
+   14461,
+   14362
+  ],
+  "chain": [
+   {
+    "subid": 14461,
+    "name": "Namn saknas",
+    "area_km2": 0.344474,
+    "up_km2": 521.5190382091175,
+    "degree_of_regulation": 0.374888533732651,
+    "has_lake": false,
+    "down": 14441
+   },
+   {
+    "subid": 14441,
+    "name": "Namn saknas",
+    "area_km2": 14.152351,
+    "up_km2": 19206.328875724495,
+    "degree_of_regulation": 0.3745387030033471,
+    "has_lake": true,
+    "down": 14362
+   },
+   {
+    "subid": 14362,
+    "name": "Mynnar i Gesunden",
+    "area_km2": 83.44758,
+    "up_km2": 19393.950660724495,
+    "degree_of_regulation": 0.37287509921331236,
+    "has_lake": true,
+    "down": 14301
+   }
+  ]
+ }
+}

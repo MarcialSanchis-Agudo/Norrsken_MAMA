@@ -1,0 +1,63 @@
+{
+ "id": "H736",
+ "name": "Gardiken gardikfors",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 60.0,
+  "type": "HDAM",
+  "dam_height_m": 32.0,
+  "annual_GWh": 323.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.476969,
+  "lon": 15.856519,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19752,
+  "upstream_km2": 4360.615368000001,
+  "point_subid": 19752,
+  "needs_map_check": false,
+  "alternatives": [
+   19743,
+   19686
+  ],
+  "chain": [
+   {
+    "subid": 19752,
+    "name": "Namn saknas",
+    "area_km2": 0.769586,
+    "up_km2": 4359.845782,
+    "degree_of_regulation": 0.5432100900038705,
+    "has_lake": false,
+    "down": 19743
+   },
+   {
+    "subid": 19743,
+    "name": "Mynnar i Umnässjön,Grátjánjávrrie",
+    "area_km2": 18.237246,
+    "up_km2": 4396.889724,
+    "degree_of_regulation": 0.5394085389645477,
+    "has_lake": false,
+    "down": 19686
+   },
+   {
+    "subid": 19686,
+    "name": "Utloppet av Umnässjön,Grátjánjávrrie",
+    "area_km2": 72.162284,
+    "up_km2": 4543.55049,
+    "degree_of_regulation": 0.5447923680819283,
+    "has_lake": true,
+    "down": 19662
+   }
+  ]
+ }
+}

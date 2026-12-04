@@ -1,0 +1,63 @@
+{
+ "id": "H1200",
+ "name": "Klippen",
+ "river": "Rönne å",
+ "plant": {
+  "P_MW": 27.0,
+  "type": "HDAM",
+  "dam_height_m": 65.0,
+  "annual_GWh": 100.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 56.123701,
+  "lon": 13.11603,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 325,
+  "upstream_km2": 971.258243,
+  "point_subid": 325,
+  "needs_map_check": false,
+  "alternatives": [
+   370,
+   405
+  ],
+  "chain": [
+   {
+    "subid": 325,
+    "name": "Namn saknas",
+    "area_km2": 4.931693,
+    "up_km2": 966.32655,
+    "degree_of_regulation": 0.1572172434364453,
+    "has_lake": false,
+    "down": 370
+   },
+   {
+    "subid": 370,
+    "name": "Vid mätstation Rönne å, Tranarps bro",
+    "area_km2": 42.75363,
+    "up_km2": 1258.831462,
+    "degree_of_regulation": 0.11284441386013547,
+    "has_lake": false,
+    "down": 405
+   },
+   {
+    "subid": 405,
+    "name": "Rönne å",
+    "area_km2": 23.053749,
+    "up_km2": 1301.585092,
+    "degree_of_regulation": 0.11144620056016839,
+    "has_lake": false,
+    "down": 460
+   }
+  ]
+ }
+}

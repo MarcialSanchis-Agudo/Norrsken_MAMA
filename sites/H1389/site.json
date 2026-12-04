@@ -1,0 +1,63 @@
+{
+ "id": "H1389",
+ "name": "Alfta",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 20.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.341075,
+  "lon": 16.006847,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10900,
+  "upstream_km2": 3118.7420917777863,
+  "point_subid": 10900,
+  "needs_map_check": false,
+  "alternatives": [
+   10896,
+   10891
+  ],
+  "chain": [
+   {
+    "subid": 10900,
+    "name": "Utloppet av Mearten",
+    "area_km2": 15.197296,
+    "up_km2": 3103.5447957777865,
+    "degree_of_regulation": 0.16903915444486556,
+    "has_lake": true,
+    "down": 10896
+   },
+   {
+    "subid": 10896,
+    "name": "Voxnan",
+    "area_km2": 2.450378,
+    "up_km2": 3118.7420917777863,
+    "degree_of_regulation": 0.16895228152471065,
+    "has_lake": false,
+    "down": 10891
+   },
+   {
+    "subid": 10891,
+    "name": "Utloppet av Norrsjön",
+    "area_km2": 39.357094,
+    "up_km2": 3439.9713287777863,
+    "degree_of_regulation": 0.1546606105604176,
+    "has_lake": true,
+    "down": 10901
+   }
+  ]
+ }
+}

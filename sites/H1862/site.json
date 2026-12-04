@@ -1,0 +1,63 @@
+{
+ "id": "H1862",
+ "name": "Bassalt",
+ "river": "Fylleån",
+ "plant": {
+  "P_MW": 8.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 56.75,
+  "lon": 13.2833333,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 1163,
+  "upstream_km2": 56.394894,
+  "point_subid": 1163,
+  "needs_map_check": true,
+  "alternatives": [
+   1130,
+   1162
+  ],
+  "chain": [
+   {
+    "subid": 1163,
+    "name": "Vid mätstation GÅRDSILT",
+    "area_km2": 56.394894,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 1130
+   },
+   {
+    "subid": 1130,
+    "name": "Assman",
+    "area_km2": 2.238282,
+    "up_km2": 56.394894,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 1162
+   },
+   {
+    "subid": 1162,
+    "name": "Utloppet av Simlången",
+    "area_km2": 8.987168,
+    "up_km2": 250.325019,
+    "degree_of_regulation": 0.0,
+    "has_lake": true,
+    "down": 1118
+   }
+  ]
+ }
+}

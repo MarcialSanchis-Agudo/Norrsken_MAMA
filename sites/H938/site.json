@@ -1,0 +1,63 @@
+{
+ "id": "H938",
+ "name": "Rusfors",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 45.0,
+  "type": "HDAM",
+  "dam_height_m": 22.0,
+  "annual_GWh": 205.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.717559,
+  "lon": 18.242239,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18532,
+  "upstream_km2": 11475.245151,
+  "point_subid": 18532,
+  "needs_map_check": false,
+  "alternatives": [
+   18146,
+   18089
+  ],
+  "chain": [
+   {
+    "subid": 18532,
+    "name": "Utloppet av Blåviken",
+    "area_km2": 246.257404,
+    "up_km2": 11228.987747,
+    "degree_of_regulation": 0.5307957875844685,
+    "has_lake": true,
+    "down": 18146
+   },
+   {
+    "subid": 18146,
+    "name": "Umeälven",
+    "area_km2": 2.992912,
+    "up_km2": 11475.245151,
+    "degree_of_regulation": 0.530704788324925,
+    "has_lake": false,
+    "down": 18089
+   },
+   {
+    "subid": 18089,
+    "name": "Namn saknas",
+    "area_km2": 52.770125,
+    "up_km2": 11504.874531,
+    "degree_of_regulation": 0.5283828662648921,
+    "has_lake": true,
+    "down": 17992
+   }
+  ]
+ }
+}

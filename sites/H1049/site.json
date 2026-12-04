@@ -1,0 +1,63 @@
+{
+ "id": "H1049",
+ "name": "Grytfors",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 37.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.295466,
+  "lon": 19.11352,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19480,
+  "upstream_km2": 7435.322492,
+  "point_subid": 19480,
+  "needs_map_check": true,
+  "alternatives": [
+   19438,
+   19387
+  ],
+  "chain": [
+   {
+    "subid": 19480,
+    "name": "Namn saknas",
+    "area_km2": 35.170817,
+    "up_km2": 7400.151675,
+    "degree_of_regulation": 0.7524550804083378,
+    "has_lake": true,
+    "down": 19438
+   },
+   {
+    "subid": 19438,
+    "name": "Mynnar i Sandforsdammen",
+    "area_km2": 0.115585,
+    "up_km2": 74.35322492000006,
+    "degree_of_regulation": 0.7518361049391831,
+    "has_lake": false,
+    "down": 19387
+   },
+   {
+    "subid": 19387,
+    "name": "Utloppet av Sandforsdammen",
+    "area_km2": 38.321496,
+    "up_km2": 7466.394315,
+    "degree_of_regulation": 0.7483150550487598,
+    "has_lake": true,
+    "down": 19265
+   }
+  ]
+ }
+}

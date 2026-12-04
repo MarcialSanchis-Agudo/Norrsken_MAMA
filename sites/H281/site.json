@@ -1,0 +1,42 @@
+{
+ "id": "H281",
+ "name": "Hjälta",
+ "river": null,
+ "plant": {
+  "P_MW": 180.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": 983.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.983391,
+  "lon": 17.866538,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13936,
+  "upstream_km2": 100.192317,
+  "point_subid": 13936,
+  "needs_map_check": false,
+  "alternatives": [],
+  "chain": [
+   {
+    "subid": 13936,
+    "name": "Kramforsfjärden",
+    "area_km2": 100.192317,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

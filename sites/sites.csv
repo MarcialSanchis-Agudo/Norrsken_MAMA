@@ -1,0 +1,147 @@
+id,name,river,P_MW,subid,upstream_km2,needs_map_check
+H1009,Granfors,Sävarån,40.0,16730,944,True
+H1033,Sikfors,Piteälven,40.0,19971,11231,False
+H1034,Skedvi,Dalälven,38.0,9211,25187,False
+H1048,Lovons Krv,Ångermanälven,37.0,15867,6515,False
+H1049,Grytfors,Skellefteälven,37.0,19480,7435,True
+H1057,Letten,Göta älv,36.0,9898,213,True
+H1058,Rengard,Skellefteälven,36.0,18689,10540,True
+H1063,Sveg Sveg Hydroelectric Power Plant Swed,Ljusnan,35.5414012738853,12182,8475,False
+H1064,Vargön,Göta älv,35.3,4367,46828,False
+H1103,Spjutmo,Dalälven,35.0,10519,6355,False
+H1116,Laforsen,Ljusnan,32.0,11880,12607,False
+H1122,Karsefors,Lagan,31.4,840,4731,False
+H1133,Sädvajaur sädva,Skellefteälven,31.0,22149,1470,True
+H1198,Parteboda,Ljungan,30.0,13000,5809,True
+H1200,Klippen,Rönne å,27.0,325,971,False
+H1217,Öjeforsen,Ljungan,27.0,12987,6425,False
+H1218,Asele,Ångermanälven,27.0,16445,9519,True
+H1240,Dabbsjö,Ångermanälven,26.0,17525,2363,True
+H125,Juktan,Umeälven,26.0,19622,1699,True
+H1256,Juktans Storjuktan- Dammen,Umeälven,26.0,19622,1699,True
+H126,Trängslet Trangslet G1 - Trängslet Hydro,Dalälven,330.0,11215,4527,False
+H127,Vietas Vietas G1 - Vietas Hydroelectric ,Luleälven,330.0,24242,7785,True
+H1287,Vittjärv Vittjarv Hydroelectric Power St,Luleälven,25.1411047743267,20885,24631,False
+H1338,Halvfari,Ljusnan,24.0,12875,3191,False
+H1351,Hällforsens,Umeälven,22.0,17683,12403,False
+H1355,Näs Nas Hydroelectric Power Plant Sweden,Dalälven,21.3471337579617,8675,27025,False
+H137,Ritsem Ritsem G1 - Ritsem Hydro Power St,Luleälven,304.0,24701,5700,True
+H1382,Matfors,Ljungan,21.0,12661,12555,False
+H1383,Volgsjöfors,Ångermanälven,20.0,17044,2921,False
+H1389,Alfta,Ljusnan,20.0,10900,3119,False
+H1436,Parki,Luleälven,20.0,23148,4787,False
+H1445,Yngeredsfors,Ätran,18.8,1724,2570,True
+H1467,Turinge,Norrström,18.0,6113,84,False
+H1484,Flasjön,Göta älv,17.3866100123223,8276,54,False
+H1526,Bullerforsen,Dalälven,16.6911456118294,9429,21222,False
+H1548,Skymnäs,Ljungan,15.6,13841,191,True
+H1568,Blybergs kraftverk,Dalälven,15.0,10587,6265,False
+H1572,Traryd,Lagan,14.4,968,5165,False
+H1578,Landafors,Ljusnan,14.0831541099811,10726,15613,False
+H1596,Motala,Motalaström,14.0,4671,6528,False
+H1605,Gideabacka,,14.0,14769,12,False
+H162,Kilforsen Kilforsen Hydroelectric Power ,Ångermanälven,275.0,15074,19590,True
+H1646,Lottefors,Ljusnan,13.76,11010,13710,True
+H1665,Skogaby,Lagan,12.5,860,4730,False
+H1669,Sils,Indalsälven,12.0,14637,11934,False
+H1670,Mockfjärd,Dalälven,12.0,9404,8541,True
+H1699,Hermansboda,Ljungan,12.0,13078,6145,False
+H1741,Nissaström,Nissan,11.2,1339,2443,True
+H1744,Noppikoski,Dalälven,10.0,11197,435,False
+H175,Porsi Porsi G3 - Porsi Hydroelectric Pow,Luleälven,274.0,22084,21717,False
+H1798,Viforsens,Ljungan,10.0,12685,12259,False
+H1824,Leringsforsen,Ljungan,9.0,13227,4218,False
+H1840,Vässinkoski,Dalälven,8.69330500616118,11197,435,False
+H1862,Bassalt,Fylleån,8.0,1163,56,True
+H1873,Storavan bergnäs krv,Skellefteälven,8.0,20397,6306,True
+H1967,Balforsens krv,Umeälven,7.30237620517539,18089,11558,True
+H202,Krångede Krangede Hydroelectric Power Pl,Indalsälven,250.0,14280,20169,True
+H2027,Langed,Göta älv,5.45,5475,3119,False
+H2031,Svartafors,Motalaström,4.62483826327775,4516,3421,True
+H2103,Abelvattnet,Umeälven,4.6,19819,355,False
+H2121,Kinna,Viskan,3.12958980221802,2726,691,False
+H222,Seitevare Seitevare G1 - Seitevare Hydro,Luleälven,225.0,23317,90,True
+H227,Gallejaur Gallejaur G1 - Gallejour Hydro,Skellefteälven,214.0,19190,7411,False
+H234,Harrsele,Umeälven,210.0,16535,153,True
+H2489,Prästforsens krv,Gavleån,3.0,9813,2306,False
+H2490,Långå,Ljusnan,156.0,12901,295,True
+H27,Harsprånget Harspranget G1 - Harspranget,Luleälven,871.0,23181,10277,True
+H275,Laxede Laxede Hydroelectric Power Statio,Luleälven,207.0,22084,21717,False
+H281,Hjälta,,180.0,13936,100,False
+H285,Ligga Ligga G3 - Ligga Hydroelectric Pow,Luleälven,175.0,23111,10409,True
+H305,Hojum Hojum Hydroelectric Power Plant Sw,Göta älv,172.0,4219,46989,False
+H307,Bergeforsen Bergeforsen Hydroelectric Po,Indalsälven,160.0,13260,24409,False
+H319,Sällsjö,Skellefteälven,160.0,18424,11479,False
+H320,Midskog Vermunt Hydroelectric Power Plan,Indalsälven,155.0,14441,19220,True
+H326,Forsmo Forsmo Hydroelectric Power Plant ,Ångermanälven,155.0,14467,20385,True
+H3287,Faxälven,Ångermanälven,178.0,14386,29255,True
+H334,Hackren,Indalsälven,152.0,14385,1165,True
+H336,Ramsele,Ångermanälven,150.0,14999,7311,False
+H359,Akkats Akkats Hydroelectric Power Statio,Luleälven,149.044585987261,22684,8837,True
+H360,Hölleforsen,Indalsälven,140.0,13738,23753,False
+H361,Lasele,Ångermanälven,140.0,15074,19590,True
+H378,Kvistforsen,Skellefteälven,140.0,18424,11479,True
+H385,Moforsen Hydroelectric Power Station Swe,Ångermanälven,135.0,14657,20316,True
+H388,Stadsforsen,Indalsälven,132.0,14032,24422,False
+H392,Vargfors Vargfors Hydroelectric Power St,Skellefteälven,131.0,19017,7679,True
+H395,Korsselbränna,Ångermanälven,130.0,17525,2363,False
+H402,Stalon Stalon G1 - Stalon Hydroelectric ,Ångermanälven,130.0,18587,456,True
+H409,Höljes Holjes Hydroelectric Power Statio,Göta älv,128.0,10214,6252,False
+H450,Älvkarleby Alvkarleby Hydroelectric Powe,Dalälven,125.0,9661,28872,False
+H456,Olden,Indalsälven,116.0,15589,91,True
+H465,Järpströmmen,Indalsälven,114.0,14648,6065,True
+H48,Stornorrfors Stornorrfors G1 - Stornorrf,Umeälven,575.0,16224,26572,False
+H482,Krokströmmen Krokstrommen Hydroelectric ,Ångermanälven,113.0,15180,202,False
+H489,Nämforsen Namforsen Hydroelectric Power ,Gideälven,113.0,16471,92,True
+H497,Torpshammar,Ljungan,110.0,12908,11372,True
+H502,Tuggen,Umeälven,105.0,17683,12403,False
+H517,Olidan Olidan Hydroelectric Power Plant ,Göta älv,104.0,4219,46989,False
+H519,Umluspen,Umeälven,100.0,19269,8374,True
+H520,Järnvägsforsen,,100.0,12839,9,False
+H530,Grundfors,Umeälven,100.0,18774,9426,False
+H531,Bastusel Bastusel G1 - Bastusel Hydroele,Skellefteälven,100.0,19687,307,True
+H533,Langbjörn Langbjorn Hydroelectric Power ,Ångermanälven,99.3630573248407,15304,11822,True
+H576,Stora Stensjon,Trosaån,99.0,5659,47,True
+H577,Järkvissle,Indalsälven,96.5,13738,23753,True
+H578,Grundsjoarna,Ljusnan,88.0,13145,725,True
+H584,Mittan,Ljusnan,88.0,12920,2569,False
+H590,Randi,Luleälven,86.0,22835,5663,False
+H594,Hammarforsens,Indalsälven,85.0,14161,24210,False
+H617,Hällby,Ångermanälven,84.0,16232,10011,True
+H628,Svarthalsforsens,Indalsälven,80.0,14032,24422,False
+H629,Bjurfors nedre krv,Norrström,78.0,8242,221,False
+H641,Gammelänge,Indalsälven,78.0,14295,20170,False
+H651,Ajaure,Umeälven,75.0,19800,4360,True
+H654,Trangfors,Norrström,73.0,7188,2972,False
+H676,Storfinfors Storfinnforsen Hydroelectric,Ångermanälven,112.0,15337,6709,False
+H68,Porjus Porjus G11 - Porjus Hydroelectric,Luleälven,455.0,23351,10042,True
+H697,Hallby Gulsele,Ångermanälven,68.0,15953,10255,True
+H706,Boden Boden Hydroelectric Power Station ,Luleälven,65.3668724132495,20629,24837,True
+H707,Näverede,Indalsälven,64.0,14441,19220,False
+H71,Messaure Messaure G1 - Messaure Hydroele,Luleälven,450.0,22705,11500,True
+H715,Rebnisjaure rebnis krv,Skellefteälven,64.0,22273,975,True
+H716,Solleftea,Ångermanälven,62.0,14358,30052,False
+H733,Selsfors,Sävarån,61.0,17093,623,False
+H736,Gardiken gardikfors,Umeälven,60.0,19752,4361,False
+H737,Edsele,Ångermanälven,60.0,14633,7804,False
+H757,Edensforsen,Ångermanälven,60.0,15508,11071,True
+H766,Stenkullafors,Ångermanälven,58.0,17196,8196,False
+H772,Blasjön,Göta älv,57.0,7018,40,True
+H773,Kymmen,Göta älv,56.0,8120,672,True
+H78,Letsi Letsi G1 - Letsi Hydroelectric Pow,Luleälven,435.0,22346,173,False
+H805,Kattstrupeforsen,Indalsälven,56.0,14645,11972,False
+H831,Krangfors,Skellefteälven,53.8984910381993,18399,10970,True
+H839,Pengfors krv,Umeälven,51.0,16241,13840,False
+H882,Stensele,Umeälven,50.0,18861,9154,False
+H888,Frykfors Fryken,Göta älv,47.0,6956,3973,False
+H895,Skallböle,Ljungan,46.0,12795,11803,False
+H901,Kvarnsveden,Dalälven,45.6398512823462,9372,21851,False
+H938,Rusfors,Umeälven,45.0,18532,11475,False
+H939,Bjurfors övre krv,Norrström,42.0,8242,221,False
+H940,Untra,Dalälven,42.0,9661,28872,True
+H972,Batfors,Skellefteälven,42.0,18502,10960,True
+H973,Tasan,Göta älv,40.0,6540,2652,True
+H974,Skagern – gullspang,Göta älv,40.0,5597,33266,True
+H975,Langströmmen,Ljusnan,40.0,12219,9540,True
+H976,Norrange,Ljusnan,40.0,11205,13563,False
+H977,Dönje,Ljusnan,40.0,10962,1683,True

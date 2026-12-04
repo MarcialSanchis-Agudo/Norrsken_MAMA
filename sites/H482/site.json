@@ -1,0 +1,63 @@
+{
+ "id": "H482",
+ "name": "Krokströmmen Krokstrommen Hydroelectric Power Plant Sweden - Krokstrommen Hydroelectric Power Plant Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 113.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": 522.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.5322,
+  "lon": 17.2946,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15180,
+  "upstream_km2": 202.32075200000003,
+  "point_subid": 15180,
+  "needs_map_check": false,
+  "alternatives": [
+   15227,
+   15222
+  ],
+  "chain": [
+   {
+    "subid": 15180,
+    "name": "Utloppet av Storsjön",
+    "area_km2": 70.323052,
+    "up_km2": 131.9977,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 15227
+   },
+   {
+    "subid": 15227,
+    "name": "Mynnar i Juvansjön",
+    "area_km2": 0.276436,
+    "up_km2": 202.320752,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 15222
+   },
+   {
+    "subid": 15222,
+    "name": "Utloppet av Juvansjön",
+    "area_km2": 6.273528,
+    "up_km2": 202.597188,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 15291
+   }
+  ]
+ }
+}

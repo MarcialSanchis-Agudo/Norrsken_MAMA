@@ -1,0 +1,63 @@
+{
+ "id": "H3287",
+ "name": "Faxälven",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 178.0,
+  "type": "HDAM",
+  "dam_height_m": 82.0,
+  "annual_GWh": 1005.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.1837,
+  "lon": 17.0968,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14386,
+  "upstream_km2": 29255.35996786953,
+  "point_subid": 14416,
+  "needs_map_check": true,
+  "alternatives": [
+   14416,
+   14358
+  ],
+  "chain": [
+   {
+    "subid": 14416,
+    "name": "Faxälven",
+    "area_km2": 24.382635,
+    "up_km2": 8814.535077247801,
+    "degree_of_regulation": 0.38865871296447235,
+    "has_lake": false,
+    "down": 14386
+   },
+   {
+    "subid": 14386,
+    "name": "Ångermanälven",
+    "area_km2": 31.300388,
+    "up_km2": 29224.05957986953,
+    "degree_of_regulation": 0.3453000300725606,
+    "has_lake": false,
+    "down": 14358
+   },
+   {
+    "subid": 14358,
+    "name": "Ångermanälven",
+    "area_km2": 94.848815,
+    "up_km2": 29956.81577486953,
+    "degree_of_regulation": 0.34032599341511843,
+    "has_lake": false,
+    "down": 14210
+   }
+  ]
+ }
+}

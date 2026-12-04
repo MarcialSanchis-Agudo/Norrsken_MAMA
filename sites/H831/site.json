@@ -1,0 +1,63 @@
+{
+ "id": "H831",
+ "name": "Krangfors",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 53.8984910381993,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.75,
+  "lon": 20.4666667,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18399,
+  "upstream_km2": 10970.1911793664,
+  "point_subid": 18364,
+  "needs_map_check": true,
+  "alternatives": [
+   18364,
+   18362
+  ],
+  "chain": [
+   {
+    "subid": 18364,
+    "name": "Krångbäcken",
+    "area_km2": 15.583503,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 18399
+   },
+   {
+    "subid": 18399,
+    "name": "Namn saknas",
+    "area_km2": 19.028968,
+    "up_km2": 10951.1622113664,
+    "degree_of_regulation": 0.5751590281556145,
+    "has_lake": true,
+    "down": 18362
+   },
+   {
+    "subid": 18362,
+    "name": "Namn saknas",
+    "area_km2": 2.403188,
+    "up_km2": 10860.489267572735,
+    "degree_of_regulation": 0.5693421157164926,
+    "has_lake": false,
+    "down": 18357
+   }
+  ]
+ }
+}

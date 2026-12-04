@@ -1,0 +1,63 @@
+{
+ "id": "H1596",
+ "name": "Motala",
+ "river": "Motalaström",
+ "plant": {
+  "P_MW": 14.0,
+  "type": "HDAM",
+  "dam_height_m": 25.0,
+  "annual_GWh": 42.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.560479,
+  "lon": 15.082435,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 4671,
+  "upstream_km2": 6528.378000236,
+  "point_subid": 4671,
+  "needs_map_check": false,
+  "alternatives": [
+   4689,
+   4676
+  ],
+  "chain": [
+   {
+    "subid": 4671,
+    "name": "Utloppet av Boren",
+    "area_km2": 119.940339,
+    "up_km2": 6408.437661236,
+    "degree_of_regulation": 0.6704723750994367,
+    "has_lake": true,
+    "down": 4689
+   },
+   {
+    "subid": 4689,
+    "name": "Motala ström",
+    "area_km2": 4.732451,
+    "up_km2": 6515.321244235528,
+    "degree_of_regulation": 0.6700550120694777,
+    "has_lake": false,
+    "down": 4676
+   },
+   {
+    "subid": 4676,
+    "name": "Utloppet av Norrbysjön",
+    "area_km2": 15.322394,
+    "up_km2": 6520.053695235528,
+    "degree_of_regulation": 0.6689606371177265,
+    "has_lake": true,
+    "down": 4649
+   }
+  ]
+ }
+}

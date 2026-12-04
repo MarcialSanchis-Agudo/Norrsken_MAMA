@@ -1,0 +1,53 @@
+{
+ "id": "H940",
+ "name": "Untra",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 42.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.56421,
+  "lon": 17.439184,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9661,
+  "upstream_km2": 28872.1346892527,
+  "point_subid": 9586,
+  "needs_map_check": true,
+  "alternatives": [
+   9586
+  ],
+  "chain": [
+   {
+    "subid": 9586,
+    "name": "Kungsådran",
+    "area_km2": 0.761177,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 9661
+   },
+   {
+    "subid": 9661,
+    "name": "Dalälven",
+    "area_km2": 17.624031,
+    "up_km2": 28854.5106582527,
+    "degree_of_regulation": 0.23732966514927725,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

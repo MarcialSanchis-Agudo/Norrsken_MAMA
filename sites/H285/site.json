@@ -1,0 +1,63 @@
+{
+ "id": "H285",
+ "name": "Ligga Ligga G3 - Ligga Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 175.0,
+  "type": "HDAM",
+  "dam_height_m": 35.0,
+  "annual_GWh": 790.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.80939,
+  "lon": 19.896293,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 23111,
+  "upstream_km2": 10408.604867,
+  "point_subid": 23106,
+  "needs_map_check": true,
+  "alternatives": [
+   23106,
+   22996
+  ],
+  "chain": [
+   {
+    "subid": 23106,
+    "name": "Namn saknas",
+    "area_km2": 1.493111,
+    "up_km2": 102.77013719000009,
+    "degree_of_regulation": 1.0035446784042905,
+    "has_lake": false,
+    "down": 23111
+   },
+   {
+    "subid": 23111,
+    "name": "Namn saknas",
+    "area_km2": 14.516858,
+    "up_km2": 10394.088009,
+    "degree_of_regulation": 1.0037121241362694,
+    "has_lake": false,
+    "down": 22996
+   },
+   {
+    "subid": 22996,
+    "name": "Namn saknas",
+    "area_km2": 115.649732,
+    "up_km2": 11061.95842,
+    "degree_of_regulation": 0.9680719842601423,
+    "has_lake": true,
+    "down": 22705
+   }
+  ]
+ }
+}

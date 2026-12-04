@@ -1,0 +1,63 @@
+{
+ "id": "H1840",
+ "name": "Vässinkoski",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 8.69330500616118,
+  "type": "HDAM",
+  "dam_height_m": 28.0,
+  "annual_GWh": 23.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.490515,
+  "lon": 14.712678,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 11197,
+  "upstream_km2": 434.95901573000003,
+  "point_subid": 11197,
+  "needs_map_check": false,
+  "alternatives": [
+   11191,
+   11163
+  ],
+  "chain": [
+   {
+    "subid": 11197,
+    "name": "Vassbolugnet",
+    "area_km2": 38.447499,
+    "up_km2": 396.51151673000004,
+    "degree_of_regulation": 0.35965708624357984,
+    "has_lake": false,
+    "down": 11191
+   },
+   {
+    "subid": 11191,
+    "name": "Tallsjöbäcken",
+    "area_km2": 26.603617,
+    "up_km2": 472.24543973000004,
+    "degree_of_regulation": 0.31211484769411235,
+    "has_lake": false,
+    "down": 11163
+   },
+   {
+    "subid": 11163,
+    "name": "Vid mätstation NOPPIKOSKI KRV",
+    "area_km2": 23.423505,
+    "up_km2": 498.84905673000003,
+    "degree_of_regulation": 0.31029814360253793,
+    "has_lake": true,
+    "down": 11127
+   }
+  ]
+ }
+}

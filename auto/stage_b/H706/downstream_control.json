@@ -1,0 +1,19 @@
+{
+ "id": "H706",
+ "type": "free",
+ "level_m": null,
+ "source": "auto: no hydro plant within 15 km downstream and no reservoir polygon on the reach (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32634)",
+ "level_note": "DEM water level: task 4. Legal dämningsgräns/sänkningsgräns: not scriptable; 05_agent_enrich.py",
+ "next_plants_downstream": [],
+ "reservoir_fraction": 0.0,
+ "lake_fraction": 0.0,
+ "osm_hydro_features_near_line": 1,
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam)",
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "flags": [
+  "river reaches the sea or a sink 9.2 km downstream: that level controls the tailwater",
+  "OSM features named like this plant ignored as 'next plant': ['Bodens Kraftstaton']",
+  "outlet not verified (snapped plant point)"
+ ]
+}

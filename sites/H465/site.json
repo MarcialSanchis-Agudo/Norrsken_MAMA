@@ -1,0 +1,63 @@
+{
+ "id": "H465",
+ "name": "Järpströmmen",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 114.0,
+  "type": "HDAM",
+  "dam_height_m": 16.0,
+  "annual_GWh": 415.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.344498,
+  "lon": 13.4603049999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14648,
+  "upstream_km2": 6065.475514,
+  "point_subid": 14648,
+  "needs_map_check": true,
+  "alternatives": [
+   14584,
+   14539
+  ],
+  "chain": [
+   {
+    "subid": 14648,
+    "name": "Utloppet av Liten",
+    "area_km2": 84.974806,
+    "up_km2": 5980.500708,
+    "degree_of_regulation": 0.4472029702444426,
+    "has_lake": true,
+    "down": 14584
+   },
+   {
+    "subid": 14584,
+    "name": "Mynnar i Ockesjön",
+    "area_km2": 0.02902,
+    "up_km2": 60.654755140000056,
+    "degree_of_regulation": 0.44714859813969143,
+    "has_lake": false,
+    "down": 14539
+   },
+   {
+    "subid": 14539,
+    "name": "Utloppet av Ockesjön",
+    "area_km2": 41.253829,
+    "up_km2": 8309.39235,
+    "degree_of_regulation": 0.46359989657306633,
+    "has_lake": true,
+    "down": 14551
+   }
+  ]
+ }
+}

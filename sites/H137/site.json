@@ -1,0 +1,63 @@
+{
+ "id": "H137",
+ "name": "Ritsem Ritsem G1 - Ritsem Hydro Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 304.0,
+  "type": "HDAM",
+  "dam_height_m": 173.0,
+  "annual_GWh": 491.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 67.729796,
+  "lon": 17.4849399999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 24701,
+  "upstream_km2": 5699.9668499,
+  "point_subid": 24830,
+  "needs_map_check": true,
+  "alternatives": [
+   24830,
+   24466
+  ],
+  "chain": [
+   {
+    "subid": 24830,
+    "name": "Rijtsemjåhkå",
+    "area_km2": 32.608521,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 24701
+   },
+   {
+    "subid": 24701,
+    "name": "Utloppet av Akkajaure,Áhkájávrre",
+    "area_km2": 564.733206,
+    "up_km2": 5135.2336439,
+    "degree_of_regulation": 1.0423233071119733,
+    "has_lake": true,
+    "down": 24466
+   },
+   {
+    "subid": 24466,
+    "name": "Mynnar i Gårtjejávrre",
+    "area_km2": 0.031911,
+    "up_km2": 56.99966849900005,
+    "degree_of_regulation": 1.0420613000111723,
+    "has_lake": false,
+    "down": 24424
+   }
+  ]
+ }
+}

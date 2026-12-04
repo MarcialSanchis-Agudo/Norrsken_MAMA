@@ -1,0 +1,63 @@
+{
+ "id": "H628",
+ "name": "Svarthalsforsens",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 80.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": 340.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.028896,
+  "lon": 16.5693579999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14032,
+  "upstream_km2": 24422.013890724495,
+  "point_subid": 14032,
+  "needs_map_check": false,
+  "alternatives": [
+   13960,
+   13918
+  ],
+  "chain": [
+   {
+    "subid": 14032,
+    "name": "Indalsälven",
+    "area_km2": 43.202269,
+    "up_km2": 24378.811621724493,
+    "degree_of_regulation": 0.32481580380261743,
+    "has_lake": false,
+    "down": 13960
+   },
+   {
+    "subid": 13960,
+    "name": "Vid mätstation Höllefors",
+    "area_km2": 2.393304,
+    "up_km2": 23372.094530030747,
+    "degree_of_regulation": 0.31057978189175756,
+    "has_lake": false,
+    "down": 13918
+   },
+   {
+    "subid": 13918,
+    "name": "Mynnar i Indalsälven",
+    "area_km2": 6.903031,
+    "up_km2": 23374.487834030748,
+    "degree_of_regulation": 0.31051497890240654,
+    "has_lake": false,
+    "down": 13738
+   }
+  ]
+ }
+}

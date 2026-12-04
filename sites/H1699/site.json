@@ -1,0 +1,63 @@
+{
+ "id": "H1699",
+ "name": "Hermansboda",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 12.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.5418,
+  "lon": 15.8434,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13078,
+  "upstream_km2": 6144.910616,
+  "point_subid": 13078,
+  "needs_map_check": false,
+  "alternatives": [
+   13042,
+   12987
+  ],
+  "chain": [
+   {
+    "subid": 13078,
+    "name": "Utloppet av Borgsjön",
+    "area_km2": 22.466667,
+    "up_km2": 6122.443949,
+    "degree_of_regulation": 0.33613972876131376,
+    "has_lake": true,
+    "down": 13042
+   },
+   {
+    "subid": 13042,
+    "name": "Ljungan",
+    "area_km2": 22.122553,
+    "up_km2": 6187.847905,
+    "degree_of_regulation": 0.33439406361196944,
+    "has_lake": false,
+    "down": 12987
+   },
+   {
+    "subid": 12987,
+    "name": "Ljungan",
+    "area_km2": 16.336839,
+    "up_km2": 6408.23744342,
+    "degree_of_regulation": 0.322369710081463,
+    "has_lake": false,
+    "down": 12980
+   }
+  ]
+ }
+}

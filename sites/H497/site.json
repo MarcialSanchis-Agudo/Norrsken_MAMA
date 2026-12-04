@@ -1,0 +1,63 @@
+{
+ "id": "H497",
+ "name": "Torpshammar",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 110.0,
+  "type": "HDAM",
+  "dam_height_m": 26.0,
+  "annual_GWh": 332.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.472822,
+  "lon": 16.325252,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12908,
+  "upstream_km2": 11372.18569742,
+  "point_subid": 12992,
+  "needs_map_check": true,
+  "alternatives": [
+   12992,
+   12867
+  ],
+  "chain": [
+   {
+    "subid": 12992,
+    "name": "Gimån",
+    "area_km2": 20.638273,
+    "up_km2": 3.2682946378620255,
+    "degree_of_regulation": 0.05718033565937794,
+    "has_lake": false,
+    "down": 12908
+   },
+   {
+    "subid": 12908,
+    "name": "Mynnar i Ljungan",
+    "area_km2": 34.281923,
+    "up_km2": 11337.90377442,
+    "degree_of_regulation": 0.3015633361661993,
+    "has_lake": false,
+    "down": 12867
+   },
+   {
+    "subid": 12867,
+    "name": "Ljungan",
+    "area_km2": 23.058495,
+    "up_km2": 11141.89778845649,
+    "degree_of_regulation": 0.29516997442374626,
+    "has_lake": false,
+    "down": 12822
+   }
+  ]
+ }
+}

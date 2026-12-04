@@ -1,0 +1,42 @@
+{
+ "id": "H520",
+ "name": "Järnvägsforsen",
+ "river": null,
+ "plant": {
+  "P_MW": 100.0,
+  "type": "HDAM",
+  "dam_height_m": 86.6,
+  "annual_GWh": 420.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.3833333,
+  "lon": 17.3166667,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12839,
+  "upstream_km2": 9.322229,
+  "point_subid": 12839,
+  "needs_map_check": false,
+  "alternatives": [],
+  "chain": [
+   {
+    "subid": 12839,
+    "name": "Sundsvallsfjärden",
+    "area_km2": 9.322229,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

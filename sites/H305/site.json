@@ -1,0 +1,63 @@
+{
+ "id": "H305",
+ "name": "Hojum Hojum Hydroelectric Power Plant Sweden - Hojum Hydroelectric Power Plant Sweden",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 172.0,
+  "type": "HROR",
+  "dam_height_m": 17.0,
+  "annual_GWh": 1215.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.2802,
+  "lon": 12.2785164999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 4219,
+  "upstream_km2": 46989.401570236296,
+  "point_subid": 4219,
+  "needs_map_check": false,
+  "alternatives": [
+   4093,
+   3872
+  ],
+  "chain": [
+   {
+    "subid": 4219,
+    "name": "Göta älv",
+    "area_km2": 52.067446,
+    "up_km2": 46937.334124236295,
+    "degree_of_regulation": 0.73844976885126,
+    "has_lake": false,
+    "down": 4093
+   },
+   {
+    "subid": 4093,
+    "name": "Vid mätstation LILLA EDETS KRV",
+    "area_km2": 38.54645,
+    "up_km2": 47446.0191172363,
+    "degree_of_regulation": 0.729445579301014,
+    "has_lake": false,
+    "down": 3872
+   },
+   {
+    "subid": 3872,
+    "name": "Göta älv",
+    "area_km2": 66.329943,
+    "up_km2": 47610.916267236295,
+    "degree_of_regulation": 0.7260254291223933,
+    "has_lake": false,
+    "down": 3611
+   }
+  ]
+ }
+}

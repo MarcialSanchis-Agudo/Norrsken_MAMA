@@ -1,0 +1,63 @@
+{
+ "id": "H334",
+ "name": "Hackren",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 152.0,
+  "type": "HDAM",
+  "dam_height_m": 67.0,
+  "annual_GWh": 312.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.197917,
+  "lon": 13.50875,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14385,
+  "upstream_km2": 1165.339604,
+  "point_subid": 14385,
+  "needs_map_check": true,
+  "alternatives": [
+   14389,
+   14406
+  ],
+  "chain": [
+   {
+    "subid": 14385,
+    "name": "Utloppet av Håckrenmagasinet,Aumen",
+    "area_km2": 162.127892,
+    "up_km2": 1003.211712,
+    "degree_of_regulation": 0.9496615059891813,
+    "has_lake": true,
+    "down": 14389
+   },
+   {
+    "subid": 14389,
+    "name": "Mynnar i Sällsjön",
+    "area_km2": 6.404001,
+    "up_km2": 116.53396039999997,
+    "degree_of_regulation": 0.9212291209186739,
+    "has_lake": false,
+    "down": 14406
+   },
+   {
+    "subid": 14406,
+    "name": "Utloppet av Sällsjön",
+    "area_km2": 24.287477,
+    "up_km2": 222.21817339999998,
+    "degree_of_regulation": 0.5473595824832593,
+    "has_lake": true,
+    "down": 14469
+   }
+  ]
+ }
+}

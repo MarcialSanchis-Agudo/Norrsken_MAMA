@@ -1,0 +1,63 @@
+{
+ "id": "H1064",
+ "name": "Vargön",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 35.3,
+  "type": "HDAM",
+  "dam_height_m": 20.0,
+  "annual_GWh": 158.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.355556,
+  "lon": 12.374444,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 4367,
+  "upstream_km2": 46827.97149823629,
+  "point_subid": 4367,
+  "needs_map_check": false,
+  "alternatives": [
+   4314,
+   4219
+  ],
+  "chain": [
+   {
+    "subid": 4367,
+    "name": "Göta älv",
+    "area_km2": 12.441469,
+    "up_km2": 46815.530029236295,
+    "degree_of_regulation": 0.7410304881392088,
+    "has_lake": false,
+    "down": 4314
+   },
+   {
+    "subid": 4314,
+    "name": "Vid mätstation Göta Älv Trollhättan",
+    "area_km2": 10.39355,
+    "up_km2": 46909.4610902363,
+    "degree_of_regulation": 0.7396167249510668,
+    "has_lake": false,
+    "down": 4219
+   },
+   {
+    "subid": 4219,
+    "name": "Göta älv",
+    "area_km2": 52.067446,
+    "up_km2": 46937.334124236295,
+    "degree_of_regulation": 0.73844976885126,
+    "has_lake": false,
+    "down": 4093
+   }
+  ]
+ }
+}

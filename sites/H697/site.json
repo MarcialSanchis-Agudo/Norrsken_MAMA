@@ -1,0 +1,63 @@
+{
+ "id": "H697",
+ "name": "Hallby Gulsele",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 68.0,
+  "type": "HDAM",
+  "dam_height_m": 30.0,
+  "annual_GWh": 306.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.821222,
+  "lon": 17.1450079999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15953,
+  "upstream_km2": 10254.705814395751,
+  "point_subid": 15953,
+  "needs_map_check": true,
+  "alternatives": [
+   15859,
+   15795
+  ],
+  "chain": [
+   {
+    "subid": 15953,
+    "name": "Namn saknas",
+    "area_km2": 29.701093,
+    "up_km2": 10225.004721395751,
+    "degree_of_regulation": 0.3089146848981385,
+    "has_lake": true,
+    "down": 15859
+   },
+   {
+    "subid": 15859,
+    "name": "Namn saknas",
+    "area_km2": 5.267707,
+    "up_km2": 570.3657257651995,
+    "degree_of_regulation": 0.29939797828871284,
+    "has_lake": false,
+    "down": 15795
+   },
+   {
+    "subid": 15795,
+    "name": "Namn saknas",
+    "area_km2": 28.171886,
+    "up_km2": 10426.323582395751,
+    "degree_of_regulation": 0.3055607870404448,
+    "has_lake": true,
+    "down": 15679
+   }
+  ]
+ }
+}

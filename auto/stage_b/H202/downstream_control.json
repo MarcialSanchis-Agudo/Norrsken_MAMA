@@ -1,0 +1,25 @@
+{
+ "id": "H202",
+ "type": "reservoir",
+ "level_m": null,
+ "source": "auto: next hydro plant downstream: Gammelänge (JRC H641, 78 MW) 5.94 km along the river (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32633)",
+ "level_note": "DEM water level: task 4. Legal dämningsgräns/sänkningsgräns: not scriptable; 05_agent_enrich.py",
+ "next_plants_downstream": [
+  {
+   "id": "H641",
+   "name": "Gammelänge",
+   "source": "JRC H641, 78 MW",
+   "dist_km": 5.94
+  }
+ ],
+ "reservoir_fraction": 0.0,
+ "lake_fraction": 0.0,
+ "osm_hydro_features_near_line": 6,
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam); downstream_control is reservoir",
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "flags": [
+  "backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the DEM level)",
+  "outlet not verified (snapped plant point)"
+ ]
+}

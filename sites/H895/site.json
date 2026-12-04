@@ -1,0 +1,63 @@
+{
+ "id": "H895",
+ "name": "Skallböle",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 46.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.364099,
+  "lon": 16.962161,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12795,
+  "upstream_km2": 11803.286264456488,
+  "point_subid": 12795,
+  "needs_map_check": false,
+  "alternatives": [
+   12740,
+   12683
+  ],
+  "chain": [
+   {
+    "subid": 12795,
+    "name": "Ljungan",
+    "area_km2": 15.18745,
+    "up_km2": 11788.098814456489,
+    "degree_of_regulation": 0.2844880884059753,
+    "has_lake": false,
+    "down": 12740
+   },
+   {
+    "subid": 12740,
+    "name": "Ljungan",
+    "area_km2": 8.234827,
+    "up_km2": 11883.84784445649,
+    "degree_of_regulation": 0.28259351458217075,
+    "has_lake": false,
+    "down": 12683
+   },
+   {
+    "subid": 12683,
+    "name": "Utloppet av Marmen",
+    "area_km2": 32.979272,
+    "up_km2": 12226.09710845649,
+    "degree_of_regulation": 0.27489889733138895,
+    "has_lake": true,
+    "down": 12685
+   }
+  ]
+ }
+}

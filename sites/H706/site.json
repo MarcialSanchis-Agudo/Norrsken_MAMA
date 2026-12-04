@@ -1,0 +1,63 @@
+{
+ "id": "H706",
+ "name": "Boden Boden Hydroelectric Power Station Sweden - Boden Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 65.3668724132495,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.8173745,
+  "lon": 21.682987,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 20629,
+  "upstream_km2": 24837.30962902765,
+  "point_subid": 20871,
+  "needs_map_check": true,
+  "alternatives": [
+   20871,
+   20455
+  ],
+  "chain": [
+   {
+    "subid": 20871,
+    "name": "Bodån",
+    "area_km2": 2.521776,
+    "up_km2": 414.119268,
+    "degree_of_regulation": 0.28585905841717835,
+    "has_lake": false,
+    "down": 20629
+   },
+   {
+    "subid": 20629,
+    "name": "Luleälven",
+    "area_km2": 77.496317,
+    "up_km2": 24759.81331202765,
+    "degree_of_regulation": 0.6557483989769709,
+    "has_lake": false,
+    "down": 20455
+   },
+   {
+    "subid": 20455,
+    "name": "Utloppet av Gammelstadsfjärden",
+    "area_km2": 27.939099,
+    "up_km2": 24926.72477402765,
+    "degree_of_regulation": 0.6545206763620064,
+    "has_lake": false,
+    "down": 20381
+   }
+  ]
+ }
+}

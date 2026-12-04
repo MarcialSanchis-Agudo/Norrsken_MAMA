@@ -1,0 +1,63 @@
+{
+ "id": "H1103",
+ "name": "Spjutmo",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 35.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.083948,
+  "lon": 14.3180829999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10519,
+  "upstream_km2": 6354.92381537,
+  "point_subid": 10519,
+  "needs_map_check": false,
+  "alternatives": [
+   10416,
+   10376
+  ],
+  "chain": [
+   {
+    "subid": 10519,
+    "name": "Utloppet av Spjutmosjön",
+    "area_km2": 31.023781,
+    "up_km2": 6323.90003437,
+    "degree_of_regulation": 0.31936456084109854,
+    "has_lake": true,
+    "down": 10416
+   },
+   {
+    "subid": 10416,
+    "name": "Österdalälven",
+    "area_km2": 42.822888,
+    "up_km2": 6539.58642637,
+    "degree_of_regulation": 0.30814247059366423,
+    "has_lake": false,
+    "down": 10376
+   },
+   {
+    "subid": 10376,
+    "name": "Vid mätstation Mora, Spjutmo (16)",
+    "area_km2": 1.940128,
+    "up_km2": 9896.2052255427,
+    "degree_of_regulation": 0.27041012690408317,
+    "has_lake": false,
+    "down": 10369
+   }
+  ]
+ }
+}

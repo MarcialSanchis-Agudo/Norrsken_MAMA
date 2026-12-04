@@ -1,0 +1,63 @@
+{
+ "id": "H125",
+ "name": "Juktan",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 26.0,
+  "type": "HDAM",
+  "dam_height_m": 275.0,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.29,
+  "lon": 17.22,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19622,
+  "upstream_km2": 1698.561717,
+  "point_subid": 19409,
+  "needs_map_check": true,
+  "alternatives": [
+   19409,
+   19320
+  ],
+  "chain": [
+   {
+    "subid": 19409,
+    "name": "Blaiksjöbäcken,Blájkjávrjuhka",
+    "area_km2": 25.286696,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 19622
+   },
+   {
+    "subid": 19622,
+    "name": "Utloppet av Storjuktan,Stuora Sjukta",
+    "area_km2": 193.011195,
+    "up_km2": 1505.550522,
+    "degree_of_regulation": 0.5565947983116543,
+    "has_lake": true,
+    "down": 19320
+   },
+   {
+    "subid": 19320,
+    "name": "Juktån",
+    "area_km2": 67.920022,
+    "up_km2": 32.55094517000002,
+    "degree_of_regulation": 0.10770108482188985,
+    "has_lake": false,
+    "down": 19283
+   }
+  ]
+ }
+}

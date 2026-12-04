@@ -1,0 +1,63 @@
+{
+ "id": "H1578",
+ "name": "Landafors",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 14.0831541099811,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.25,
+  "lon": 16.6333333,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10726,
+  "upstream_km2": 15613.196798058314,
+  "point_subid": 10726,
+  "needs_map_check": false,
+  "alternatives": [
+   10779,
+   10744
+  ],
+  "chain": [
+   {
+    "subid": 10726,
+    "name": "Utloppet av Bergviken",
+    "area_km2": 128.582367,
+    "up_km2": 15484.614431058313,
+    "degree_of_regulation": 0.1621843947704363,
+    "has_lake": true,
+    "down": 10779
+   },
+   {
+    "subid": 10779,
+    "name": "Ljusnan",
+    "area_km2": 1.464022,
+    "up_km2": 12662.60142419881,
+    "degree_of_regulation": 0.1315278145641394,
+    "has_lake": false,
+    "down": 10744
+   },
+   {
+    "subid": 10744,
+    "name": "Utloppet av Marmen",
+    "area_km2": 60.018522,
+    "up_km2": 12781.69743019881,
+    "degree_of_regulation": 0.13429560724264433,
+    "has_lake": true,
+    "down": 10756
+   }
+  ]
+ }
+}

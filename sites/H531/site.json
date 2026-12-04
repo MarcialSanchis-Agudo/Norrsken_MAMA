@@ -1,0 +1,63 @@
+{
+ "id": "H531",
+ "name": "Bastusel Bastusel G1 - Bastusel Hydroelectric Power Plant Sweden",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 100.0,
+  "type": "HDAM",
+  "dam_height_m": 30.0,
+  "annual_GWh": 534.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.403606,
+  "lon": 18.673154,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19687,
+  "upstream_km2": 307.3103681852784,
+  "point_subid": 19638,
+  "needs_map_check": true,
+  "alternatives": [
+   19638,
+   19555
+  ],
+  "chain": [
+   {
+    "subid": 19638,
+    "name": "Mynnar i Skellefteälven,Syöldateiednuo",
+    "area_km2": 21.59786,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 19687
+   },
+   {
+    "subid": 19687,
+    "name": "Skellefteälven,Syöldateiednuo",
+    "area_km2": 45.984887,
+    "up_km2": 261.32548118527836,
+    "degree_of_regulation": 0.47693717851399575,
+    "has_lake": false,
+    "down": 19555
+   },
+   {
+    "subid": 19555,
+    "name": "Namn saknas",
+    "area_km2": 15.356546,
+    "up_km2": 6978.680328,
+    "degree_of_regulation": 0.7853405318188109,
+    "has_lake": false,
+    "down": 19480
+   }
+  ]
+ }
+}

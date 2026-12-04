@@ -1,0 +1,29 @@
+{
+ "id": "H361",
+ "smhi_river": "Ångermanälven",
+ "subid": 15074,
+ "point_subid": 15171,
+ "area_ratio_smhi_hr": 1.602,
+ "area_ok": false,
+ "source": "SMHI S-HYPE subid 15074, column 'Total stationskorrigerad vattenföring [m³/s]', 2010-2024",
+ "n_days": 5479,
+ "mean_ratio": 0.55,
+ "Q50_ratio": 0.484,
+ "Q95_ratio": 1.147,
+ "r_daily": 0.512,
+ "nse_daily": -0.655,
+ "glofas": {
+  "Q_mean": 177.8,
+  "Q50": 157.5,
+  "Q95_exceeded": 100.6,
+  "Q05_exceeded": 333.2,
+  "n_days": 5479
+ },
+ "shype": {
+  "Q_mean": 323.3,
+  "Q50": 325.6,
+  "Q95_exceeded": 87.7,
+  "Q05_exceeded": 548.6,
+  "n_days": 5479
+ }
+}

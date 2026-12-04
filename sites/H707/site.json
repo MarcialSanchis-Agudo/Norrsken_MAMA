@@ -1,0 +1,63 @@
+{
+ "id": "H707",
+ "name": "Näverede",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 64.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.223555,
+  "lon": 15.320856,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14441,
+  "upstream_km2": 19220.481226724496,
+  "point_subid": 14441,
+  "needs_map_check": false,
+  "alternatives": [
+   14362,
+   14301
+  ],
+  "chain": [
+   {
+    "subid": 14441,
+    "name": "Namn saknas",
+    "area_km2": 14.152351,
+    "up_km2": 19206.328875724495,
+    "degree_of_regulation": 0.3745387030033471,
+    "has_lake": true,
+    "down": 14362
+   },
+   {
+    "subid": 14362,
+    "name": "Mynnar i Gesunden",
+    "area_km2": 83.44758,
+    "up_km2": 19393.950660724495,
+    "degree_of_regulation": 0.37287509921331236,
+    "has_lake": true,
+    "down": 14301
+   },
+   {
+    "subid": 14301,
+    "name": "Utloppet av Gesunden",
+    "area_km2": 123.096371,
+    "up_km2": 20020.782214724495,
+    "degree_of_regulation": 0.37186795864621935,
+    "has_lake": true,
+    "down": 14300
+   }
+  ]
+ }
+}

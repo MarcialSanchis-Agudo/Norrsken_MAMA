@@ -1,0 +1,53 @@
+{
+ "id": "H1798",
+ "name": "Viforsens",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 10.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.311094,
+  "lon": 17.172947,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12685,
+  "upstream_km2": 12259.354016456491,
+  "point_subid": 12685,
+  "needs_map_check": false,
+  "alternatives": [
+   12661
+  ],
+  "chain": [
+   {
+    "subid": 12685,
+    "name": "Vid mätstation NEDRE VIFORSEN 2",
+    "area_km2": 0.277636,
+    "up_km2": 12259.07638045649,
+    "degree_of_regulation": 0.2748930510085846,
+    "has_lake": false,
+    "down": 12661
+   },
+   {
+    "subid": 12661,
+    "name": "Ljungan",
+    "area_km2": 47.078562,
+    "up_km2": 12508.29328545649,
+    "degree_of_regulation": 0.26824475042943896,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

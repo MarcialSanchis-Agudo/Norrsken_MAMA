@@ -1,0 +1,63 @@
+{
+ "id": "H360",
+ "name": "Hölleforsen",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 140.0,
+  "type": "HDAM",
+  "dam_height_m": 41.0,
+  "annual_GWh": 713.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.950833,
+  "lon": 16.667778,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13738,
+  "upstream_km2": 23752.63070003075,
+  "point_subid": 13738,
+  "needs_map_check": false,
+  "alternatives": [
+   13260,
+   13067
+  ],
+  "chain": [
+   {
+    "subid": 13738,
+    "name": "Indalsälven",
+    "area_km2": 90.994159,
+    "up_km2": 23661.636541030748,
+    "degree_of_regulation": 0.30645770000606914,
+    "has_lake": false,
+    "down": 13260
+   },
+   {
+    "subid": 13260,
+    "name": "Namn saknas",
+    "area_km2": 215.414485,
+    "up_km2": 24193.944248030748,
+    "degree_of_regulation": 0.3019769003540375,
+    "has_lake": true,
+    "down": 13067
+   },
+   {
+    "subid": 13067,
+    "name": "Vid mätstation Indalsälven Bergeforsen",
+    "area_km2": 0.791839,
+    "up_km2": 24409.358733030745,
+    "degree_of_regulation": 0.30197170643619364,
+    "has_lake": false,
+    "down": 13119
+   }
+  ]
+ }
+}

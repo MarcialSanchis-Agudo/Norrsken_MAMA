@@ -1,0 +1,63 @@
+{
+ "id": "H1568",
+ "name": "Blybergs kraftverk",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 15.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.146912,
+  "lon": 14.146147,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10587,
+  "upstream_km2": 6264.54592137,
+  "point_subid": 10587,
+  "needs_map_check": false,
+  "alternatives": [
+   10519,
+   10416
+  ],
+  "chain": [
+   {
+    "subid": 10587,
+    "name": "Österdalälven",
+    "area_km2": 12.167617,
+    "up_km2": 6252.37830437,
+    "degree_of_regulation": 0.3230932594683775,
+    "has_lake": false,
+    "down": 10519
+   },
+   {
+    "subid": 10519,
+    "name": "Utloppet av Spjutmosjön",
+    "area_km2": 31.023781,
+    "up_km2": 6323.90003437,
+    "degree_of_regulation": 0.31936456084109854,
+    "has_lake": true,
+    "down": 10416
+   },
+   {
+    "subid": 10416,
+    "name": "Österdalälven",
+    "area_km2": 42.822888,
+    "up_km2": 6539.58642637,
+    "degree_of_regulation": 0.30814247059366423,
+    "has_lake": false,
+    "down": 10376
+   }
+  ]
+ }
+}

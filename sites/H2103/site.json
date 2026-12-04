@@ -1,0 +1,63 @@
+{
+ "id": "H2103",
+ "name": "Abelvattnet",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 4.6,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.545168,
+  "lon": 14.981899,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19819,
+  "upstream_km2": 354.99956,
+  "point_subid": 19819,
+  "needs_map_check": false,
+  "alternatives": [
+   19868,
+   19922
+  ],
+  "chain": [
+   {
+    "subid": 19819,
+    "name": "Utloppet av Abelvattnet",
+    "area_km2": 116.361954,
+    "up_km2": 238.637606,
+    "degree_of_regulation": 1.2767703245133568,
+    "has_lake": true,
+    "down": 19868
+   },
+   {
+    "subid": 19868,
+    "name": "Mynnar i Bleriken,Aapejenplierehke",
+    "area_km2": 2.53793,
+    "up_km2": 354.99956,
+    "degree_of_regulation": 1.2692560675731033,
+    "has_lake": false,
+    "down": 19922
+   },
+   {
+    "subid": 19922,
+    "name": "Utloppet av Bleriken,Aapejenplierehke",
+    "area_km2": 26.277616,
+    "up_km2": 357.53749,
+    "degree_of_regulation": 1.2187355373160773,
+    "has_lake": true,
+    "down": 19948
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "H1665",
+ "name": "Skogaby",
+ "river": "Lagan",
+ "plant": {
+  "P_MW": 12.5,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 56.530556,
+  "lon": 13.183333,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 860,
+  "upstream_km2": 4729.80793966783,
+  "point_subid": 860,
+  "needs_map_check": false,
+  "alternatives": [
+   840,
+   842
+  ],
+  "chain": [
+   {
+    "subid": 860,
+    "name": "Lagan",
+    "area_km2": 9.133674,
+    "up_km2": 4720.674265667831,
+    "degree_of_regulation": 0.14102821328852513,
+    "has_lake": false,
+    "down": 840
+   },
+   {
+    "subid": 840,
+    "name": "Namn saknas",
+    "area_km2": 1.141136,
+    "up_km2": 4729.80793966783,
+    "degree_of_regulation": 0.14099918850158438,
+    "has_lake": false,
+    "down": 842
+   },
+   {
+    "subid": 842,
+    "name": "Vid mätstation LAHOLMS KRV",
+    "area_km2": 9.506972,
+    "up_km2": 4774.80147566783,
+    "degree_of_regulation": 0.13948840424552592,
+    "has_lake": false,
+    "down": 858
+   }
+  ]
+ }
+}

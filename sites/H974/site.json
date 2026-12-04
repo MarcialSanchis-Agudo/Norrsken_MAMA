@@ -1,0 +1,63 @@
+{
+ "id": "H974",
+ "name": "Skagern – gullspang",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": 20.0,
+  "annual_GWh": 88.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.986325,
+  "lon": 14.106716,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 5597,
+  "upstream_km2": 33265.5811449963,
+  "point_subid": 5588,
+  "needs_map_check": true,
+  "alternatives": [
+   5588,
+   5021
+  ],
+  "chain": [
+   {
+    "subid": 5588,
+    "name": "Gullspångsälven",
+    "area_km2": 12.572627,
+    "up_km2": 5005.3227408823,
+    "degree_of_regulation": 0.3762612435436203,
+    "has_lake": false,
+    "down": 5597
+   },
+   {
+    "subid": 5597,
+    "name": "Vänern",
+    "area_km2": 3553.746348,
+    "up_km2": 29711.8347969963,
+    "degree_of_regulation": 0.742266114893092,
+    "has_lake": true,
+    "down": 5021
+   },
+   {
+    "subid": 5021,
+    "name": "Vänern",
+    "area_km2": 2424.318922,
+    "up_km2": 44300.051219236295,
+    "degree_of_regulation": 0.742266114893092,
+    "has_lake": true,
+    "down": 4400
+   }
+  ]
+ }
+}

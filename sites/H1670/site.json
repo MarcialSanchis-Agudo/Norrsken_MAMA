@@ -1,0 +1,63 @@
+{
+ "id": "H1670",
+ "name": "Mockfjärd",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 12.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.501506,
+  "lon": 14.964287,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9404,
+  "upstream_km2": 8541.468074999999,
+  "point_subid": 9404,
+  "needs_map_check": true,
+  "alternatives": [
+   9485,
+   9493
+  ],
+  "chain": [
+   {
+    "subid": 9404,
+    "name": "Västerdalälven",
+    "area_km2": 20.540226,
+    "up_km2": 8520.927849,
+    "degree_of_regulation": 0.10343132559393818,
+    "has_lake": false,
+    "down": 9485
+   },
+   {
+    "subid": 9485,
+    "name": "Västerdalälven",
+    "area_km2": 43.509382,
+    "up_km2": 8586.994481,
+    "degree_of_regulation": 0.10278393651592539,
+    "has_lake": false,
+    "down": 9493
+   },
+   {
+    "subid": 9493,
+    "name": "Dalälven",
+    "area_km2": 83.202529,
+    "up_km2": 21124.7223455427,
+    "degree_of_regulation": 0.23377950432198458,
+    "has_lake": false,
+    "down": 9488
+   }
+  ]
+ }
+}

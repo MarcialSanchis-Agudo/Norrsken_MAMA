@@ -1,0 +1,53 @@
+{
+ "id": "H319",
+ "name": "Sällsjö",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 160.0,
+  "type": "HDAM",
+  "dam_height_m": 194.0,
+  "annual_GWh": 350.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.7506673477997,
+  "lon": 20.9527945518493,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18424,
+  "upstream_km2": 11478.706844572735,
+  "point_subid": 18424,
+  "needs_map_check": false,
+  "alternatives": [
+   18381
+  ],
+  "chain": [
+   {
+    "subid": 18424,
+    "name": "Skellefteälven",
+    "area_km2": 38.492221,
+    "up_km2": 11440.214623572734,
+    "degree_of_regulation": 0.5499875915435443,
+    "has_lake": false,
+    "down": 18381
+   },
+   {
+    "subid": 18381,
+    "name": "Skellefteälven",
+    "area_km2": 12.485985,
+    "up_km2": 11478.706844572735,
+    "degree_of_regulation": 0.5496662144498392,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

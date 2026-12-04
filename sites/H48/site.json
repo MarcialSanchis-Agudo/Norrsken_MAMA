@@ -1,0 +1,63 @@
+{
+ "id": "H48",
+ "name": "Stornorrfors Stornorrfors G1 - Stornorrfors Hydroelectric Power Station Sweden",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 575.0,
+  "type": "HDAM",
+  "dam_height_m": 75.0,
+  "annual_GWh": 2300.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.85198,
+  "lon": 20.051344,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16224,
+  "upstream_km2": 26571.813673,
+  "point_subid": 16224,
+  "needs_map_check": false,
+  "alternatives": [
+   16181,
+   16098
+  ],
+  "chain": [
+   {
+    "subid": 16224,
+    "name": "Namn saknas",
+    "area_km2": 60.771958,
+    "up_km2": 26511.041715,
+    "degree_of_regulation": 0.2615521753465928,
+    "has_lake": true,
+    "down": 16181
+   },
+   {
+    "subid": 16181,
+    "name": "Mynnar i Umeälven",
+    "area_km2": 23.588375,
+    "up_km2": 25666.41016585972,
+    "degree_of_regulation": 0.2514596488735214,
+    "has_lake": false,
+    "down": 16098
+   },
+   {
+    "subid": 16098,
+    "name": "Umeälven",
+    "area_km2": 45.516037,
+    "up_km2": 25769.031827859722,
+    "degree_of_regulation": 0.2507172833692535,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

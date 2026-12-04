@@ -1,0 +1,63 @@
+{
+ "id": "H1034",
+ "name": "Skedvi",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 38.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.398171,
+  "lon": 15.808669,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9211,
+  "upstream_km2": 25187.2460342527,
+  "point_subid": 9211,
+  "needs_map_check": false,
+  "alternatives": [
+   9143,
+   8893
+  ],
+  "chain": [
+   {
+    "subid": 9211,
+    "name": "Ytterbyforsen",
+    "area_km2": 27.700022,
+    "up_km2": 25159.5460122527,
+    "degree_of_regulation": 0.25252442198525665,
+    "has_lake": false,
+    "down": 9143
+   },
+   {
+    "subid": 9143,
+    "name": "Dalälven",
+    "area_km2": 45.695438,
+    "up_km2": 25910.6271912527,
+    "degree_of_regulation": 0.2483848360696377,
+    "has_lake": false,
+    "down": 8893
+   },
+   {
+    "subid": 8893,
+    "name": "Utloppet av Håvran",
+    "area_km2": 42.232534,
+    "up_km2": 26045.7807292527,
+    "degree_of_regulation": 0.2476894865431183,
+    "has_lake": true,
+    "down": 8698
+   }
+  ]
+ }
+}

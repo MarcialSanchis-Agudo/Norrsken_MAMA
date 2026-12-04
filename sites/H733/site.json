@@ -1,0 +1,63 @@
+{
+ "id": "H733",
+ "name": "Selsfors",
+ "river": "Sävarån",
+ "plant": {
+  "P_MW": 61.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.221215,
+  "lon": 20.271177,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 17093,
+  "upstream_km2": 622.6980040000001,
+  "point_subid": 17093,
+  "needs_map_check": false,
+  "alternatives": [
+   17039,
+   17012
+  ],
+  "chain": [
+   {
+    "subid": 17093,
+    "name": "Utloppet av Ytterträsket",
+    "area_km2": 9.060058,
+    "up_km2": 613.637946,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 17039
+   },
+   {
+    "subid": 17039,
+    "name": "Vid mätstation YTTERTRÄSK NEDRE",
+    "area_km2": 1.667669,
+    "up_km2": 622.698004,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 17012
+   },
+   {
+    "subid": 17012,
+    "name": "Vid mätstation STENFORS",
+    "area_km2": 1.85061,
+    "up_km2": 649.941659,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16730
+   }
+  ]
+ }
+}

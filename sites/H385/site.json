@@ -1,0 +1,63 @@
+{
+ "id": "H385",
+ "name": "Moforsen Hydroelectric Power Station Sweden - Moforsen Hydroelectric Power Station Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 135.0,
+  "type": "HROR",
+  "dam_height_m": 35.0,
+  "annual_GWh": 641.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.36827,
+  "lon": 16.98765,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14657,
+  "upstream_km2": 20315.81219762173,
+  "point_subid": 14657,
+  "needs_map_check": true,
+  "alternatives": [
+   14548,
+   14467
+  ],
+  "chain": [
+   {
+    "subid": 14657,
+    "name": "Ångermanälven",
+    "area_km2": 49.607206,
+    "up_km2": 20266.20499162173,
+    "degree_of_regulation": 0.3223243108188444,
+    "has_lake": false,
+    "down": 14548
+   },
+   {
+    "subid": 14548,
+    "name": "Mynnar i Ångermanälven",
+    "area_km2": 5.243431,
+    "up_km2": 1286.0565931302895,
+    "degree_of_regulation": 0.3215470796045646,
+    "has_lake": false,
+    "down": 14467
+   },
+   {
+    "subid": 14467,
+    "name": "Ångermanälven",
+    "area_km2": 17.895088,
+    "up_km2": 20367.24677962173,
+    "degree_of_regulation": 0.321677490959903,
+    "has_lake": false,
+    "down": 14386
+   }
+  ]
+ }
+}

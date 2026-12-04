@@ -1,0 +1,63 @@
+{
+ "id": "H976",
+ "name": "Norrange",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": 17.0,
+  "annual_GWh": 250.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 61.489482,
+  "lon": 16.381977,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 11205,
+  "upstream_km2": 13563.201643857532,
+  "point_subid": 11205,
+  "needs_map_check": false,
+  "alternatives": [
+   11135,
+   11137
+  ],
+  "chain": [
+   {
+    "subid": 11205,
+    "name": "Utloppet av Kyrksjön",
+    "area_km2": 24.644132,
+    "up_km2": 13538.557511857533,
+    "degree_of_regulation": 0.20561277012451668,
+    "has_lake": true,
+    "down": 11135
+   },
+   {
+    "subid": 11135,
+    "name": "Namn saknas",
+    "area_km2": 2.001233,
+    "up_km2": 13563.201643857532,
+    "degree_of_regulation": 0.2055953180419451,
+    "has_lake": false,
+    "down": 11137
+   },
+   {
+    "subid": 11137,
+    "name": "Mynnar i Flästasjön",
+    "area_km2": 8.204135,
+    "up_km2": 660.626329667163,
+    "degree_of_regulation": 0.2039271959713632,
+    "has_lake": false,
+    "down": 11081
+   }
+  ]
+ }
+}

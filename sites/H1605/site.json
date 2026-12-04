@@ -1,0 +1,42 @@
+{
+ "id": "H1605",
+ "name": "Gideabacka",
+ "river": null,
+ "plant": {
+  "P_MW": 14.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.331136,
+  "lon": 19.126693,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14769,
+  "upstream_km2": 11.980276,
+  "point_subid": 14769,
+  "needs_map_check": false,
+  "alternatives": [],
+  "chain": [
+   {
+    "subid": 14769,
+    "name": "V Husum",
+    "area_km2": 11.980276,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

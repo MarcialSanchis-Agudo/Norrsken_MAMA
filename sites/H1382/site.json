@@ -1,0 +1,42 @@
+{
+ "id": "H1382",
+ "name": "Matfors",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 21.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.291942,
+  "lon": 17.381985,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12661,
+  "upstream_km2": 12555.37184745649,
+  "point_subid": 12661,
+  "needs_map_check": false,
+  "alternatives": [],
+  "chain": [
+   {
+    "subid": 12661,
+    "name": "Ljungan",
+    "area_km2": 47.078562,
+    "up_km2": 12508.29328545649,
+    "degree_of_regulation": 0.26824475042943896,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

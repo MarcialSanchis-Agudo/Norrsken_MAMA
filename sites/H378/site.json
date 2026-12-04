@@ -1,0 +1,63 @@
+{
+ "id": "H378",
+ "name": "Kvistforsen",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 140.0,
+  "type": "HROR",
+  "dam_height_m": 23.0,
+  "annual_GWh": 561.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.744883,
+  "lon": 20.863433,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18424,
+  "upstream_km2": 11478.706844572735,
+  "point_subid": 18372,
+  "needs_map_check": true,
+  "alternatives": [
+   18372,
+   18381
+  ],
+  "chain": [
+   {
+    "subid": 18372,
+    "name": "Utloppet av Falkträsket",
+    "area_km2": 11.717766,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 18424
+   },
+   {
+    "subid": 18424,
+    "name": "Skellefteälven",
+    "area_km2": 38.492221,
+    "up_km2": 11440.214623572734,
+    "degree_of_regulation": 0.5499875915435443,
+    "has_lake": false,
+    "down": 18381
+   },
+   {
+    "subid": 18381,
+    "name": "Skellefteälven",
+    "area_km2": 12.485985,
+    "up_km2": 11478.706844572735,
+    "degree_of_regulation": 0.5496662144498392,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

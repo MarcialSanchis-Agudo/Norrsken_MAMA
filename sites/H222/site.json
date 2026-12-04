@@ -1,0 +1,63 @@
+{
+ "id": "H222",
+ "name": "Seitevare Seitevare G1 - Seitevare Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 225.0,
+  "type": "HDAM",
+  "dam_height_m": 106.0,
+  "annual_GWh": 760.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.976846,
+  "lon": 18.573706,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 23317,
+  "upstream_km2": 90.01663577000001,
+  "point_subid": 23381,
+  "needs_map_check": true,
+  "alternatives": [
+   23381,
+   23291
+  ],
+  "chain": [
+   {
+    "subid": 23381,
+    "name": "Blackälven,Smadjeädno",
+    "area_km2": 3.213747,
+    "up_km2": 22.218809770000018,
+    "degree_of_regulation": 0.7768775206500008,
+    "has_lake": false,
+    "down": 23317
+   },
+   {
+    "subid": 23317,
+    "name": "Mynnar i Jiekkávrre",
+    "area_km2": 6.054925,
+    "up_km2": 83.96171077000001,
+    "degree_of_regulation": 0.35439191091844013,
+    "has_lake": false,
+    "down": 23291
+   },
+   {
+    "subid": 23291,
+    "name": "Utloppet av Jiekkávrre",
+    "area_km2": 7.55828,
+    "up_km2": 2410.481053,
+    "degree_of_regulation": 0.785894590855307,
+    "has_lake": false,
+    "down": 23217
+   }
+  ]
+ }
+}

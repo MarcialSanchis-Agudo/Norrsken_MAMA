@@ -1,0 +1,63 @@
+{
+ "id": "H839",
+ "name": "Pengfors krv",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 51.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.921437,
+  "lon": 19.667553,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16241,
+  "upstream_km2": 13839.728544,
+  "point_subid": 16241,
+  "needs_map_check": false,
+  "alternatives": [
+   16224,
+   16181
+  ],
+  "chain": [
+   {
+    "subid": 16241,
+    "name": "Umeälven",
+    "area_km2": 29.071075,
+    "up_km2": 13810.657469,
+    "degree_of_regulation": 0.47023108190214546,
+    "has_lake": false,
+    "down": 16224
+   },
+   {
+    "subid": 16224,
+    "name": "Namn saknas",
+    "area_km2": 60.771958,
+    "up_km2": 26511.041715,
+    "degree_of_regulation": 0.2615521753465928,
+    "has_lake": true,
+    "down": 16181
+   },
+   {
+    "subid": 16181,
+    "name": "Mynnar i Umeälven",
+    "area_km2": 23.588375,
+    "up_km2": 25666.41016585972,
+    "degree_of_regulation": 0.2514596488735214,
+    "has_lake": false,
+    "down": 16098
+   }
+  ]
+ }
+}

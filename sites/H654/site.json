@@ -1,0 +1,63 @@
+{
+ "id": "H654",
+ "name": "Trangfors",
+ "river": "Norrström",
+ "plant": {
+  "P_MW": 73.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.6333333,
+  "lon": 16.2,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 7188,
+  "upstream_km2": 2971.5264300000003,
+  "point_subid": 7188,
+  "needs_map_check": false,
+  "alternatives": [
+   7106,
+   6909
+  ],
+  "chain": [
+   {
+    "subid": 7188,
+    "name": "Vid mätstation Kolbäcksån Trångfors",
+    "area_km2": 10.623813,
+    "up_km2": 2960.902617,
+    "degree_of_regulation": 0.24093758003625484,
+    "has_lake": false,
+    "down": 7106
+   },
+   {
+    "subid": 7106,
+    "name": "Kolbäcksån",
+    "area_km2": 15.977297,
+    "up_km2": 2971.52643,
+    "degree_of_regulation": 0.23959939981182332,
+    "has_lake": false,
+    "down": 6909
+   },
+   {
+    "subid": 6909,
+    "name": "Vid mätstation Kolbäcksån Strömsholm",
+    "area_km2": 9.008222,
+    "up_km2": 3089.541785,
+    "degree_of_regulation": 0.23150213116598717,
+    "has_lake": false,
+    "down": 6849
+   }
+  ]
+ }
+}

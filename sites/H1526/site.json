@@ -1,0 +1,63 @@
+{
+ "id": "H1526",
+ "name": "Bullerforsen",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 16.6911456118294,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.508889,
+  "lon": 15.436944,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9429,
+  "upstream_km2": 21221.949395542702,
+  "point_subid": 9429,
+  "needs_map_check": false,
+  "alternatives": [
+   9372,
+   9344
+  ],
+  "chain": [
+   {
+    "subid": 9429,
+    "name": "Dalälven",
+    "area_km2": 5.577281,
+    "up_km2": 21216.3721145427,
+    "degree_of_regulation": 0.23369396423356162,
+    "has_lake": false,
+    "down": 9372
+   },
+   {
+    "subid": 9372,
+    "name": "Vid mätstation Torsång (23)",
+    "area_km2": 16.272633,
+    "up_km2": 21834.7647585427,
+    "degree_of_regulation": 0.23131838186076423,
+    "has_lake": false,
+    "down": 9344
+   },
+   {
+    "subid": 9344,
+    "name": "Dalälven",
+    "area_km2": 0.223874,
+    "up_km2": 21851.0373915427,
+    "degree_of_regulation": 0.23131778446815965,
+    "has_lake": false,
+    "down": 9247
+   }
+  ]
+ }
+}

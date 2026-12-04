@@ -1,0 +1,63 @@
+{
+ "id": "H2490",
+ "name": "Långå",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 156.0,
+  "type": "HDAM",
+  "dam_height_m": 217.0,
+  "annual_GWh": 400.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.46369,
+  "lon": 13.08091,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12901,
+  "upstream_km2": 294.78108848,
+  "point_subid": 12930,
+  "needs_map_check": true,
+  "alternatives": [
+   12930,
+   12920
+  ],
+  "chain": [
+   {
+    "subid": 12930,
+    "name": "Stöptjärnbäcken",
+    "area_km2": 16.734766,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 12901
+   },
+   {
+    "subid": 12901,
+    "name": "Ljusnan",
+    "area_km2": 20.396076,
+    "up_km2": 274.38501248,
+    "degree_of_regulation": 0.0482598480161,
+    "has_lake": false,
+    "down": 12920
+   },
+   {
+    "subid": 12920,
+    "name": "Namn saknas",
+    "area_km2": 28.789612,
+    "up_km2": 2539.93708248,
+    "degree_of_regulation": 0.6288592677641464,
+    "has_lake": false,
+    "down": 12868
+   }
+  ]
+ }
+}

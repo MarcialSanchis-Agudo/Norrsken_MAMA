@@ -1,0 +1,63 @@
+{
+ "id": "H78",
+ "name": "Letsi Letsi G1 - Letsi Hydroelectric Power Plant Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 435.0,
+  "type": "HDAM",
+  "dam_height_m": 85.0,
+  "annual_GWh": 1720.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.503203,
+  "lon": 20.380167,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22346,
+  "upstream_km2": 173.00275483108885,
+  "point_subid": 22346,
+  "needs_map_check": false,
+  "alternatives": [
+   22298,
+   22318
+  ],
+  "chain": [
+   {
+    "subid": 22346,
+    "name": "Lilla Luleälven,Unna Julevädno",
+    "area_km2": 23.70814,
+    "up_km2": 149.29461483108884,
+    "degree_of_regulation": 0.2347626136259252,
+    "has_lake": false,
+    "down": 22298
+   },
+   {
+    "subid": 22298,
+    "name": "Utloppet av Vuollerimselet",
+    "area_km2": 5.319394,
+    "up_km2": 173.00275483108885,
+    "degree_of_regulation": 0.23045586550746885,
+    "has_lake": false,
+    "down": 22318
+   },
+   {
+    "subid": 22318,
+    "name": "Lilla Luleälven",
+    "area_km2": 1.455832,
+    "up_km2": 178.32214883108884,
+    "degree_of_regulation": 0.2292301510758211,
+    "has_lake": false,
+    "down": 22436
+   }
+  ]
+ }
+}

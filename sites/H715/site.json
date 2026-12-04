@@ -1,0 +1,63 @@
+{
+ "id": "H715",
+ "name": "Rebnisjaure rebnis krv",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 64.0,
+  "type": "HDAM",
+  "dam_height_m": 19.0,
+  "annual_GWh": 140.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.4990459999999,
+  "lon": 17.107241,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22273,
+  "upstream_km2": 975.216081,
+  "point_subid": 22273,
+  "needs_map_check": true,
+  "alternatives": [
+   22007,
+   21582
+  ],
+  "chain": [
+   {
+    "subid": 22273,
+    "name": "Utloppet av Riebnes",
+    "area_km2": 227.883205,
+    "up_km2": 747.332876,
+    "degree_of_regulation": 1.1559248622147862,
+    "has_lake": true,
+    "down": 22007
+   },
+   {
+    "subid": 22007,
+    "name": "Riebnesströmmen",
+    "area_km2": 8.761807,
+    "up_km2": 975.216081,
+    "degree_of_regulation": 1.1496394198657427,
+    "has_lake": false,
+    "down": 21582
+   },
+   {
+    "subid": 21582,
+    "name": "Utloppet av Hornavan,Tjårvek",
+    "area_km2": 578.864078,
+    "up_km2": 3631.6416689999996,
+    "degree_of_regulation": 0.8140180431781603,
+    "has_lake": true,
+    "down": 21175
+   }
+  ]
+ }
+}

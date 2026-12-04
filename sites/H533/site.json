@@ -1,0 +1,63 @@
+{
+ "id": "H533",
+ "name": "Langbjörn Langbjorn Hydroelectric Power Plant Sweden - Langbjorn Hydroelectric Power Plant Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 99.3630573248407,
+  "type": "HDAM",
+  "dam_height_m": 32.0,
+  "annual_GWh": 428.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.6366334999999,
+  "lon": 16.7869399999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15304,
+  "upstream_km2": 11821.923711499254,
+  "point_subid": 15405,
+  "needs_map_check": true,
+  "alternatives": [
+   15405,
+   15171
+  ],
+  "chain": [
+   {
+    "subid": 15405,
+    "name": "Ångermanälven",
+    "area_km2": 0.28017,
+    "up_km2": 951.65991301949,
+    "degree_of_regulation": 0.2963044167748866,
+    "has_lake": false,
+    "down": 15304
+   },
+   {
+    "subid": 15304,
+    "name": "Ångermanälven",
+    "area_km2": 30.595539,
+    "up_km2": 11791.328172499254,
+    "degree_of_regulation": 0.2846189226857149,
+    "has_lake": true,
+    "down": 15171
+   },
+   {
+    "subid": 15171,
+    "name": "Mynnar i Ångermanälven",
+    "area_km2": 6.631549,
+    "up_km2": 1265.9032592660437,
+    "degree_of_regulation": 0.28364363665400705,
+    "has_lake": false,
+    "down": 15074
+   }
+  ]
+ }
+}

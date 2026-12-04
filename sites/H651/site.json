@@ -1,0 +1,63 @@
+{
+ "id": "H651",
+ "name": "Ajaure",
+ "river": "Umeälven",
+ "plant": {
+  "P_MW": 75.0,
+  "type": "HDAM",
+  "dam_height_m": 46.0,
+  "annual_GWh": 328.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.509167,
+  "lon": 15.625556,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19800,
+  "upstream_km2": 4359.845781999999,
+  "point_subid": 19785,
+  "needs_map_check": true,
+  "alternatives": [
+   19785,
+   19752
+  ],
+  "chain": [
+   {
+    "subid": 19785,
+    "name": "Mynnar i Lill-Björkvattnet,Bearkede",
+    "area_km2": 1.184823,
+    "up_km2": 457.60253097132596,
+    "degree_of_regulation": 0.21424217570263976,
+    "has_lake": false,
+    "down": 19800
+   },
+   {
+    "subid": 19800,
+    "name": "Utloppet av Lill-Björkvattnet,Bearkede",
+    "area_km2": 233.055764,
+    "up_km2": 4126.790018,
+    "degree_of_regulation": 0.543255785226999,
+    "has_lake": true,
+    "down": 19752
+   },
+   {
+    "subid": 19752,
+    "name": "Namn saknas",
+    "area_km2": 0.769586,
+    "up_km2": 4359.845782,
+    "degree_of_regulation": 0.5432100900038705,
+    "has_lake": false,
+    "down": 19743
+   }
+  ]
+ }
+}

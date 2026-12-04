@@ -1,0 +1,63 @@
+{
+ "id": "H409",
+ "name": "Höljes Holjes Hydroelectric Power Station Sweden - Holjes Hydroelectric Power Station Sweden",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 128.0,
+  "type": "HDAM",
+  "dam_height_m": 80.0,
+  "annual_GWh": 520.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.9509664999999,
+  "lon": 12.545216,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 10214,
+  "upstream_km2": 6252.28955192,
+  "point_subid": 10214,
+  "needs_map_check": false,
+  "alternatives": [
+   10202,
+   10038
+  ],
+  "chain": [
+   {
+    "subid": 10214,
+    "name": "Klarälven",
+    "area_km2": 31.444767,
+    "up_km2": 6220.84478492,
+    "degree_of_regulation": 0.08595377343335524,
+    "has_lake": false,
+    "down": 10202
+   },
+   {
+    "subid": 10202,
+    "name": "Vid mätstation Klarälven Höljes, övre bron",
+    "area_km2": 10.612731,
+    "up_km2": 6252.28955192,
+    "degree_of_regulation": 0.08584267503642563,
+    "has_lake": false,
+    "down": 10038
+   },
+   {
+    "subid": 10038,
+    "name": "Klarälven",
+    "area_km2": 132.744048,
+    "up_km2": 6968.02167492,
+    "degree_of_regulation": 0.1777289013685712,
+    "has_lake": false,
+    "down": 9840
+   }
+  ]
+ }
+}

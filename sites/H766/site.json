@@ -1,0 +1,63 @@
+{
+ "id": "H766",
+ "name": "Stenkullafors",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 58.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.29432,
+  "lon": 17.246873,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 17196,
+  "upstream_km2": 8196.303969999999,
+  "point_subid": 17196,
+  "needs_map_check": false,
+  "alternatives": [
+   17024,
+   16883
+  ],
+  "chain": [
+   {
+    "subid": 17196,
+    "name": "Namn saknas",
+    "area_km2": 137.274306,
+    "up_km2": 8059.029664,
+    "degree_of_regulation": 0.39272107959718705,
+    "has_lake": true,
+    "down": 17024
+   },
+   {
+    "subid": 17024,
+    "name": "Mynnar i Ångermanälven",
+    "area_km2": 1.270354,
+    "up_km2": 8196.30397,
+    "degree_of_regulation": 0.39268637242909854,
+    "has_lake": false,
+    "down": 16883
+   },
+   {
+    "subid": 16883,
+    "name": "Ångermanälven",
+    "area_km2": 57.396395,
+    "up_km2": 8823.643812,
+    "degree_of_regulation": 0.3751209570243032,
+    "has_lake": false,
+    "down": 16738
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "H901",
+ "name": "Kvarnsveden",
+ "river": "Dalälven",
+ "plant": {
+  "P_MW": 45.6398512823462,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 60.485803502429,
+  "lon": 15.4371428489685,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 9372,
+  "upstream_km2": 21851.0373915427,
+  "point_subid": 9372,
+  "needs_map_check": false,
+  "alternatives": [
+   9344,
+   9247
+  ],
+  "chain": [
+   {
+    "subid": 9372,
+    "name": "Vid mätstation Torsång (23)",
+    "area_km2": 16.272633,
+    "up_km2": 21834.7647585427,
+    "degree_of_regulation": 0.23131838186076423,
+    "has_lake": false,
+    "down": 9344
+   },
+   {
+    "subid": 9344,
+    "name": "Dalälven",
+    "area_km2": 0.223874,
+    "up_km2": 21851.0373915427,
+    "degree_of_regulation": 0.23131778446815965,
+    "has_lake": false,
+    "down": 9247
+   },
+   {
+    "subid": 9247,
+    "name": "Dalälven",
+    "area_km2": 51.063777,
+    "up_km2": 24933.5677702527,
+    "degree_of_regulation": 0.25377575751624115,
+    "has_lake": false,
+    "down": 9211
+   }
+  ]
+ }
+}

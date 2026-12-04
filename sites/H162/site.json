@@ -1,0 +1,63 @@
+{
+ "id": "H162",
+ "name": "Kilforsen Kilforsen Hydroelectric Power Plant Sweden - Kilforsen Hydroelectric Power Plant Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 275.0,
+  "type": "HDAM",
+  "dam_height_m": 41.0,
+  "annual_GWh": 931.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.5493995,
+  "lon": 16.7128525,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15074,
+  "upstream_km2": 19589.622817679752,
+  "point_subid": 15161,
+  "needs_map_check": true,
+  "alternatives": [
+   15161,
+   14954
+  ],
+  "chain": [
+   {
+    "subid": 15161,
+    "name": "Stormobäcken",
+    "area_km2": 29.760483,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 15074
+   },
+   {
+    "subid": 15074,
+    "name": "Ångermanälven",
+    "area_km2": 26.622293,
+    "up_km2": 19563.000524679752,
+    "degree_of_regulation": 0.3283613766128841,
+    "has_lake": false,
+    "down": 14954
+   },
+   {
+    "subid": 14954,
+    "name": "Ångermanälven",
+    "area_km2": 26.111334,
+    "up_km2": 19960.796708621732,
+    "degree_of_regulation": 0.3257397730747962,
+    "has_lake": true,
+    "down": 14916
+   }
+  ]
+ }
+}

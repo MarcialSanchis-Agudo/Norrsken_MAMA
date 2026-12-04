@@ -1,0 +1,63 @@
+{
+ "id": "H888",
+ "name": "Frykfors Fryken",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 47.0,
+  "type": "HDAM",
+  "dam_height_m": 20.0,
+  "annual_GWh": 23.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.54375,
+  "lon": 13.299583,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 6956,
+  "upstream_km2": 3972.516173,
+  "point_subid": 6956,
+  "needs_map_check": false,
+  "alternatives": [
+   6793,
+   6591
+  ],
+  "chain": [
+   {
+    "subid": 6956,
+    "name": "Utloppet av Nedre Fryken",
+    "area_km2": 31.750436,
+    "up_km2": 3940.765737,
+    "degree_of_regulation": 0.24980264646113587,
+    "has_lake": true,
+    "down": 6793
+   },
+   {
+    "subid": 6793,
+    "name": "Vid mätstation EDSVALLA KRV",
+    "area_km2": 56.659288,
+    "up_km2": 4027.336433,
+    "degree_of_regulation": 0.2446242867640175,
+    "has_lake": false,
+    "down": 6591
+   },
+   {
+    "subid": 6591,
+    "name": "Norsälven",
+    "area_km2": 38.82447,
+    "up_km2": 4129.780887,
+    "degree_of_regulation": 0.2406783777086909,
+    "has_lake": false,
+    "down": 6424
+   }
+  ]
+ }
+}

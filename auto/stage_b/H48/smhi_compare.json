@@ -1,0 +1,29 @@
+{
+ "id": "H48",
+ "smhi_river": "Umeälven",
+ "subid": 16098,
+ "point_subid": 16181,
+ "area_ratio_smhi_hr": 0.942,
+ "area_ok": true,
+ "source": "SMHI S-HYPE subid 16098, column 'Total stationskorrigerad vattenföring [m³/s]', 2010-2024",
+ "n_days": 5479,
+ "mean_ratio": 0.975,
+ "Q50_ratio": 0.986,
+ "Q95_ratio": 0.786,
+ "r_daily": 0.808,
+ "nse_daily": 0.545,
+ "glofas": {
+  "Q_mean": 440.4,
+  "Q50": 388.9,
+  "Q95_exceeded": 165.0,
+  "Q05_exceeded": 911.0,
+  "n_days": 5479
+ },
+ "shype": {
+  "Q_mean": 451.7,
+  "Q50": 394.5,
+  "Q95_exceeded": 209.8,
+  "Q05_exceeded": 903.1,
+  "n_days": 5479
+ }
+}

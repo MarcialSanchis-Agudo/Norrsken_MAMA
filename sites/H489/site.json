@@ -1,0 +1,63 @@
+{
+ "id": "H489",
+ "name": "Nämforsen Namforsen Hydroelectric Power Station Sweden - Namforsen Hydroelectric Power Station Sweden",
+ "river": "Gideälven",
+ "plant": {
+  "P_MW": 113.0,
+  "type": "HDAM",
+  "dam_height_m": 22.0,
+  "annual_GWh": 604.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.0448895,
+  "lon": 17.6922204999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16471,
+  "upstream_km2": 91.765388,
+  "point_subid": 16516,
+  "needs_map_check": true,
+  "alternatives": [
+   16516,
+   16468
+  ],
+  "chain": [
+   {
+    "subid": 16516,
+    "name": "Utloppet av Över-Rissjön,Rissjejaevrie",
+    "area_km2": 8.434691,
+    "up_km2": 0.0,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16471
+   },
+   {
+    "subid": 16471,
+    "name": "Utloppet av Ytter-Rissjön,Rissjejaevrie",
+    "area_km2": 13.097673,
+    "up_km2": 78.667715,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16468
+   },
+   {
+    "subid": 16468,
+    "name": "Utloppet av Över-Gottsarn",
+    "area_km2": 5.422916,
+    "up_km2": 91.765388,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 16458
+   }
+  ]
+ }
+}

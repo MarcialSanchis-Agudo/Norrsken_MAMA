@@ -1,0 +1,63 @@
+{
+ "id": "H617",
+ "name": "Hällby",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 84.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.879154,
+  "lon": 17.21992,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 16232,
+  "upstream_km2": 10011.376720395752,
+  "point_subid": 16232,
+  "needs_map_check": true,
+  "alternatives": [
+   16118,
+   16015
+  ],
+  "chain": [
+   {
+    "subid": 16232,
+    "name": "Utloppet av Hällbymagasinet",
+    "area_km2": 143.263211,
+    "up_km2": 9868.113509395753,
+    "degree_of_regulation": 0.3134335942266913,
+    "has_lake": true,
+    "down": 16118
+   },
+   {
+    "subid": 16118,
+    "name": "Ångermanälven",
+    "area_km2": 4.272234,
+    "up_km2": 802.0576416313522,
+    "degree_of_regulation": 0.31251845159936453,
+    "has_lake": false,
+    "down": 16015
+   },
+   {
+    "subid": 16015,
+    "name": "Namn saknas",
+    "area_km2": 9.736982,
+    "up_km2": 10033.015067395752,
+    "degree_of_regulation": 0.3128935918886478,
+    "has_lake": false,
+    "down": 15953
+   }
+  ]
+ }
+}

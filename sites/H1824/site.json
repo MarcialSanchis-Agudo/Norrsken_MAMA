@@ -1,0 +1,63 @@
+{
+ "id": "H1824",
+ "name": "Leringsforsen",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 9.0,
+  "type": "HDAM",
+  "dam_height_m": 18.0,
+  "annual_GWh": 30.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.590859,
+  "lon": 16.40657,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13227,
+  "upstream_km2": 4217.557578,
+  "point_subid": 13227,
+  "needs_map_check": false,
+  "alternatives": [
+   13141,
+   13069
+  ],
+  "chain": [
+   {
+    "subid": 13227,
+    "name": "Utloppet av Leringen",
+    "area_km2": 78.788538,
+    "up_km2": 4138.76904,
+    "degree_of_regulation": 0.2964275608992754,
+    "has_lake": true,
+    "down": 13141
+   },
+   {
+    "subid": 13141,
+    "name": "Mynnar i Mellansjön",
+    "area_km2": 3.026733,
+    "up_km2": 4217.557578,
+    "degree_of_regulation": 0.2962247757278928,
+    "has_lake": false,
+    "down": 13069
+   },
+   {
+    "subid": 13069,
+    "name": "Utloppet av Mellansjön",
+    "area_km2": 46.487512,
+    "up_km2": 4251.321484,
+    "degree_of_regulation": 0.2909187750003595,
+    "has_lake": true,
+    "down": 12992
+   }
+  ]
+ }
+}

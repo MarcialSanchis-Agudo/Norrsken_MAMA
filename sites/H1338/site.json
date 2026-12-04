@@ -1,0 +1,63 @@
+{
+ "id": "H1338",
+ "name": "Halvfari",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 24.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.41656,
+  "lon": 13.531137,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12875,
+  "upstream_km2": 3191.04419,
+  "point_subid": 12875,
+  "needs_map_check": false,
+  "alternatives": [
+   12835,
+   12761
+  ],
+  "chain": [
+   {
+    "subid": 12875,
+    "name": "Ljusnan",
+    "area_km2": 38.536786,
+    "up_km2": 3152.507404,
+    "degree_of_regulation": 0.5326283901485945,
+    "has_lake": false,
+    "down": 12835
+   },
+   {
+    "subid": 12835,
+    "name": "Utloppet av Vikarsjön",
+    "area_km2": 26.30258,
+    "up_km2": 3238.698759,
+    "degree_of_regulation": 0.5251149656100674,
+    "has_lake": true,
+    "down": 12761
+   },
+   {
+    "subid": 12761,
+    "name": "Mynnar i Orten",
+    "area_km2": 12.765396,
+    "up_km2": 3265.001339,
+    "degree_of_regulation": 0.5236744192828882,
+    "has_lake": false,
+    "down": 12639
+   }
+  ]
+ }
+}

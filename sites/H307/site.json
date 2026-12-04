@@ -1,0 +1,63 @@
+{
+ "id": "H307",
+ "name": "Bergeforsen Bergeforsen Hydroelectric Power Station Sweden - Bergeforsen Hydroelectric Power Station Sweden",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 160.0,
+  "type": "HROR",
+  "dam_height_m": 36.0,
+  "annual_GWh": 735.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.5193564999999,
+  "lon": 17.3850874999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 13260,
+  "upstream_km2": 24409.35873303075,
+  "point_subid": 13260,
+  "needs_map_check": false,
+  "alternatives": [
+   13067,
+   13119
+  ],
+  "chain": [
+   {
+    "subid": 13260,
+    "name": "Namn saknas",
+    "area_km2": 215.414485,
+    "up_km2": 24193.944248030748,
+    "degree_of_regulation": 0.3019769003540375,
+    "has_lake": true,
+    "down": 13067
+   },
+   {
+    "subid": 13067,
+    "name": "Vid mätstation Indalsälven Bergeforsen",
+    "area_km2": 0.791839,
+    "up_km2": 24409.358733030745,
+    "degree_of_regulation": 0.30197170643619364,
+    "has_lake": false,
+    "down": 13119
+   },
+   {
+    "subid": 13119,
+    "name": "Vid mätstation Indalsälvens delta",
+    "area_km2": 22.970319,
+    "up_km2": 25332.410868030747,
+    "degree_of_regulation": 0.2962945988225537,
+    "has_lake": false,
+    "down": 13046
+   }
+  ]
+ }
+}

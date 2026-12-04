@@ -1,0 +1,63 @@
+{
+ "id": "H402",
+ "name": "Stalon Stalon G1 - Stalon Hydroelectric Power Station Sweden",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 130.0,
+  "type": "HDAM",
+  "dam_height_m": 199.0,
+  "annual_GWh": 548.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.945753,
+  "lon": 15.827496,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18587,
+  "upstream_km2": 455.70196612818654,
+  "point_subid": 18587,
+  "needs_map_check": true,
+  "alternatives": [
+   18589,
+   18198
+  ],
+  "chain": [
+   {
+    "subid": 18587,
+    "name": "Kultsjöån",
+    "area_km2": 39.38136,
+    "up_km2": 416.32060612818657,
+    "degree_of_regulation": 0.42843620412406896,
+    "has_lake": false,
+    "down": 18589
+   },
+   {
+    "subid": 18589,
+    "name": "Mynnar i Malgomaj,Jetneme",
+    "area_km2": 1.82529,
+    "up_km2": 455.7019661281866,
+    "degree_of_regulation": 0.42755423574270285,
+    "has_lake": false,
+    "down": 18198
+   },
+   {
+    "subid": 18198,
+    "name": "Utloppet av Malgomaj,Jetneme",
+    "area_km2": 288.912367,
+    "up_km2": 3277.016894,
+    "degree_of_regulation": 0.5163235089513328,
+    "has_lake": true,
+    "down": 17876
+   }
+  ]
+ }
+}

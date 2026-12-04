@@ -1,0 +1,63 @@
+{
+ "id": "H1873",
+ "name": "Storavan bergnäs krv",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 8.0,
+  "type": "HDAM",
+  "dam_height_m": 21.0,
+  "annual_GWh": 27.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.6833333,
+  "lon": 18.1666667,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 20397,
+  "upstream_km2": 6305.677347,
+  "point_subid": 20397,
+  "needs_map_check": true,
+  "alternatives": [
+   20242,
+   20131
+  ],
+  "chain": [
+   {
+    "subid": 20397,
+    "name": "Máhkávrrie",
+    "area_km2": 386.294557,
+    "up_km2": 5919.38279,
+    "degree_of_regulation": 0.8411238888172085,
+    "has_lake": true,
+    "down": 20242
+   },
+   {
+    "subid": 20242,
+    "name": "Skellefteälven,Syöldateiednuo",
+    "area_km2": 7.098242,
+    "up_km2": 63.05677347000006,
+    "degree_of_regulation": 0.7841383951321135,
+    "has_lake": false,
+    "down": 20131
+   },
+   {
+    "subid": 20131,
+    "name": "Utloppet av Návstajávrrie",
+    "area_km2": 50.398,
+    "up_km2": 6407.510243,
+    "degree_of_regulation": 0.8286624991094289,
+    "has_lake": true,
+    "down": 20031
+   }
+  ]
+ }
+}

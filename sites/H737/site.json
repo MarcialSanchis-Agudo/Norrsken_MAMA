@@ -1,0 +1,63 @@
+{
+ "id": "H737",
+ "name": "Edsele",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 60.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.356465,
+  "lon": 16.597823,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14633,
+  "upstream_km2": 7804.1156812478,
+  "point_subid": 14633,
+  "needs_map_check": false,
+  "alternatives": [
+   14410,
+   14337
+  ],
+  "chain": [
+   {
+    "subid": 14633,
+    "name": "Faxälven",
+    "area_km2": 81.656588,
+    "up_km2": 7722.4590932478,
+    "degree_of_regulation": 0.4044403748550418,
+    "has_lake": false,
+    "down": 14410
+   },
+   {
+    "subid": 14410,
+    "name": "Utloppet av Helgumssjön",
+    "area_km2": 49.525082,
+    "up_km2": 8461.3996612478,
+    "degree_of_regulation": 0.3957713515210677,
+    "has_lake": true,
+    "down": 14337
+   },
+   {
+    "subid": 14337,
+    "name": "Faxälven",
+    "area_km2": 18.37664,
+    "up_km2": 8575.2231502478,
+    "degree_of_regulation": 0.3938097541807657,
+    "has_lake": false,
+    "down": 14328
+   }
+  ]
+ }
+}

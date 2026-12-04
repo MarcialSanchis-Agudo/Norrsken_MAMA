@@ -1,0 +1,56 @@
+{
+ "id": "H326",
+ "utm_epsg": 32633,
+ "plant": {
+  "head_m": 31.5,
+  "head_source": "auto: DEM water-surface step 42.0 -> 10.5 m between -300 and +1700 m along the river from the plant; Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m), water surface from WBM water pixels, local UTM EPSG:32633; +-3 m",
+  "head_method": "dem",
+  "head_dem_m": 31.5,
+  "head_implied_m": 32.0,
+  "dam_height_m": 25.0,
+  "headwater_level_m": 42.0,
+  "tailwater_level_m": 10.5
+ },
+ "Q_max_m3s": {
+  "value": 557.3,
+  "kind": "derived",
+  "source": "auto: P_MW*1e6/(1000*9.81*H*0.9), JRC 155 MW, H 31.5 m (dem)"
+ },
+ "downstream_control_level": {
+  "level_m": 17.69,
+  "kind": "measured",
+  "source": "auto: SWORD v17c node 24440300010351 (78 m from the reach start): 10th percentile of 88 SWOT water-level observations (low water)",
+  "used": "sword_p10",
+  "dem_level_m": 17.11,
+  "sword": {
+   "node_id": 24440300010351,
+   "dist_m": 78.0,
+   "wse_obs_p10": 17.69,
+   "wse_obs_p50": 19.08,
+   "n_obs": 88,
+   "wse_prior_m": 21.8
+  },
+  "legal_levels": "dämningsgräns / sänkningsgräns not scriptable at scale: null; 05_agent_enrich.py for the top sites"
+ },
+ "reach_source": "reach of b_widths.py (OpenStreetMap waterway centreline)",
+ "reach_drop_m": 6.61,
+ "priors": {
+  "bed_slope": {
+   "dist": "lognormal",
+   "median": 0.006608,
+   "gsd": 2.5,
+   "kind": "derived",
+   "source": "auto: water-surface drop 6.61 m over 1000 m, Copernicus DEM GLO-30 (AWS open data, copernicus-dem-30m) along the reach of b_widths.py (OpenStreetMap waterway centreline); water-surface slope used as bed slope; an end of the reach has no WBM water pixel (lowest DEM ground used): gsd widened to 2.5"
+  }
+ },
+ "suggested_outlet": {
+  "lat": 63.251714,
+  "lon": 17.210047,
+  "verified": false,
+  "s_below_plant_m": 1700.0,
+  "source": "auto: foot of the DEM water-surface step on the HydroRIVERS line (coarse, +-300 m); a tailrace tunnel may end elsewhere"
+ },
+ "flags": [
+  "level at the reach start is the lowest DEM ground near the line, not a WBM water pixel"
+ ]
+}

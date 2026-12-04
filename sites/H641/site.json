@@ -1,0 +1,63 @@
+{
+ "id": "H641",
+ "name": "Gammelänge",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 78.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.141944,
+  "lon": 16.161111,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14295,
+  "upstream_km2": 20169.826731724497,
+  "point_subid": 14295,
+  "needs_map_check": false,
+  "alternatives": [
+   14287,
+   14161
+  ],
+  "chain": [
+   {
+    "subid": 14295,
+    "name": "Namn saknas",
+    "area_km2": 0.738828,
+    "up_km2": 20169.087903724496,
+    "degree_of_regulation": 0.37170697305961004,
+    "has_lake": false,
+    "down": 14287
+   },
+   {
+    "subid": 14287,
+    "name": "Namn saknas",
+    "area_km2": 48.894187,
+    "up_km2": 23502.222760724493,
+    "degree_of_regulation": 0.33534466329675,
+    "has_lake": false,
+    "down": 14161
+   },
+   {
+    "subid": 14161,
+    "name": "Indalsälven",
+    "area_km2": 51.041549,
+    "up_km2": 24159.331944724494,
+    "degree_of_regulation": 0.3272180376601003,
+    "has_lake": false,
+    "down": 14032
+   }
+  ]
+ }
+}

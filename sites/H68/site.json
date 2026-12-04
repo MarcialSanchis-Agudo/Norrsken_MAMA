@@ -1,0 +1,63 @@
+{
+ "id": "H68",
+ "name": "Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 455.0,
+  "type": "HDAM",
+  "dam_height_m": 60.0,
+  "annual_GWh": 1190.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.954281,
+  "lon": 19.796076,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 23351,
+  "upstream_km2": 10042.371367,
+  "point_subid": 23424,
+  "needs_map_check": true,
+  "alternatives": [
+   23424,
+   23277
+  ],
+  "chain": [
+   {
+    "subid": 23424,
+    "name": "Stora Luleälven,Stuor Julevädno",
+    "area_km2": 1.643251,
+    "up_km2": 154.94664311000008,
+    "degree_of_regulation": 0.7545078791184632,
+    "has_lake": false,
+    "down": 23351
+   },
+   {
+    "subid": 23351,
+    "name": "Utloppet av Harsprångsselet",
+    "area_km2": 36.854965,
+    "up_km2": 10005.516402,
+    "degree_of_regulation": 1.0241310666634138,
+    "has_lake": true,
+    "down": 23277
+   },
+   {
+    "subid": 23277,
+    "name": "Namn saknas",
+    "area_km2": 11.316434,
+    "up_km2": 5.267243866734056,
+    "degree_of_regulation": 0.4667317493036839,
+    "has_lake": false,
+    "down": 23181
+   }
+  ]
+ }
+}

@@ -1,12 +1,13 @@
+# Data in auto/, sites/ and cache/ IS committed (tools/push_data.py). Only raw downloads that the scripts fetch again are ignored.
 .venv/
 .env
+.env.*
 __pycache__/
 *.pyc
+.DS_Store
 *.part
-
-# Results (auto/) and small API caches (cache/overpass, openmeteo, smhi, jrc, dem, per-country extracts)
-# are committed so the next person does not have to query the free APIs again.
-# Only the big files that can be re-downloaded in minutes stay out (and two are over GitHub's 100 MB limit):
-cache/hydrorivers/HydroRIVERS_v10_eu_shp.zip
+cache/hydrorivers/*.zip
 cache/hydrorivers/shp/
 cache/sword/sword_EU_v17c_nodes.parquet
+cache/sword/*.zip
+cache/hydrorivers/HydroRIVERS_v10_eu_shp.zip

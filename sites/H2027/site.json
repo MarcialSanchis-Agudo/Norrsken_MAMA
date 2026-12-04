@@ -1,0 +1,63 @@
+{
+ "id": "H2027",
+ "name": "Langed",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 5.45,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 58.924253,
+  "lon": 12.307601,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 5475,
+  "upstream_km2": 3118.9297020799995,
+  "point_subid": 5475,
+  "needs_map_check": false,
+  "alternatives": [
+   5408,
+   5232
+  ],
+  "chain": [
+   {
+    "subid": 5475,
+    "name": "Namn saknas",
+    "area_km2": 5.675246,
+    "up_km2": 3113.2544560799997,
+    "degree_of_regulation": 0.3588666136308626,
+    "has_lake": false,
+    "down": 5408
+   },
+   {
+    "subid": 5408,
+    "name": "Mynnar i Åklång",
+    "area_km2": 38.12253,
+    "up_km2": 3198.65436008,
+    "degree_of_regulation": 0.34382262767556365,
+    "has_lake": false,
+    "down": 5232
+   },
+   {
+    "subid": 5232,
+    "name": "Utloppet av Åklång",
+    "area_km2": 17.41719,
+    "up_km2": 3236.7768900799997,
+    "degree_of_regulation": 0.34206289244328913,
+    "has_lake": false,
+    "down": 5217
+   }
+  ]
+ }
+}

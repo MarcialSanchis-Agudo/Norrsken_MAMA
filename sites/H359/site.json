@@ -1,0 +1,63 @@
+{
+ "id": "H359",
+ "name": "Akkats Akkats Hydroelectric Power Station Sweden - Akkats Hydroelectric Power Station Sweden",
+ "river": "Luleälven",
+ "plant": {
+  "P_MW": 149.044585987261,
+  "type": "HDAM",
+  "dam_height_m": 21.0,
+  "annual_GWh": 540.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 66.6313945,
+  "lon": 19.8198109999999,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 22684,
+  "upstream_km2": 8836.958065108876,
+  "point_subid": 22676,
+  "needs_map_check": true,
+  "alternatives": [
+   22676,
+   22659
+  ],
+  "chain": [
+   {
+    "subid": 22676,
+    "name": "Lilla Luleälven,Unna Julevädno",
+    "area_km2": 11.144333,
+    "up_km2": 88.23009066108885,
+    "degree_of_regulation": 0.3458865430796184,
+    "has_lake": false,
+    "down": 22684
+   },
+   {
+    "subid": 22684,
+    "name": "Lilla Luleälven,Unna Julevädno",
+    "area_km2": 2.804666,
+    "up_km2": 8834.153399108876,
+    "degree_of_regulation": 0.3664587384554113,
+    "has_lake": false,
+    "down": 22659
+   },
+   {
+    "subid": 22659,
+    "name": "Namn saknas",
+    "area_km2": 7.784928,
+    "up_km2": 8836.958065108876,
+    "degree_of_regulation": 0.3663071133847979,
+    "has_lake": false,
+    "down": 22579
+   }
+  ]
+ }
+}

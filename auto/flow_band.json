@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-04",
+ "years": [
+  2010,
+  2024
+ ],
+ "stations": [
+  "Sollefteå KRV 2133",
+  "Lasele KRV 1736",
+  "Stornorrfors KRV 1734"
+ ],
+ "per_station": [
+  {
+   "station": "Sollefteå KRV 2133",
+   "plant": "H716",
+   "station_lat": 63.1719,
+   "station_lon": 17.2655,
+   "n_days": 5479,
+   "shype_subid": 14210,
+   "shype_area_ratio": 0.991,
+   "obs_quality_codes": {
+    "G": 21915,
+    "O": 93
+   },
+   "obs_mean": 514.0,
+   "glofas/obs_mean": 0.905,
+   "shype/obs_mean": 1.022,
+   "obs_Q50": 526.0,
+   "glofas/obs_Q50": 0.803,
+   "shype/obs_Q50": 1.008,
+   "obs_Q95": 176.0,
+   "glofas/obs_Q95": 1.458,
+   "shype/obs_Q95": 1.13,
+   "r_daily_glofas": 0.479,
+   "r_daily_shype": 0.975,
+   "note": ""
+  },
+  {
+   "station": "Lasele KRV 1736",
+   "plant": "H361",
+   "station_lat": 63.5558,
+   "station_lon": 16.8252,
+   "n_days": 5479,
+   "shype_subid": 15074,
+   "shype_area_ratio": 1.602,
+   "obs_quality_codes": {
+    "G": 25202,
+    "O": 93
+   },
+   "obs_mean": 188.0,
+   "glofas/obs_mean": 0.945,
+   "shype/obs_mean": 1.72,
+   "obs_Q50": 183.0,
+   "glofas/obs_Q50": 0.861,
+   "shype/obs_Q50": 1.779,
+   "obs_Q95": 43.7,
+   "glofas/obs_Q95": 2.304,
+   "shype/obs_Q95": 2.008,
+   "r_daily_glofas": 0.552,
+   "r_daily_shype": 0.952,
+   "note": "S-HYPE subcatchment 15074 drains 1.60 x the HydroRIVERS area: likely the wrong subcatchment (04_auto_screen.pick_by_area); S-HYPE ratios here are not meaningful. Does not affect the main pipeline (GloFAS)."
+  },
+  {
+   "station": "Stornorrfors KRV 1734",
+   "plant": "H48",
+   "station_lat": 63.8535,
+   "station_lon": 20.0488,
+   "n_days": 5479,
+   "shype_subid": 16098,
+   "shype_area_ratio": 0.942,
+   "obs_quality_codes": {
+    "G": 24930
+   },
+   "obs_mean": 448.7,
+   "glofas/obs_mean": 0.981,
+   "shype/obs_mean": 1.007,
+   "obs_Q50": 395.0,
+   "glofas/obs_Q50": 0.985,
+   "shype/obs_Q50": 0.999,
+   "obs_Q95": 195.0,
+   "glofas/obs_Q95": 0.846,
+   "shype/obs_Q95": 1.076,
+   "r_daily_glofas": 0.8,
+   "r_daily_shype": 0.994,
+   "note": ""
+  }
+ ],
+ "Q50": {
+  "ratios": [
+   0.803,
+   0.861,
+   0.985
+  ],
+  "mean_ratio": 0.883,
+  "corrected": true,
+  "direction": "under",
+  "median_divisor": 0.883,
+  "gsd": 1.245,
+  "n_stations": 3
+ },
+ "Q95": {
+  "ratios": [
+   1.458,
+   2.304,
+   0.846
+  ],
+  "mean_ratio": 1.536,
+  "corrected": false,
+  "direction": "over",
+  "median_divisor": 1.0,
+  "gsd": 2.304,
+  "n_stations": 3
+ }
+}

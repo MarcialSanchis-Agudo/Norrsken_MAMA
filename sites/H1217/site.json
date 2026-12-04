@@ -1,0 +1,63 @@
+{
+ "id": "H1217",
+ "name": "Öjeforsen",
+ "river": "Ljungan",
+ "plant": {
+  "P_MW": 27.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.486721,
+  "lon": 16.067976,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12987,
+  "upstream_km2": 6424.57428242,
+  "point_subid": 12987,
+  "needs_map_check": false,
+  "alternatives": [
+   12980,
+   12932
+  ],
+  "chain": [
+   {
+    "subid": 12987,
+    "name": "Ljungan",
+    "area_km2": 16.336839,
+    "up_km2": 6408.23744342,
+    "degree_of_regulation": 0.322369710081463,
+    "has_lake": false,
+    "down": 12980
+   },
+   {
+    "subid": 12980,
+    "name": "Utloppet av Torpsjön",
+    "area_km2": 22.627814,
+    "up_km2": 6580.66219342,
+    "degree_of_regulation": 0.31682737054751503,
+    "has_lake": false,
+    "down": 12932
+   },
+   {
+    "subid": 12932,
+    "name": "Ljungan",
+    "area_km2": 21.836445,
+    "up_km2": 6922.17766442,
+    "degree_of_regulation": 0.30955946937551654,
+    "has_lake": false,
+    "down": 12908
+   }
+  ]
+ }
+}

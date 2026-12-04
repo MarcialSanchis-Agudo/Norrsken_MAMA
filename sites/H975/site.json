@@ -1,0 +1,63 @@
+{
+ "id": "H975",
+ "name": "Langströmmen",
+ "river": "Ljusnan",
+ "plant": {
+  "P_MW": 40.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 62.106128,
+  "lon": 14.995905,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 12219,
+  "upstream_km2": 9540.457244,
+  "point_subid": 12219,
+  "needs_map_check": true,
+  "alternatives": [
+   12289,
+   12307
+  ],
+  "chain": [
+   {
+    "subid": 12219,
+    "name": "Utloppet av Långströmssjön",
+    "area_km2": 22.801328,
+    "up_km2": 9517.655916,
+    "degree_of_regulation": 0.28866037993280586,
+    "has_lake": true,
+    "down": 12289
+   },
+   {
+    "subid": 12289,
+    "name": "Ljusnan",
+    "area_km2": 9.847276,
+    "up_km2": 950.9262072930213,
+    "degree_of_regulation": 0.2826256352855769,
+    "has_lake": false,
+    "down": 12307
+   },
+   {
+    "subid": 12307,
+    "name": "Ljusnan",
+    "area_km2": 3.335568,
+    "up_km2": 9566.956532,
+    "degree_of_regulation": 0.28798247415481854,
+    "has_lake": false,
+    "down": 12272
+   }
+  ]
+ }
+}

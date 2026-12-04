@@ -1,0 +1,63 @@
+{
+ "id": "H972",
+ "name": "Batfors",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 42.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.832573,
+  "lon": 20.223732,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 18502,
+  "upstream_km2": 10959.862647360002,
+  "point_subid": 18561,
+  "needs_map_check": true,
+  "alternatives": [
+   18561,
+   18474
+  ],
+  "chain": [
+   {
+    "subid": 18561,
+    "name": "Mynnar i Skellefteälven",
+    "area_km2": 2.046643,
+    "up_km2": 106.1160870836001,
+    "degree_of_regulation": 0.5907017898186383,
+    "has_lake": false,
+    "down": 18502
+   },
+   {
+    "subid": 18502,
+    "name": "Skellefteälven",
+    "area_km2": 15.42792,
+    "up_km2": 10944.434727360001,
+    "degree_of_regulation": 0.5856674139728354,
+    "has_lake": false,
+    "down": 18474
+   },
+   {
+    "subid": 18474,
+    "name": "Namn saknas",
+    "area_km2": 0.02598,
+    "up_km2": 109.5986264736001,
+    "degree_of_regulation": 0.5856049680198758,
+    "has_lake": false,
+    "down": 18436
+   }
+  ]
+ }
+}

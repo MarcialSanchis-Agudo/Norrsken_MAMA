@@ -1,0 +1,63 @@
+{
+ "id": "H336",
+ "name": "Ramsele",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 150.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": 869.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.541981,
+  "lon": 16.45496,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14999,
+  "upstream_km2": 7310.7431132478005,
+  "point_subid": 14999,
+  "needs_map_check": false,
+  "alternatives": [
+   14840,
+   14633
+  ],
+  "chain": [
+   {
+    "subid": 14999,
+    "name": "Faxälven",
+    "area_km2": 52.293194,
+    "up_km2": 7258.449919247801,
+    "degree_of_regulation": 0.4184238493202081,
+    "has_lake": false,
+    "down": 14840
+   },
+   {
+    "subid": 14840,
+    "name": "Mynnar i Faxälven",
+    "area_km2": 8.726816,
+    "up_km2": 7310.7431132478005,
+    "degree_of_regulation": 0.4181702857032748,
+    "has_lake": false,
+    "down": 14633
+   },
+   {
+    "subid": 14633,
+    "name": "Faxälven",
+    "area_km2": 81.656588,
+    "up_km2": 7722.4590932478,
+    "degree_of_regulation": 0.4044403748550418,
+    "has_lake": false,
+    "down": 14410
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "H805",
+ "name": "Kattstrupeforsen",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 56.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.326439,
+  "lon": 14.579856,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14645,
+  "upstream_km2": 11971.949739307976,
+  "point_subid": 14645,
+  "needs_map_check": false,
+  "alternatives": [
+   14637,
+   14567
+  ],
+  "chain": [
+   {
+    "subid": 14645,
+    "name": "Namn saknas",
+    "area_km2": 46.157869,
+    "up_km2": 11925.791870307976,
+    "degree_of_regulation": 0.45040090966429414,
+    "has_lake": true,
+    "down": 14637
+   },
+   {
+    "subid": 14637,
+    "name": "Indalsälven",
+    "area_km2": 27.589027,
+    "up_km2": 11906.216018724497,
+    "degree_of_regulation": 0.44369915174382435,
+    "has_lake": false,
+    "down": 14567
+   },
+   {
+    "subid": 14567,
+    "name": "Namn saknas",
+    "area_km2": 161.52379,
+    "up_km2": 18989.531139724495,
+    "degree_of_regulation": 0.37495425986756026,
+    "has_lake": true,
+    "down": 14461
+   }
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": "H772",
+ "name": "Blasjön",
+ "river": "Göta älv",
+ "plant": {
+  "P_MW": 57.0,
+  "type": "HROR",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 59.593787,
+  "lon": 14.354892,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 7018,
+  "upstream_km2": 40.198665,
+  "point_subid": 7018,
+  "needs_map_check": true,
+  "alternatives": [
+   6970,
+   7045
+  ],
+  "chain": [
+   {
+    "subid": 7018,
+    "name": "Utloppet av Dammsjön",
+    "area_km2": 10.305317,
+    "up_km2": 29.893348,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 6970
+   },
+   {
+    "subid": 6970,
+    "name": "Hättälven",
+    "area_km2": 5.157844,
+    "up_km2": 40.198665,
+    "degree_of_regulation": 0.0,
+    "has_lake": false,
+    "down": 7045
+   },
+   {
+    "subid": 7045,
+    "name": "Utloppet av Östersjön",
+    "area_km2": 28.740221,
+    "up_km2": 257.32343049,
+    "degree_of_regulation": 0.8780891528898987,
+    "has_lake": true,
+    "down": 6908
+   }
+  ]
+ }
+}

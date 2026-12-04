@@ -1,0 +1,53 @@
+{
+ "id": "H716",
+ "name": "Solleftea",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 62.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.167911,
+  "lon": 17.277051,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 14358,
+  "upstream_km2": 30051.66458986953,
+  "point_subid": 14358,
+  "needs_map_check": false,
+  "alternatives": [
+   14210
+  ],
+  "chain": [
+   {
+    "subid": 14358,
+    "name": "Ångermanälven",
+    "area_km2": 94.848815,
+    "up_km2": 29956.81577486953,
+    "degree_of_regulation": 0.34032599341511843,
+    "has_lake": false,
+    "down": 14210
+   },
+   {
+    "subid": 14210,
+    "name": "Ångermanälven",
+    "area_km2": 23.963355,
+    "up_km2": 30456.67458886953,
+    "degree_of_regulation": 0.3376852992142233,
+    "has_lake": false,
+    "down": 0
+   }
+  ]
+ }
+}

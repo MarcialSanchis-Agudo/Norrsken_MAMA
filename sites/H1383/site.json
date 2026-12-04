@@ -1,0 +1,63 @@
+{
+ "id": "H1383",
+ "name": "Volgsjöfors",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 20.0,
+  "type": "HDAM",
+  "dam_height_m": null,
+  "annual_GWh": null,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 64.307632,
+  "lon": 15.71261,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 17044,
+  "upstream_km2": 2921.34714283,
+  "point_subid": 17044,
+  "needs_map_check": false,
+  "alternatives": [
+   16722,
+   16687
+  ],
+  "chain": [
+   {
+    "subid": 17044,
+    "name": "Utloppet av Tåsjön",
+    "area_km2": 258.440739,
+    "up_km2": 2662.90640383,
+    "degree_of_regulation": 0.5815240255673979,
+    "has_lake": true,
+    "down": 16722
+   },
+   {
+    "subid": 16722,
+    "name": "Mynnar i Tåsjöån",
+    "area_km2": 0.32364,
+    "up_km2": 2921.34714283,
+    "degree_of_regulation": 0.5814914821347072,
+    "has_lake": false,
+    "down": 16687
+   },
+   {
+    "subid": 16687,
+    "name": "Tåsjöån",
+    "area_km2": 7.405892,
+    "up_km2": 2921.67078283,
+    "degree_of_regulation": 0.5806907929404047,
+    "has_lake": false,
+    "down": 16603
+   }
+  ]
+ }
+}

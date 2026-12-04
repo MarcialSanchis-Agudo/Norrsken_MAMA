@@ -1,0 +1,63 @@
+{
+ "id": "H456",
+ "name": "Olden",
+ "river": "Indalsälven",
+ "plant": {
+  "P_MW": 116.0,
+  "type": "HDAM",
+  "dam_height_m": 261.0,
+  "annual_GWh": 340.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.74985,
+  "lon": 13.54035,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15589,
+  "upstream_km2": 90.98553442340001,
+  "point_subid": 15653,
+  "needs_map_check": true,
+  "alternatives": [
+   15653,
+   15521
+  ],
+  "chain": [
+   {
+    "subid": 15653,
+    "name": "Övre Oldån",
+    "area_km2": 9.702052,
+    "up_km2": 1.8563727634000018,
+    "degree_of_regulation": 0.2704541056360296,
+    "has_lake": false,
+    "down": 15589
+   },
+   {
+    "subid": 15589,
+    "name": "Mynnar i Yttre Oldsjön",
+    "area_km2": 4.021353,
+    "up_km2": 86.9641814234,
+    "degree_of_regulation": 0.029028083557163048,
+    "has_lake": false,
+    "down": 15521
+   },
+   {
+    "subid": 15521,
+    "name": "Utloppet av Yttre Oldsjön",
+    "area_km2": 23.161439,
+    "up_km2": 759.358291,
+    "degree_of_regulation": 0.564153949950197,
+    "has_lake": true,
+    "down": 15542
+   }
+  ]
+ }
+}

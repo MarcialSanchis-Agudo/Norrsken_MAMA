@@ -1,0 +1,63 @@
+{
+ "id": "H227",
+ "name": "Gallejaur Gallejaur G1 - Gallejour Hydroelectric Power Plant Seweden",
+ "river": "Skellefteälven",
+ "plant": {
+  "P_MW": 214.0,
+  "type": "HDAM",
+  "dam_height_m": 56.0,
+  "annual_GWh": 661.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 65.127297,
+  "lon": 19.467367,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 19190,
+  "upstream_km2": 7411.03267338898,
+  "point_subid": 19190,
+  "needs_map_check": false,
+  "alternatives": [
+   19265,
+   19097
+  ],
+  "chain": [
+   {
+    "subid": 19190,
+    "name": "Utloppet av Gallejaure",
+    "area_km2": 13.23741,
+    "up_km2": 7397.79526338898,
+    "degree_of_regulation": 0.7473774138128595,
+    "has_lake": true,
+    "down": 19265
+   },
+   {
+    "subid": 19265,
+    "name": "Skellefteälven",
+    "area_km2": 65.595711,
+    "up_km2": 7547.415124,
+    "degree_of_regulation": 0.7418672525917578,
+    "has_lake": false,
+    "down": 19097
+   },
+   {
+    "subid": 19097,
+    "name": "Mynnar i Vargforsdammen",
+    "area_km2": 18.411584,
+    "up_km2": 7613.010835,
+    "degree_of_regulation": 0.7408806814861578,
+    "has_lake": false,
+    "down": 19017
+   }
+  ]
+ }
+}

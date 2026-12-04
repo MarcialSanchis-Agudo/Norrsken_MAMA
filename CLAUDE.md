@@ -173,3 +173,6 @@ funnel above (step 1 runs for all plants; steps 2 to 8 only for candidates):
 - One task per session; `/clear` between tasks. Never `cat` big CSV/xls/geojson files.
 - Cache all downloads under `cache/` (gitignored). Be polite to free APIs: sleep, batch, retry with backoff.
 - Commit after each working step with a clear message. Never commit keys or `.env`.
+
+## Read HANDOVER.md first
+HANDOVER.md (2026-12-04) lists exactly what is left. Where it differs from this file, HANDOVER.md wins.

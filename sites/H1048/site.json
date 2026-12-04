@@ -1,0 +1,63 @@
+{
+ "id": "H1048",
+ "name": "Lovons Krv",
+ "river": "Ångermanälven",
+ "plant": {
+  "P_MW": 37.0,
+  "type": "HDAM",
+  "dam_height_m": 16.0,
+  "annual_GWh": 142.0,
+  "head_m": null,
+  "source": "JRC hydro-power database"
+ },
+ "outlet": {
+  "lat": 63.829583,
+  "lon": 15.642083,
+  "source": "JRC plant point, NOT the tailrace outlet",
+  "verified": false
+ },
+ "downstream_control": {
+  "type": "unknown",
+  "level_m": null,
+  "source": null
+ },
+ "shype": {
+  "subid": 15867,
+  "upstream_km2": 6515.228520000001,
+  "point_subid": 15867,
+  "needs_map_check": false,
+  "alternatives": [
+   15759,
+   15710
+  ],
+  "chain": [
+   {
+    "subid": 15867,
+    "name": "Utloppet av Tjärnsundtjärnen",
+    "area_km2": 35.175022,
+    "up_km2": 6480.053498,
+    "degree_of_regulation": 0.4560144918718898,
+    "has_lake": true,
+    "down": 15759
+   },
+   {
+    "subid": 15759,
+    "name": "Mynnar i Norr-Sporrsjön",
+    "area_km2": 1.26627,
+    "up_km2": 6515.22852,
+    "degree_of_regulation": 0.45597248784647904,
+    "has_lake": false,
+    "down": 15710
+   },
+   {
+    "subid": 15710,
+    "name": "Utloppet av Norr-Sporrsjön",
+    "area_km2": 36.951041,
+    "up_km2": 6517.318618,
+    "degree_of_regulation": 0.45472576691884314,
+    "has_lake": true,
+    "down": 15627
+   }
+  ]
+ }
+}
