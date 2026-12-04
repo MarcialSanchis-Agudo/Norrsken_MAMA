@@ -16,7 +16,9 @@ pauses when fewer than 150 remain. Every response is cached in cache/openmeteo/.
 --validate-smhi (Sweden only, never part of the main pipeline): S-HYPE subcatchment by drained-area match
 (04_auto_screen.pick_by_area), daily S-HYPE 2010-2024, and a comparison (mean, Q50, Q95 ratios, daily r and NSE).
 
-Outputs in auto/stage_b/<id>/: discharge.csv (time,Q_m3s,kind,source), flow_glofas.json, smhi_compare.json.
+Outputs in auto/stage_b/<id>/: discharge.csv (time,Q_m3s,kind,source), flow_glofas.json, smhi_compare.json,
+priors.json (Q50_m3s, Q95_m3s as lognormals with the band from auto/flow_band.json, see validate_smhi_obs.py;
+point values if that file is missing). flow_glofas.json carries regulated_low_flow (JRC type HDAM).
 Usage:
   python stage_b/b_flow_glofas.py --selftest
   python stage_b/b_flow_glofas.py --ids H326 H716 [--validate-smhi]
@@ -85,6 +87,35 @@ def discharge_table(series, src):
     s = series.dropna()
     return pd.DataFrame({"time": s.index.strftime("%Y-%m-%d"), "Q_m3s": s.values.round(3),
                          "kind": "model", "source": src})
+
+
+def flow_priors(q50, q95, band, src, regulated=(False, "")):
+    """priors.json entries Q50_m3s and Q95_m3s. band: auto/flow_band.json (validate_smhi_obs.py) or None.
+    Lognormal: median = GloFAS value / median_divisor, gsd covers the GloFAS/measured ratios."""
+    out = {}
+    for key, val in (("Q50", q50), ("Q95", q95)):
+        b = (band or {}).get(key)
+        if b:
+            e = {"dist": "lognormal", "median": round(val / b["median_divisor"], 2), "gsd": b["gsd"], "kind": "model",
+                 "source": (f"{src}; band from GloFAS/measured {key} at SMHI {', '.join(band['stations'])} "
+                            f"({band['years'][0]}-{band['years'][1]}), ratios {b['ratios']}, gsd covers them"
+                            + (f"; median corrected downward by mean ratio {b['median_divisor']} (GloFAS overestimated "
+                               f"{key} at all stations)" if b["corrected"] else "; no median correction"))}
+        else:
+            e = {"dist": "point", "value": round(val, 2), "kind": "model",
+                 "source": f"{src}; no flow band yet (run validate_smhi_obs.py)"}
+        if key == "Q95":
+            e["source"] += "; Q95 = flow exceeded 95% of days (5th percentile)"
+            if regulated[0]:
+                e["source"] += (f"; regulated_low_flow ({regulated[1]}): low-water depth is set by the reservoir "
+                                f"level, not by Q95; do not use Q95 for the depth test")
+        out[f"{key}_m3s"] = e
+    return out
+
+
+def load_band(path=None):
+    p = pathlib.Path(path or (ROOT / "auto" / "flow_band.json"))
+    return json.loads(p.read_text()) if p.exists() else None
 
 
 def compare(glofas, ref):
@@ -161,7 +192,11 @@ def run_site(row, session, budget, match_year):
             "Q95_convention": "flow exceeded 95% of days (5th percentile)"}
     d = OUT / row.id; d.mkdir(parents=True, exist_ok=True)
     discharge_table(s, src).to_csv(d / "discharge.csv", index=False)
+    reg = hc.regulated_low_flow(getattr(row, "type", None))
+    out |= {"regulated_low_flow": reg[0], "regulated_reason": reg[1]}
     (d / "flow_glofas.json").write_text(json.dumps(out, indent=1))
+    pri = flow_priors(st["Q50"], st["Q95_exceeded"], load_band(), src, reg)
+    (d / "priors.json").write_text(json.dumps(pri, indent=1, ensure_ascii=False))
     return out
 
 
@@ -219,6 +254,16 @@ def selftest():
     # comparison metrics: identical series -> NSE 1, scaled series -> mean ratio
     c = compare(s, s); assert c["nse_daily"] == 1.0 and c["mean_ratio"] == 1.0
     assert abs(compare(1.5 * s, s)["mean_ratio"] - 1.5) < 1e-9
+    # priors with band: lognormal around GloFAS / divisor; regulated sites say "do not use Q95 for depth"
+    band = {"stations": ["A 1", "B 2"], "years": [2010, 2024],
+            "Q50": {"ratios": [0.8, 0.9], "median_divisor": 1.0, "gsd": 1.25, "corrected": False},
+            "Q95": {"ratios": [1.4, 1.6], "median_divisor": 1.5, "gsd": 1.07, "corrected": True}}
+    pr = flow_priors(300.0, 150.0, band, "src", (True, "JRC type HDAM (storage dam)"))
+    assert pr["Q50_m3s"]["median"] == 300.0 and pr["Q95_m3s"]["median"] == 100.0 and pr["Q95_m3s"]["kind"] == "model"
+    assert "corrected downward" in pr["Q95_m3s"]["source"] and "do not use Q95" in pr["Q95_m3s"]["source"]
+    assert "do not use Q95" not in pr["Q50_m3s"]["source"]
+    pr = flow_priors(300.0, 150.0, None, "src")
+    assert pr["Q50_m3s"]["dist"] == "point" and pr["Q95_m3s"]["value"] < pr["Q50_m3s"]["value"]
     # funnel: stage B refuses non-candidates
     with tempfile.TemporaryDirectory() as td:
         f = pathlib.Path(td) / "candidates.csv"

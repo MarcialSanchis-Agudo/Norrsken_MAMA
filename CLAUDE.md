@@ -63,12 +63,13 @@ Verified:
   avg_annual_generation_GWh): `https://raw.githubusercontent.com/energy-modelling-toolkit/hydro-power-database/master/data/jrc-hydro-power-plant-database.csv`.
   Points are the plant or dam, NOT the tailrace outlet.
 - **HydroRIVERS v1.0 Europe** shapefile: `https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_eu_shp.zip`
-  (field names HYRIV_ID, NEXT_DOWN, UPLAND_SKM, DIS_AV_CMS are from memory: check them first).
+  (fields HYRIV_ID, NEXT_DOWN, MAIN_RIV, DIST_DN_KM, UPLAND_SKM, DIS_AV_CMS, LENGTH_KM verified 2026-12-04; zip 68 MB).
 - **Open-Meteo Flood API** (GloFAS v4, ~5 km grid, daily from 1984, no key for non-commercial use):
   `https://flood-api.open-meteo.com/v1/flood?latitude=..&longitude=..&daily=river_discharge&start_date=..&end_date=..&cell_selection=nearest`.
   Accepts comma-separated coordinate lists. **Trap:** the cell at the plant point is often not the river.
   At Forsmo (63.2669, 17.2044) the nearest cell gives 0.09 m3/s, while cells 0.05 deg away give 447 m3/s
-  (Ångermanälven) and 680 m3/s (below the Faxälven confluence). Query a 5x5 neighbourhood (±0.1 deg) and pick
+  (Ångermanälven) and 680 m3/s (below the Faxälven confluence). **Note (2026-12-04):** 447 and 680 m³/s were single-day values for 2020-06-01,
+  not means. Over 2010-2024 the chosen Forsmo cell averages 304 m³/s, consistent with HydroRIVERS (334) and S-HYPE. Query a 5x5 neighbourhood (±0.1 deg) and pick
   the cell whose long-term mean best matches HydroRIVERS `DIS_AV_CMS` at the snapped river point; flag if
   the ratio is outside 0.5 to 2.
 - **SMHI (Sweden only, validation):** subcatchment card `https://vattenwebb.smhi.se/webservices/core/api/v1/data/basin/bySubid/{SUBID}`,
@@ -142,7 +143,9 @@ funnel above (step 1 runs for all plants; steps 2 to 8 only for candidates):
 7. **Widths**: `widths_along` on OSM water polygons; SWORD as fallback; `reach.csv`.
 8. **Bed slope prior**: DEM water-surface drop over the 1 km reach, lognormal around it; else 2e-4 marked
    `assumption`. **Depth prior**: assumption only (lognormal, median 5 m, gsd 2), unless a real source exists.
-9. **Rank**: q = Q50/width vs 6.5 m2/s (`classify` in `04_auto_screen.py`). Output the top 15 per country
+9. **Rank**: q = Q50/width vs 6.5 m2/s (`classify` in `04_auto_screen.py`). Sites with `regulated_low_flow`
+   (JRC type HDAM, or downstream_control reservoir; `hydro_common.regulated_low_flow`) must not use Q95 for the depth
+   test: there the low-water depth is set by the reservoir level. Output the top 15 per country
    as described in "Required output" (`auto/top15_<CC>.csv`, `auto/top15_europe.csv`, `auto/reaches.geojson`),
    and per-site files for those sites only into `sites/<id>/` without overwriting
    hand-entered values (`outlet.verified=true`, non-null `head_m`, non-`unknown` downstream_control).

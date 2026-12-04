@@ -204,6 +204,18 @@ def utm_crs(lat, lon):
     return CRS.from_epsg(info[0].code)
 
 
+def regulated_low_flow(plant_type, downstream_control_type=None):
+    """(flag, reason). True for JRC type HDAM (storage dam) or a reach whose downstream_control is
+    'reservoir': there the low-water depth is set by the reservoir level, not by Q95, so stage C must not
+    use Q95 for the depth test at these sites (Filip, 2026-12-04)."""
+    why = []
+    if plant_type == "HDAM":
+        why.append("JRC type HDAM (storage dam)")
+    if downstream_control_type == "reservoir":
+        why.append("downstream_control is reservoir")
+    return bool(why), "; ".join(why)
+
+
 def h_implied(annual_gwh, q_mean):
     if annual_gwh is None or pd.isna(annual_gwh) or not q_mean or q_mean <= 0:
         return None
@@ -357,6 +369,9 @@ def selftest():
         and utm_crs(44.4, 26.1).to_epsg() == 32635
     # Implied head round trip
     assert abs(h_implied(RHO * G * ETA * 200 * 30 * 8760 / 1e9, 200) - 30) < 1e-9 and h_implied(None, 10) is None
+    # regulated low flow
+    assert regulated_low_flow("HDAM") == (True, "JRC type HDAM (storage dam)")
+    assert regulated_low_flow("HROR", "reservoir")[0] and not regulated_low_flow("HROR", "free")[0]
     # Cache key is order-independent
     assert cache_key("u", {"a": 1, "b": 2}) == cache_key("u", {"b": 2, "a": 1})
     # Hand-entered values are never overwritten

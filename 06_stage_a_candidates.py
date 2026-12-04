@@ -78,13 +78,15 @@ def select_candidates(t, n=40, q_min=hc.Q_MIN, min_mw=10.0, include_ids=()):
     t.loc[forced, "drop_reason"] = ""
     t["H_implied_hr_m"] = [None if pd.isna(x) else round(x, 1) for x in
                            (hc.h_implied(g, qq) for g, qq in zip(t.avg_annual_generation_GWh, q))]
+    reg = [hc.regulated_low_flow(x) for x in t.type]
+    t["regulated_low_flow"], t["regulated_reason"] = [r[0] for r in reg], [r[1] for r in reg]
     t.loc[t.type == "HPHS", "snap_flags"] = (t.loc[t.type == "HPHS", "snap_flags"].fillna("") + "; pumped storage").str.lstrip("; ")
     return t
 
 
 CAND_COLS = ["id", "name", "country_code", "installed_capacity_MW", "type", "lat", "lon", "dam_height_m",
              "avg_annual_generation_GWh", "hyriv_id", "next_down", "main_riv", "dist_dn_km", "snap_lat", "snap_lon",
-             "snap_dist_m", "snap_tier", "upland_km2", "Q_mean_hr", "W_est_m", "q_proxy", "H_implied_hr_m", "rank_proxy", "snap_flags"]
+             "snap_dist_m", "snap_tier", "upland_km2", "Q_mean_hr", "W_est_m", "q_proxy", "H_implied_hr_m", "rank_proxy", "regulated_low_flow", "regulated_reason", "snap_flags"]
 
 
 def run(countries, min_mw, n, q_min, include_ids, far_m=hc.FAR_SNAP_M):
@@ -147,6 +149,7 @@ def selftest():
     assert list(s.hyriv_id[[0, 1, 3]].astype(int)) == [1, 3, 1] and pd.isna(s.hyriv_id[2])
     t = select_candidates(s, n=1, min_mw=10)
     assert list(t[t.is_candidate].id) == ["A"]                        # 450 m3/s beats 60 m3/s; tie A/D broken by MW
+    assert t.set_index("id").regulated_low_flow["B"] and not t.set_index("id").regulated_low_flow["A"]
     assert t.set_index("id").drop_reason["C"].startswith("no river") and "pumped storage" in t.set_index("id").snap_flags["D"]
     t2 = select_candidates(s, n=1, min_mw=10, include_ids=["B", "C"])
     assert set(t2[t2.is_candidate].id) == {"A", "B"} and "forced" in t2.set_index("id").snap_flags["B"]   # C has no river
