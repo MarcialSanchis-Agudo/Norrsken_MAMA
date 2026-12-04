@@ -1,5 +1,9 @@
 pandas
+geopandas
+shapely
+pyogrio
 pyproj
 requests
 xlrd
 openpyxl
+anthropic>=2.17

@@ -173,8 +173,12 @@ def main():
     for r in d.itertuples():
         if not in_sweden(r.lat, r.lon):
             skipped.append((r.id, "JRC point outside Sweden bounding box")); continue
+        sd = out / r.id
+        prev = json.loads((sd / "site.json").read_text()) if (sd / "site.json").exists() else {}
+        po = prev.get("outlet", {})
+        lat, lon = (po["lat"], po["lon"]) if po.get("verified") else (r.lat, r.lon)  # verified outlet beats JRC point
         try:
-            river, chain = smhi_chain(r.lat, r.lon, session=s)
+            river, chain = smhi_chain(lat, lon, session=s)
         except Exception as e:  # network or API error: report, keep going
             skipped.append((r.id, f"SMHI lookup failed: {e}")); continue
         if chain is None:
@@ -182,6 +186,19 @@ def main():
         if a.river and nfc(river) != nfc(a.river):
             continue
         k, check, alts = pick_mainstem(chain)
+        override = prev.get("shype", {}).get("subid_override")  # set by hand after a map check
+        if override:
+            ids = [c["subid"] for c in chain]
+            if override in ids:
+                k = ids.index(override)
+            else:
+                b = get_json(s, f"{SMHI}/webservices/core/api/v1/data/basin/bySubid/{override}")
+                chain.append({"subid": b["subid"], "name": b.get("name"), "area_km2": b["area"] / 1e6,
+                              "up_km2": b["upstreamArea"] / 1e6, "degree_of_regulation": None,
+                              "has_lake": b.get("lake") is not None, "down": b.get("mainDown")})
+                k = len(chain) - 1
+            check = False
+            alts = [i for i in range(len(chain)) if i != k]
         site = {"id": r.id, "name": r.name, "river": river,
                 "plant": {"P_MW": r.installed_capacity_MW, "type": r.type,
                           "dam_height_m": None if pd.isna(r.dam_height_m) else r.dam_height_m,
@@ -191,11 +208,10 @@ def main():
                 "downstream_control": {"type": "unknown", "level_m": None, "source": None},
                 "shype": {"subid": chain[k]["subid"], "upstream_km2": chain[k]["up_km2"] + chain[k]["area_km2"],
                           "point_subid": chain[0]["subid"], "needs_map_check": check,
+                          "subid_override": override, "map_check_note": prev.get("shype", {}).get("map_check_note"),
                           "alternatives": [chain[i]["subid"] for i in alts], "chain": chain}}
-        sd = out / r.id; sd.mkdir(exist_ok=True)
-        old = sd / "site.json"
-        if old.exists():  # keep hand-entered fields
-            prev = json.loads(old.read_text())
+        sd.mkdir(exist_ok=True)
+        if prev:  # keep hand-entered fields
             for key in ("downstream_control",):
                 site[key] = prev.get(key, site[key])
             if prev.get("outlet", {}).get("verified"):
