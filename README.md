@@ -27,6 +27,7 @@ pip install -r requirements.txt -r requirements-blocks-3-5.txt
 | 15 | `15_scenarios.py --site <id>` | open conditions: pool control, free outfall, zone position, ... | `sites/<id>/scenarios.json` |
 | 16 | `16_campaign_plan.py --budget 10` | which measurements to buy first, across sites | `sites/campaign.json` |
 | 17 | `17_low_water_sensitivity.py` | how much each class depends on the low-water assumption | `sites/low_water_sensitivity.csv` |
+| 18 | `18_agent_findings.py --contest <dir> --site <id>` | verified findings of research agents into the evidence log; downstream control and the reservoir's legal range become a measurement the twin applies | `sites/<id>/evidence.jsonl` |
 
 For the usual case (stage B already in `auto/`) three commands are enough:
 

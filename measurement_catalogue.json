@@ -52,6 +52,16 @@
         "w_scale"
       ],
       "what": "water-surface width along the reach"
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "what": "whether a reservoir controls the outlet level, and its legal range (dämningsgräns minus sänkningsgräns); 18_agent_findings.py logs it"
     }
   ],
   "cost_units": {
