@@ -1,0 +1,44 @@
+{
+ "_written_by": "bridge_stage_b.py",
+ "Q50_m3s": {
+  "dist": "lognormal",
+  "median": 313.67,
+  "gsd": 1.245,
+  "kind": "model",
+  "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (66.825, 19.875) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 261 m3/s (ratio 1.07, 2019); 2010-2024; band from GloFAS/measured Q50 at SMHI Sollefteå KRV 2133, Lasele KRV 1736, Stornorrfors KRV 1734 (2010-2024), ratios [0.803, 0.861, 0.985], gsd covers them; median = GloFAS / 0.883 (mean ratio): GloFAS underestimated Q50 at all 3 stations; correction comes from 3 regulated Swedish stations, applied Europe-wide"
+ },
+ "Q95_m3s": {
+  "dist": "lognormal",
+  "median": 217.27,
+  "gsd": 2.304,
+  "kind": "model",
+  "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (66.825, 19.875) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 261 m3/s (ratio 1.07, 2019); 2010-2024; band from GloFAS/measured Q95 at SMHI Sollefteå KRV 2133, Lasele KRV 1736, Stornorrfors KRV 1734 (2010-2024), ratios [1.458, 2.304, 0.846], gsd covers them; no median correction; Q95 = flow exceeded 95% of days (5th percentile); regulated_low_flow (JRC type HDAM (storage dam)): low-water depth is set by the reservoir level, not by Q95; do not use Q95 for the depth test"
+ },
+ "bed_slope": {
+  "dist": "lognormal",
+  "median": 0.0002,
+  "gsd": 3.0,
+  "kind": "assumption",
+  "source": "auto: assumption 2e-4 (DEM drop 12.5 m over the reach includes the plant's step)"
+ },
+ "d_mean_m": {
+  "dist": "lognormal",
+  "median": 5.0,
+  "gsd": 2.0,
+  "kind": "assumption",
+  "source": "auto: no depth data in any open dataset; wide prior centred on the 5 m criterion (Block 1 default)"
+ },
+ "reservoir_control": {
+  "dist": "fixed",
+  "value": 1.0,
+  "kind": "model",
+  "source": "auto: 67% of the 1 km reach inside an OSM reservoir polygon (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32634)"
+ },
+ "pool_drop_low_m": {
+  "dist": "uniform",
+  "low": 0.0,
+  "high": 1.0,
+  "kind": "assumption",
+  "source": "auto: regulated level range of the pool not known"
+ }
+}

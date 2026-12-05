@@ -1,0 +1,427 @@
+{
+  "site_id": "H517",
+  "generated_at": "2026-12-05T08:05:23Z",
+  "state_version": "sha256:7ba5f45f92ecc00a41952b5608bfc97956347cf5f9b107ea8502f5f0da0117ca",
+  "n_draws": 100000,
+  "seed": 0,
+  "p_suitable": 0.0838,
+  "p_suitable_ci95": [
+    0.082,
+    0.0855
+  ],
+  "class": "unsuitable",
+  "class_definition": "the three criteria of the SeaPattern brief: a 10 m by 20 m zone with depth >= 5 m at low water and velocity > 1.3 m/s at median flow. Net energy is not part of the class.",
+  "class_rule": {
+    "suitable_if_p_ge": 0.8,
+    "unsuitable_if_p_le": 0.2
+  },
+  "criteria": {
+    "depth": {
+      "p": 0.084,
+      "ci95": [
+        0.0823,
+        0.0858
+      ],
+      "status": "not_met"
+    },
+    "velocity": {
+      "p": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "status": "met"
+    },
+    "zone": {
+      "p": 0.0838,
+      "ci95": [
+        0.082,
+        0.0855
+      ],
+      "status": "not_met"
+    }
+  },
+  "net_energy_flag": {
+    "p": 0.2916,
+    "ci95": [
+      0.2819,
+      0.3014
+    ],
+    "status": "uncertain",
+    "p_meaning": "share of draws with a qualifying zone in which the turbines gain more than the plant loses",
+    "p_zone_and_net_gain": 0.0244,
+    "median_loss_over_gain": 1.527,
+    "median_stage_rise_fraction_at_outlet": 0.755,
+    "n_draws": 8375,
+    "hypothesis": true,
+    "note": "1D momentum balance, a hypothesis: not checked against measurements. Does not enter the class."
+  },
+  "zone_location": {
+    "nearest_zone_start_m_p05_p50_p95": [
+      0.0,
+      40.0,
+      360.0
+    ],
+    "farthest_zone_end_m_p05_p50_p95": [
+      460.0,
+      580.0,
+      1000.0
+    ],
+    "share_with_a_zone_starting_within_100_m": 0.6041,
+    "share_with_a_zone_only_beyond_500_m": 0.0002,
+    "note": "distance below the outlet, over draws with a qualifying zone; the outlet jet is not modelled"
+  },
+  "observations_applied": [],
+  "update": {
+    "method": "none",
+    "effective_draws": 100000,
+    "reused_draws": false
+  },
+  "inputs_varied": [
+    "d_mean_m",
+    "bed_slope",
+    "n_manning",
+    "shape_r",
+    "w_scale",
+    "Q50_m3s",
+    "q95_ratio"
+  ],
+  "inputs_defaulted": [
+    "pool_offset_m",
+    "shape_r",
+    "n_manning",
+    "w_scale"
+  ],
+  "share_of_draws_with_critical_control": 0.4236,
+  "model_config": {
+    "ds_m": 20.0,
+    "depth_min_m": 5.0,
+    "velocity_min_ms": 1.3,
+    "zone_across_m": 10.0,
+    "zone_along_m": 20.0,
+    "href_min_m": 0.2,
+    "C_T": 0.8,
+    "C_P": 0.35,
+    "eta_plant": 0.9,
+    "exclude_first_m": 0.0,
+    "n_factor": 1.0
+  },
+  "kind": "model",
+  "next_measurements": [
+    {
+      "id": "operating_log",
+      "name": "Owner's operating log",
+      "cost_class": "low",
+      "resolves": [
+        "Q50_m3s",
+        "q95_ratio"
+      ],
+      "resolves_fixed_or_unknown": [],
+      "gain_bits": 0.1433,
+      "shuffled_label_bits": 0.0004,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.345,
+      "p_resolve": 0.8154,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8154,
+      "mass_in_small_cells": 0.0,
+      "rank": 1
+    },
+    {
+      "id": "echo_sounder",
+      "name": "Echo-sounder transects and a long profile",
+      "cost_class": "medium",
+      "resolves": [
+        "d_mean_m",
+        "shape_r",
+        "bed_slope"
+      ],
+      "resolves_fixed_or_unknown": [],
+      "gain_bits": 0.0841,
+      "shuffled_label_bits": 0.004,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.2026,
+      "p_resolve": 0.8721,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8721,
+      "mass_in_small_cells": 0.0,
+      "rank": 2
+    },
+    {
+      "id": "adcp",
+      "name": "ADCP transects at a known flow",
+      "cost_class": "high",
+      "resolves": [
+        "d_mean_m",
+        "shape_r",
+        "n_manning"
+      ],
+      "resolves_fixed_or_unknown": [],
+      "gain_bits": 0.0795,
+      "shuffled_label_bits": 0.0038,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.1915,
+      "p_resolve": 0.8746,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8746,
+      "mass_in_small_cells": 0.0,
+      "rank": 3
+    },
+    {
+      "id": "satellite_pass",
+      "name": "Satellite pass at a known water level",
+      "cost_class": "low",
+      "resolves": [
+        "w_scale"
+      ],
+      "resolves_fixed_or_unknown": [],
+      "gain_bits": 0.0201,
+      "shuffled_label_bits": 0.0001,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.0483,
+      "p_resolve": 1.0,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 1.0,
+      "mass_in_small_cells": 0.0,
+      "rank": 4
+    },
+    {
+      "id": "pressure_logger",
+      "name": "Pressure logger for water level",
+      "cost_class": "low",
+      "resolves": [],
+      "resolves_fixed_or_unknown": [
+        "pool_offset_m",
+        "pool_drop_low_m",
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0,
+      "gain_fraction_of_H": 0.0,
+      "p_resolve": 0.0,
+      "note": "resolves no input that is uncertain at this site",
+      "rank": 5
+    }
+  ],
+  "measurement_pairs": [
+    {
+      "ids": [
+        "operating_log",
+        "echo_sounder"
+      ],
+      "resolves": [
+        "d_mean_m",
+        "bed_slope",
+        "shape_r",
+        "Q50_m3s",
+        "q95_ratio"
+      ],
+      "gain_bits": 0.2161,
+      "shuffled_label_bits": 0.0022,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.5204,
+      "members_gain_bits_same_binning": [
+        0.1221,
+        0.0687
+      ],
+      "extra_over_best_single_bits": 0.0939,
+      "extra_over_sum_bits": 0.0253,
+      "p_resolve": 0.8727,
+      "p_to_suitable": 0.0161,
+      "p_to_unsuitable": 0.8566,
+      "mass_in_small_cells": 0.0
+    },
+    {
+      "ids": [
+        "operating_log",
+        "adcp"
+      ],
+      "resolves": [
+        "d_mean_m",
+        "n_manning",
+        "shape_r",
+        "Q50_m3s",
+        "q95_ratio"
+      ],
+      "gain_bits": 0.2117,
+      "shuffled_label_bits": 0.0018,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.5098,
+      "members_gain_bits_same_binning": [
+        0.1221,
+        0.0659
+      ],
+      "extra_over_best_single_bits": 0.0896,
+      "extra_over_sum_bits": 0.0237,
+      "p_resolve": 0.8813,
+      "p_to_suitable": 0.0157,
+      "p_to_unsuitable": 0.8656,
+      "mass_in_small_cells": 0.0
+    },
+    {
+      "ids": [
+        "operating_log",
+        "satellite_pass"
+      ],
+      "resolves": [
+        "w_scale",
+        "Q50_m3s",
+        "q95_ratio"
+      ],
+      "gain_bits": 0.1426,
+      "shuffled_label_bits": 0.0002,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.3434,
+      "members_gain_bits_same_binning": [
+        0.1221,
+        0.0167
+      ],
+      "extra_over_best_single_bits": 0.0205,
+      "extra_over_sum_bits": 0.0038,
+      "p_resolve": 0.8358,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8358,
+      "mass_in_small_cells": 0.0
+    },
+    {
+      "ids": [
+        "echo_sounder",
+        "satellite_pass"
+      ],
+      "resolves": [
+        "d_mean_m",
+        "bed_slope",
+        "shape_r",
+        "w_scale"
+      ],
+      "gain_bits": 0.0903,
+      "shuffled_label_bits": 0.0004,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.2175,
+      "members_gain_bits_same_binning": [
+        0.0687,
+        0.0167
+      ],
+      "extra_over_best_single_bits": 0.0216,
+      "extra_over_sum_bits": 0.005,
+      "p_resolve": 0.8509,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8509,
+      "mass_in_small_cells": 0.0
+    },
+    {
+      "ids": [
+        "adcp",
+        "satellite_pass"
+      ],
+      "resolves": [
+        "d_mean_m",
+        "n_manning",
+        "shape_r",
+        "w_scale"
+      ],
+      "gain_bits": 0.087,
+      "shuffled_label_bits": 0.0006,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.2096,
+      "members_gain_bits_same_binning": [
+        0.0659,
+        0.0167
+      ],
+      "extra_over_best_single_bits": 0.0211,
+      "extra_over_sum_bits": 0.0045,
+      "p_resolve": 0.8633,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.8633,
+      "mass_in_small_cells": 0.0
+    }
+  ],
+  "information": {
+    "H_label_bits": 0.4153,
+    "n_draws": 100000,
+    "effective_draws": 100000,
+    "inputs": {
+      "d_mean_m": {
+        "mi_bits": 0.0535,
+        "mi_shuffled_label_bits": 0.0,
+        "sobol_first": 0.0755
+      },
+      "bed_slope": {
+        "mi_bits": 0.0064,
+        "mi_shuffled_label_bits": 0.0,
+        "sobol_first": 0.0097
+      },
+      "n_manning": {
+        "mi_bits": 0.0025,
+        "mi_shuffled_label_bits": 0.0,
+        "sobol_first": 0.0035
+      },
+      "shape_r": {
+        "mi_bits": 0.0173,
+        "mi_shuffled_label_bits": 0.0001,
+        "sobol_first": 0.0225
+      },
+      "w_scale": {
+        "mi_bits": 0.0201,
+        "mi_shuffled_label_bits": 0.0,
+        "sobol_first": 0.0296
+      },
+      "Q50_m3s": {
+        "mi_bits": 0.0059,
+        "mi_shuffled_label_bits": 0.0001,
+        "sobol_first": 0.0077
+      },
+      "q95_ratio": {
+        "mi_bits": 0.1149,
+        "mi_shuffled_label_bits": 0.0001,
+        "sobol_first": 0.1634
+      }
+    },
+    "surd": {
+      "inputs": [
+        "q95_ratio",
+        "d_mean_m",
+        "w_scale",
+        "shape_r"
+      ],
+      "bins_per_input": 5,
+      "unique_bits": {
+        "q95_ratio": 0.0606
+      },
+      "redundant_bits": {
+        "q95_ratio+d_mean_m": 0.0321,
+        "q95_ratio+d_mean_m+w_scale": 0.0021,
+        "q95_ratio+d_mean_m+w_scale+shape_r": 0.0169
+      },
+      "synergistic_bits": {
+        "q95_ratio+d_mean_m": 0.0411,
+        "q95_ratio+w_scale": 0.0025,
+        "q95_ratio+shape_r": 0.0203,
+        "q95_ratio+d_mean_m+w_scale": 0.0129,
+        "q95_ratio+d_mean_m+shape_r": 0.019,
+        "q95_ratio+d_mean_m+w_scale+shape_r": 0.0299
+      },
+      "joint_mi_bits": 0.2373,
+      "fraction_of_H_not_captured_at_this_binning": 0.4285,
+      "shuffled_label_joint_mi_bits": 0.0043
+    },
+    "rank_by_mi": [
+      "q95_ratio",
+      "d_mean_m",
+      "w_scale",
+      "shape_r",
+      "bed_slope",
+      "Q50_m3s",
+      "n_manning"
+    ],
+    "rank_by_sobol": [
+      "q95_ratio",
+      "d_mean_m",
+      "w_scale",
+      "shape_r",
+      "bed_slope",
+      "Q50_m3s",
+      "n_manning"
+    ],
+    "sum_sobol_first": 0.312
+  }
+}

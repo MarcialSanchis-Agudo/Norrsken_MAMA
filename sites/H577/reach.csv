@@ -1,0 +1,7 @@
+s_m,width_m,width_sd_m,source
+0,413.8,20.7,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"
+200,417.8,20.9,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"
+400,403.4,20.2,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"
+600,506.9,25.3,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"
+800,579.0,28.9,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"
+1000,339.6,24.6,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/989714663), starting 552 m from the snapped point; local UTM EPSG:32633; pool level unknown"

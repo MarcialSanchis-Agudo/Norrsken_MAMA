@@ -1,0 +1,7 @@
+s_m,width_m,width_sd_m,source
+0,61.4,17.9,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"
+200,221.2,17.5,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"
+400,273.8,25.8,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"
+600,1716.3,85.8,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"
+800,1693.3,84.7,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"
+1000,976.5,48.8,"auto: OpenStreetMap water polygons via Overpass (queried 2026-12-05), 3 transects 25 m apart, along OpenStreetMap waterway centreline (way/993217886), starting 55 m from the JRC plant point; local UTM EPSG:32633; pool level unknown"

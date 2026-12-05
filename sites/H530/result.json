@@ -1,0 +1,98 @@
+{
+  "site_id": "H530",
+  "generated_at": "2026-12-05T08:05:30Z",
+  "state_version": "sha256:47da443866fb85132496e91fb89a8c8e553b5f491d51ec5196b222eb382117b6",
+  "n_draws": 100000,
+  "seed": 0,
+  "p_suitable": 0.0,
+  "p_suitable_ci95": [
+    0.0,
+    0.0
+  ],
+  "class": "unsuitable",
+  "class_definition": "the three criteria of the SeaPattern brief: a 10 m by 20 m zone with depth >= 5 m at low water and velocity > 1.3 m/s at median flow. Net energy is not part of the class.",
+  "class_rule": {
+    "suitable_if_p_ge": 0.8,
+    "unsuitable_if_p_le": 0.2
+  },
+  "criteria": {
+    "depth": {
+      "p": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "status": "not_met"
+    },
+    "velocity": {
+      "p": 0.4807,
+      "ci95": [
+        0.4776,
+        0.4838
+      ],
+      "status": "uncertain"
+    },
+    "zone": {
+      "p": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "status": "not_met"
+    }
+  },
+  "net_energy_flag": {
+    "p": null,
+    "status": "not_assessed",
+    "n_draws": 0,
+    "hypothesis": true,
+    "note": "1D momentum balance, a hypothesis: not checked against measurements. Does not enter the class."
+  },
+  "zone_location": null,
+  "observations_applied": [],
+  "update": {
+    "method": "none",
+    "effective_draws": 100000,
+    "reused_draws": false
+  },
+  "inputs_varied": [
+    "d_mean_m",
+    "bed_slope",
+    "n_manning",
+    "shape_r",
+    "w_scale",
+    "Q50_m3s",
+    "q95_ratio"
+  ],
+  "inputs_defaulted": [
+    "pool_offset_m",
+    "shape_r",
+    "n_manning",
+    "w_scale"
+  ],
+  "share_of_draws_with_critical_control": 0.0342,
+  "model_config": {
+    "ds_m": 20.0,
+    "depth_min_m": 5.0,
+    "velocity_min_ms": 1.3,
+    "zone_across_m": 10.0,
+    "zone_along_m": 20.0,
+    "href_min_m": 0.2,
+    "C_T": 0.8,
+    "C_P": 0.35,
+    "eta_plant": 0.9,
+    "exclude_first_m": 0.0,
+    "n_factor": 1.0
+  },
+  "kind": "model",
+  "next_measurements": [],
+  "measurement_pairs": [],
+  "information": {
+    "H_label_bits": -0.0,
+    "n_draws": 100000,
+    "effective_draws": 100000,
+    "inputs": {},
+    "surd": null,
+    "note": "label is (almost) certain: no measurement changes the class"
+  }
+}
