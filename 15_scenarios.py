@@ -1,9 +1,9 @@
 """Try the open conditions: recompute the class for one site under alternative boundary conditions and
 model options, on the same Monte Carlo draws.
 
-    python3 run_scenarios.py --site H716 [--draws 50000]
+    python3 15_scenarios.py --site H716 [--draws 50000]
 
-Writes sites/<id>/scenarios.json and appends evidence (need: scenarios). The base case repeats run_block3.py's
+Writes sites/<id>/scenarios.json and appends evidence (need: scenarios). The base case repeats 12_hydraulic_twin.py's
 settings. A scenario changes one thing; add a row to SCENARIOS to try another.
 """
 import argparse
@@ -68,7 +68,7 @@ def main():
            "scenarios": rows}
     c.write_json(os.path.join(d, "scenarios.json"), res)
     c.append_evidence(d, "scenarios", {"p_suitable_range": res["p_suitable_range"], "classes_seen": classes}, "model",
-                      f"run_scenarios.py, {len(rows)} scenarios x {a.draws} draws, seed {a.seed}", BY, state)
+                      f"15_scenarios.py, {len(rows)} scenarios x {a.draws} draws, seed {a.seed}", BY, state)
     print(f"{a.site}: class under {len(rows)} sets of conditions: {', '.join(classes)}; p from {min(ps)} to {max(ps)}")
     for r in rows:
         print(f"  {r['id']:15s} p = {r['p_suitable']:.4f}  {r['class']:10s} {r['label']}")

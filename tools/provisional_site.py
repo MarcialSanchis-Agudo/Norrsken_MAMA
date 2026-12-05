@@ -1,6 +1,6 @@
 """Provisional inputs for a real site, so Blocks 3 to 5 can run before its geometry is measured.
 
-    python3 provisional_site.py --site H716
+    python3 tools/provisional_site.py --site H716
 
 Uses what exists: the daily discharge in sites/<id>/discharge.csv (S-HYPE, a model). Everything else is an
 assumption and is labelled so: width, depth, bed slope, downstream control. It never overwrites reach.csv or
@@ -10,9 +10,12 @@ the results and reruns them.
 import argparse
 import csv
 import os
+import sys
 
 import numpy as np
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
 from hk import contract as c
 
 BY = "block3.provisional_site"
@@ -21,7 +24,7 @@ BY = "block3.provisional_site"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", required=True)
-    ap.add_argument("--root", default=os.path.dirname(os.path.abspath(__file__)))
+    ap.add_argument("--root", default=ROOT)
     a = ap.parse_args()
     d = c.site_dir(a.root, a.site)
     site = c.read_json(os.path.join(d, "site.json"))
@@ -46,7 +49,7 @@ def main():
 
     pri_path = os.path.join(d, "priors.json")
     if not os.path.exists(pri_path):
-        A = lambda spec, why: dict(spec, kind="assumption", source="ASSUMPTION, provisional_site.py: " + why)
+        A = lambda spec, why: dict(spec, kind="assumption", source="ASSUMPTION, tools/provisional_site.py: " + why)
         M = lambda spec, why: dict(spec, kind="model", source=why)
         ratio = q95 / q50
         priors = {
@@ -60,7 +63,7 @@ def main():
         c.write_json(pri_path, priors)
         wrote.append(("input.flow_regime", {"Q50_m3s": round(q50, 1), "Q95_m3s": round(q95, 1), "resolution": "daily"}, "model", flow_src))
         wrote.append(("input.priors", "priors.json: flow from S-HYPE; depth, slope and pool level assumed", "assumption",
-                      "provisional_site.py"))
+                      "tools/provisional_site.py"))
 
     have = {e["need"] for e in c.read_evidence(d)}
     if "input.site" not in have:

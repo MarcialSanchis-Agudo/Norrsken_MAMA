@@ -1,6 +1,6 @@
 """Block 4 runner: rank the next measurements for one site.
 
-    python3 run_block4.py --site synthetic_pool
+    python3 13_next_measurement.py --site synthetic_pool
 
 Reads  sites/<id>/samples.parquet, result.json, measurement_catalogue.json
 Writes result.json (next_measurements, information) and appends to evidence.jsonl
@@ -36,7 +36,7 @@ def main():
     result = c.read_json(os.path.join(d, "result.json"))
     state = c.state_version(d)
     if result.get("state_version") != state:
-        sys.exit(f"{a.site}: result.json was computed for different inputs; run run_block3.py first")
+        sys.exit(f"{a.site}: result.json was computed for different inputs; run 12_hydraulic_twin.py first")
     df = pd.read_parquet(os.path.join(d, "samples.parquet"))
     cat = c.read_json(os.path.join(a.root, "measurement_catalogue.json"))["measurements"]
     x = {k: df[k].to_numpy() for k in result["inputs_varied"]}
@@ -55,7 +55,7 @@ def main():
     value = ({"top": top["id"], "gain_bits": top["gain_bits"], "p_resolve": top["p_resolve"]}
              if top else {"top": None, "note": info.get("note")})
     c.append_evidence(d, "next_measurement", value, "model",
-                      f"run_block4.py on samples.parquet ({info['n_draws']} draws)", BY, state)
+                      f"13_next_measurement.py on samples.parquet ({info['n_draws']} draws)", BY, state)
 
     print(f"{a.site}: label entropy {info['H_label_bits']} bits")
     for m in result["next_measurements"]:

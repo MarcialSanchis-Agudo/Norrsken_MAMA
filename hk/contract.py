@@ -12,7 +12,7 @@ import os
 STATE_FILES = ("site.json", "reach.csv", "discharge.csv", "priors.json")
 # model code and settings, relative to the project root: a change here makes every result stale
 MODEL_FILES = ("hk/section.py", "hk/backwater.py", "hk/montecarlo.py", "hk/nextmeas.py",
-               "run_block3.py", "run_block4.py", "measurement_catalogue.json")
+               "12_hydraulic_twin.py", "13_next_measurement.py", "measurement_catalogue.json")
 # kinds used by Blocks 1 and 2 in priors.json, mapped to the three evidence kinds
 KIND_ALIASES = {"measured": "observation", "derived": "model"}
 EVIDENCE_FIELDS = ("need", "value", "kind", "source", "retrieved_at", "by")
@@ -51,7 +51,7 @@ def read_reach(path):
     with open(path, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if (row.get("width_m") or "").strip().lower() in ("", "nan"):
-                raise ValueError(f"{path}: width_m is empty at s_m = {row.get('s_m')}; measure it or run provisional_site.py")
+                raise ValueError(f"{path}: width_m is empty at s_m = {row.get('s_m')}; measure it or run tools/provisional_site.py")
             s.append(float(row["s_m"]))
             w.append(float(row["width_m"]))
             sd_txt = (row.get("width_sd_m") or "").strip().lower()

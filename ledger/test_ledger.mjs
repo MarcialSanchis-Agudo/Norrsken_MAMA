@@ -18,7 +18,7 @@ const status = (key) => derive(ROOT, SITE).needs.find((n) => n.key === key).stat
 const py = (code) => execFileSync("python3", ["-c", code], { cwd: ROOT, encoding: "utf8" }).trim();
 
 before(() => {
-  for (const f of ["hk", "run_block3.py", "run_block4.py", "run_scenarios.py", "ingest_site.py", "make_synthetic_site.py", "measurement_catalogue.json"]) {
+  for (const f of ["hk", "12_hydraulic_twin.py", "13_next_measurement.py", "15_scenarios.py", "11_ingest_site.py", "tools/make_synthetic_site.py", "measurement_catalogue.json"]) {
     fs.cpSync(path.join(SRC, f), path.join(ROOT, f), { recursive: true });
   }
   fs.mkdirSync(path.join(ROOT, "ledger"));
@@ -26,7 +26,7 @@ before(() => {
   agents.agents.find((a) => a.id === "hydraulic_twin").command.push("--draws", "20000");
   agents.agents.find((a) => a.id === "scenario_runner").command.push("--draws", "4000");
   fs.writeFileSync(path.join(ROOT, "ledger", "agents.json"), JSON.stringify(agents));
-  execFileSync("python3", ["make_synthetic_site.py", "--root", ROOT], { cwd: ROOT });
+  execFileSync("python3", ["tools/make_synthetic_site.py", "--root", ROOT], { cwd: ROOT });
 });
 
 test("Python and Node agree on the state version and on the evidence chain", () => {
@@ -165,7 +165,7 @@ test("editing the model code makes every model result stale", () => {
   const agentsPath = path.join(ROOT, "ledger", "agents.json");
   run(ROOT, SITE, quiet);
   assert.equal(status("class"), "satisfied");
-  const p = path.join(ROOT, "run_block3.py");
+  const p = path.join(ROOT, "12_hydraulic_twin.py");
   fs.appendFileSync(p, "\n# edited\n");
   assert.equal(status("class"), "open");
   assert.equal(status("criterion.zone"), "open");

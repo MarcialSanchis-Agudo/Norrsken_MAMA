@@ -1,6 +1,6 @@
 """Block 3 runner: Monte Carlo of the hydraulic twin for one site.
 
-    python3 run_block3.py --site synthetic_pool [--draws 100000] [--seed 0]
+    python3 12_hydraulic_twin.py --site synthetic_pool [--draws 100000] [--seed 0]
 
 Reads  sites/<id>/site.json, reach.csv, priors.json and the measurements in evidence.jsonl
 Writes sites/<id>/samples.parquet, samples_meta.json, result.json, and appends to evidence.jsonl
@@ -157,7 +157,7 @@ def main():
     }
     c.write_json(os.path.join(d, "result.json"), result)
 
-    src = f"run_block3.py, {a.draws} draws, seed {a.seed}, update: {update['method']}"
+    src = f"12_hydraulic_twin.py, {a.draws} draws, seed {a.seed}, update: {update['method']}"
     for name, cr in criteria.items():
         c.append_evidence(d, f"criterion.{name}", {"status": cr["status"], "p": cr["p"]}, "model", src, BY, state)
     c.append_evidence(d, "flag.net_energy", {"status": net_flag["status"], "p": net_flag["p"]}, "model", src, BY, state)

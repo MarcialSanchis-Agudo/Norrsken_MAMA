@@ -104,7 +104,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 for sid in ("synthetic_rect", "synthetic_pool"):
     path = os.path.join(here, "sites", sid, "result.json")
     if not os.path.exists(path):
-        print(f"SKIP  {sid}: no result.json (run run_block3.py and run_block4.py)")
+        print(f"SKIP  {sid}: no result.json (run 12_hydraulic_twin.py and 13_next_measurement.py)")
         continue
     r = json.load(open(path))
     if not r.get("information"):

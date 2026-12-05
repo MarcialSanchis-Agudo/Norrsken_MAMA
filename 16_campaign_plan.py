@@ -1,6 +1,6 @@
 """Where to go next: a measurement plan across all sites with a current result.
 
-    python3 plan_campaign.py --budget 10 [--include-synthetic]
+    python3 16_campaign_plan.py --budget 10 [--include-synthetic]
 
 Reads  sites/<id>/result.json (Block 4's next_measurements) and measurement_catalogue.json (cost units)
 Writes sites/campaign.json

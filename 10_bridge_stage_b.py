@@ -1,7 +1,7 @@
 """Assemble the inputs of Blocks 3 to 5 for a site from Block 1's stage B outputs.
 
-    python3 bridge_stage_b.py --all            # every site in auto/stage_b/
-    python3 bridge_stage_b.py --ids H716 H326
+    python3 10_bridge_stage_b.py --all            # every site in auto/stage_b/
+    python3 10_bridge_stage_b.py --ids H716 H326
 
 Reads  auto/stage_b/<id>/reach.csv, priors.json, dem.json, downstream_control.json and sites/<id>/site.json
 Writes sites/<id>/reach.csv and sites/<id>/priors.json
@@ -18,7 +18,7 @@ import json
 import os
 import shutil
 
-MARK = "bridge_stage_b.py"
+MARK = "10_bridge_stage_b.py"
 D_MEAN = {"dist": "lognormal", "median": 5.0, "gsd": 2.0, "kind": "assumption",
           "source": "auto: no depth data in any open dataset; wide prior centred on the 5 m criterion (Block 1 default)"}
 
@@ -34,7 +34,7 @@ def ours(path):
         return True
     with open(path, encoding="utf-8") as f:
         head = f.read(4000)
-    return MARK in head or "auto:" in head
+    return "bridge_stage_b.py" in head or "auto:" in head   # also files written before the rename
 
 
 def bridge(root, sid):

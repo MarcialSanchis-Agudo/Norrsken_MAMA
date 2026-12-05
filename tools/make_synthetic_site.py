@@ -9,10 +9,13 @@ Everything here is kind = assumption: these are not real places.
 import argparse
 import csv
 import os
+import sys
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
 from hk import contract as c
 
-SRC = "synthetic site, make_synthetic_site.py"
+SRC = "synthetic site, tools/make_synthetic_site.py"
 
 
 def A(spec):
@@ -59,7 +62,7 @@ SITES = {
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default=os.path.dirname(os.path.abspath(__file__)))
+    ap.add_argument("--root", default=ROOT)
     ap.add_argument("--force", action="store_true", help="rewrite input files of an existing site")
     a = ap.parse_args()
     for sid, spec in SITES.items():

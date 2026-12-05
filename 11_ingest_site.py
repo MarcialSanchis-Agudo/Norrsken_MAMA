@@ -1,6 +1,6 @@
 """Log evidence for the input files that Blocks 1 and 2 delivered for a site.
 
-    python3 ingest_site.py --site H716
+    python3 11_ingest_site.py --site H716
 
 Blocks 1 and 2 write site.json, reach.csv and priors.json; this script checks them and appends one evidence entry
 per input (input.site, input.reach, input.flow_regime, input.priors), each with the kind its own sources state.

@@ -1,11 +1,11 @@
 """Run Blocks 3 to 5 for many sites and write one summary table.
 
-    python3 run_all.py --all [--jobs 2] [--scenarios]
-    python3 run_all.py --ids H716 H326
+    python3 14_run_sites.py --all [--jobs 2] [--scenarios]
+    python3 14_run_sites.py --ids H716 H326
 
-Per site: ingest_site.py (evidence for the inputs), run_block3.py (class), run_block4.py (next measurement),
-optionally run_scenarios.py, then the ledger check. Writes sites/summary.csv, best p_suitable first.
-A site without reach.csv or priors.json is skipped (run bridge_stage_b.py or provisional_site.py first).
+Per site: 11_ingest_site.py (evidence for the inputs), 12_hydraulic_twin.py (class), 13_next_measurement.py (next measurement),
+optionally 15_scenarios.py, then the ledger check. Writes sites/summary.csv, best p_suitable first.
+A site without reach.csv or priors.json is skipped (run 10_bridge_stage_b.py or tools/provisional_site.py first).
 """
 import argparse
 import csv
@@ -18,10 +18,10 @@ from concurrent.futures import ThreadPoolExecutor
 
 def one(root, sid, scenarios, draws):
     d = os.path.join(root, "sites", sid)
-    steps = [[sys.executable, "ingest_site.py", "--site", sid], [sys.executable, "run_block3.py", "--site", sid, "--draws", str(draws)],
-             [sys.executable, "run_block4.py", "--site", sid]]
+    steps = [[sys.executable, "11_ingest_site.py", "--site", sid], [sys.executable, "12_hydraulic_twin.py", "--site", sid, "--draws", str(draws)],
+             [sys.executable, "13_next_measurement.py", "--site", sid]]
     if scenarios:
-        steps.append([sys.executable, "run_scenarios.py", "--site", sid])
+        steps.append([sys.executable, "15_scenarios.py", "--site", sid])
     for cmd in steps:
         r = subprocess.run(cmd, cwd=root, capture_output=True, text=True)
         if r.returncode != 0:

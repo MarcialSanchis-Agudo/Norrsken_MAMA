@@ -33,7 +33,7 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_ROOT = path.resolve(HERE, "..");
 const STATE_FILES = ["site.json", "reach.csv", "discharge.csv", "priors.json"];
 const MODEL_FILES = ["hk/section.py", "hk/backwater.py", "hk/montecarlo.py", "hk/nextmeas.py",
-  "run_block3.py", "run_block4.py", "measurement_catalogue.json"];
+  "12_hydraulic_twin.py", "13_next_measurement.py", "measurement_catalogue.json"];
 const KINDS = new Set(["observation", "model", "assumption"]);
 const FIELDS = ["need", "value", "kind", "source", "retrieved_at", "by"];
 
@@ -245,8 +245,8 @@ export function check(root, site) {
 
 export function run(root, site, { log = console.log, maxSteps = 12 } = {}) {
   // Log evidence for whatever Blocks 1 and 2 delivered or changed since the last run.
-  if (fs.existsSync(path.join(root, "ingest_site.py"))) {
-    const ing = spawnSync("python3", ["ingest_site.py", "--site", site], { cwd: root, encoding: "utf8" });
+  if (fs.existsSync(path.join(root, "11_ingest_site.py"))) {
+    const ing = spawnSync("python3", ["11_ingest_site.py", "--site", site], { cwd: root, encoding: "utf8" });
     log(`-> inputs: ${(ing.stdout || ing.stderr || "").trim().split("\n").slice(-1)[0]}`);
   }
   const tried = new Set();

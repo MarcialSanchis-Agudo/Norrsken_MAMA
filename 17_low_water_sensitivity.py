@@ -5,7 +5,7 @@ operation, not by the modelled Q95. Block 3 uses Q95 and the low pool level for 
 reruns every site in sites/summary.csv with the most favourable low-water state (low-water flow = median flow,
 no pool drawdown). A site that is unsuitable in both runs is unsuitable whatever the low-water level is.
 
-    python low_water_sensitivity.py [--draws 20000]     ->  sites/low_water_sensitivity.csv
+    python 17_low_water_sensitivity.py [--draws 20000]     ->  sites/low_water_sensitivity.csv
 
 This is a sensitivity run, not a result: it writes no evidence and does not change result.json.
 """
@@ -19,7 +19,7 @@ from hk import contract as c
 from hk import montecarlo as mc
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIXED = {"kind": "assumption", "source": "low_water_sensitivity.py: most favourable low-water state"}
+FIXED = {"kind": "assumption", "source": "17_low_water_sensitivity.py: most favourable low-water state"}
 
 
 def favourable_p(site_dir, draws, seed):

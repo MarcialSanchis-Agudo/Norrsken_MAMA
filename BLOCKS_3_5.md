@@ -12,13 +12,13 @@ node --version                       # 20 or later; the ledger has no npm depend
 ## One site, end to end
 
 ```bash
-python3 make_synthetic_site.py                     # writes sites/synthetic_rect and sites/synthetic_pool
+python3 tools/make_synthetic_site.py                     # writes sites/synthetic_rect and sites/synthetic_pool
 node ledger/ledger.mjs run --site synthetic_pool   # runs Block 3, then Block 4, each through the ledger
 node ledger/ledger.mjs status --site synthetic_pool
 node ledger/ledger.mjs check --site synthetic_pool # must say "ledger invariants hold"
 ```
 
-The blocks can also be run directly: `python3 run_block3.py --site <id>` then `python3 run_block4.py --site <id>`.
+The blocks can also be run directly: `python3 12_hydraulic_twin.py --site <id>` then `python3 13_next_measurement.py --site <id>`.
 One site takes about 30 s at 100,000 draws.
 
 For a real site, Blocks 1 and 2 write `site.json`, `reach.csv` and `priors.json` into `sites/<id>/` and append one
@@ -29,25 +29,25 @@ evidence entry per input (`input.site`, `input.reach`, `input.flow_regime`, `inp
 
 | Block | Command | Writes |
 |---|---|---|
-| 3 | `run_block3.py` | `samples.parquet`; `result.json` (p_suitable, class, per-criterion p and status, `net_energy_flag`, `zone_location`); evidence for the three criteria, the class and the net-energy flag |
-| 4 | `run_block4.py` | `result.json`: `next_measurements`, `measurement_pairs`, `information`; evidence for `next_measurement` |
+| 3 | `12_hydraulic_twin.py` | `samples.parquet`; `result.json` (p_suitable, class, per-criterion p and status, `net_energy_flag`, `zone_location`); evidence for the three criteria, the class and the net-energy flag |
+| 4 | `13_next_measurement.py` | `result.json`: `next_measurements`, `measurement_pairs`, `information`; evidence for `next_measurement` |
 | 5 | `ledger/ledger.mjs` | `ledger.json` (a derived view for the demo page); evidence when a measurement is recorded |
 
 ## A real site before its geometry is measured
 
 ```bash
-python3 provisional_site.py --site H716            # flow from discharge.csv; width, depth, slope, control assumed
+python3 tools/provisional_site.py --site H716            # flow from discharge.csv; width, depth, slope, control assumed
 node ledger/ledger.mjs run --site H716             # twin, next measurement, scenarios
 node ledger/ledger.mjs check --site H716
 ```
 
-`provisional_site.py` never overwrites `reach.csv` or `priors.json`, and labels every assumed input. When
+`tools/provisional_site.py` never overwrites `reach.csv` or `priors.json`, and labels every assumed input. When
 `reach_from_osm.py` or `03_bridge.py` writes the real files, delete nothing: the inputs change, the ledger reopens
 the results, and `run` recomputes them.
 
 ## Trying the open conditions
 
-`run_scenarios.py` recomputes the class on the same draws while changing one condition at a time: pool or free
+`15_scenarios.py` recomputes the class on the same draws while changing one condition at a time: pool or free
 outfall, lower conveyance, zones near the outlet ignored, the zone turned. It writes `sites/<id>/scenarios.json`
 (`class_is_robust` says whether the class survives all of them). Add a row to `SCENARIOS` to try another option;
 the ledger runs it as the `scenario_runner` agent.
@@ -63,7 +63,7 @@ Net energy is reported beside the class as `net_energy_flag` (status `net_gain`,
 the "fourth criterion" wording in `PLAN.md`.
 
 Results go stale when the model code changes as well as when inputs change: the state version now covers
-`hk/section.py`, `hk/backwater.py`, `hk/montecarlo.py`, `hk/nextmeas.py`, `run_block3.py`, `run_block4.py` and
+`hk/section.py`, `hk/backwater.py`, `hk/montecarlo.py`, `hk/nextmeas.py`, `12_hydraulic_twin.py`, `13_next_measurement.py` and
 `measurement_catalogue.json`. After any edit to those, `ledger.mjs run --site <id>` recomputes.
 
 ## All real sites at once (Block 1 stage B to Blocks 3 to 5)
@@ -72,9 +72,9 @@ Block 1 writes its candidate data to `auto/stage_b/<id>/`. Until its own stage C
 assembles the two files Block 3 needs and the batch driver runs every ready site:
 
 ```bash
-python bridge_stage_b.py --all        # sites/<id>/reach.csv and priors.json from auto/stage_b/<id>/
-python run_all.py --all --jobs 2      # ingest, Block 3, Block 4, ledger check -> sites/summary.csv
-python low_water_sensitivity.py       # sites/low_water_sensitivity.csv
+python 10_bridge_stage_b.py --all        # sites/<id>/reach.csv and priors.json from auto/stage_b/<id>/
+python 14_run_sites.py --all --jobs 2      # ingest, Block 3, Block 4, ledger check -> sites/summary.csv
+python 17_low_water_sensitivity.py       # sites/low_water_sensitivity.csv
 ```
 
 The bridge never edits `site.json`, never overwrites a file it did not write, skips sites whose `reach.csv` has
@@ -82,7 +82,7 @@ missing widths, and marks every value it writes with `auto:`. The depth prior is
 5 m, factor 2), so every class from this route is provisional.
 
 Result on 2026-12-05 (Sweden, 30 of 40 candidates, 100,000 draws each): 7 uncertain, 23 unsuitable, none suitable.
-`low_water_sensitivity.py` reruns each site with the most favourable low-water state (low-water flow = median
+`17_low_water_sensitivity.py` reruns each site with the most favourable low-water state (low-water flow = median
 flow, no pool drawdown): 20 sites are unsuitable in both runs, 5 change class (H202 and H305 to suitable; H1526,
 H716 and H517 to uncertain).
 
@@ -151,7 +151,7 @@ lists the input under `update.fixed_priors_replaced`; a measurement of `q95_rati
 
 ## When Blocks 1 and 2 deliver or change a site's files
 
-`ledger.mjs run` first calls `ingest_site.py`, which checks `site.json`, `reach.csv` and `priors.json` and logs one
+`ledger.mjs run` first calls `11_ingest_site.py`, which checks `site.json`, `reach.csv` and `priors.json` and logs one
 evidence entry per input with the kind its own sources state (`measured` counts as observation, `derived` as model).
 Priors with `"dist": "point"` are read as fixed values. A `reach.csv` template with empty widths is refused with a
 message that says which station is empty.
@@ -159,7 +159,7 @@ message that says which station is empty.
 ## Where to go next, across sites
 
 ```bash
-python3 plan_campaign.py --budget 10          # writes sites/campaign.json
+python3 16_campaign_plan.py --budget 10          # writes sites/campaign.json
 ```
 
 Takes every site with a current result and picks measurements by information per unit cost, one per site per
