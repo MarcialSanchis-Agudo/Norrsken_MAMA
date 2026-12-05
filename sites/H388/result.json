@@ -1,7 +1,7 @@
 {
   "site_id": "H388",
-  "generated_at": "2026-12-05T09:08:10Z",
-  "state_version": "sha256:81b7f965b28805da9ebc8e7fcf5623e857c644491fb1dae8392bade5fa4b9ef7",
+  "generated_at": "2026-12-05T10:15:31Z",
+  "state_version": "sha256:4e9f1db3500237209294acfbd3688acd902e62b198ea4b3bdcb44ce428c983bb",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0001,
@@ -128,6 +128,26 @@
       "rank": 2
     },
     {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "pool_drop_low_m"
+      ],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0001,
+      "shuffled_label_bits": 0.0001,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.0496,
+      "p_resolve": 1.0,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 1.0,
+      "mass_in_small_cells": 0.0,
+      "rank": 3
+    },
+    {
       "id": "satellite_pass",
       "name": "Satellite pass at a known water level",
       "cost_class": "low",
@@ -143,7 +163,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "echo_sounder",
@@ -163,7 +183,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "adcp",
@@ -183,7 +203,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 5
+      "rank": 6
     }
   ],
   "measurement_pairs": [
@@ -227,7 +247,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.0006,
-      "shuffled_label_bits": 0.0006,
+      "shuffled_label_bits": 0.0005,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.3331,
       "members_gain_bits_same_binning": [
@@ -244,6 +264,32 @@
     {
       "ids": [
         "pressure_logger",
+        "echo_sounder"
+      ],
+      "resolves": [
+        "d_mean_m",
+        "bed_slope",
+        "shape_r",
+        "pool_drop_low_m"
+      ],
+      "gain_bits": 0.0005,
+      "shuffled_label_bits": 0.0003,
+      "bins_per_input": 3,
+      "gain_fraction_of_H": 0.2569,
+      "members_gain_bits_same_binning": [
+        0.0001,
+        0.0003
+      ],
+      "extra_over_best_single_bits": 0.0001,
+      "extra_over_sum_bits": 0.0001,
+      "p_resolve": 1.0,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 1.0,
+      "mass_in_small_cells": 0.0
+    },
+    {
+      "ids": [
+        "document_research",
         "echo_sounder"
       ],
       "resolves": [
@@ -279,7 +325,7 @@
         "w_scale"
       ],
       "gain_bits": 0.0005,
-      "shuffled_label_bits": 0.0004,
+      "shuffled_label_bits": 0.0003,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.2521,
       "members_gain_bits_same_binning": [
@@ -288,32 +334,6 @@
       ],
       "extra_over_best_single_bits": 0.0001,
       "extra_over_sum_bits": 0.0001,
-      "p_resolve": 1.0,
-      "p_to_suitable": 0.0,
-      "p_to_unsuitable": 1.0,
-      "mass_in_small_cells": 0.0
-    },
-    {
-      "ids": [
-        "echo_sounder",
-        "adcp"
-      ],
-      "resolves": [
-        "d_mean_m",
-        "bed_slope",
-        "n_manning",
-        "shape_r"
-      ],
-      "gain_bits": 0.0005,
-      "shuffled_label_bits": 0.0004,
-      "bins_per_input": 3,
-      "gain_fraction_of_H": 0.2472,
-      "members_gain_bits_same_binning": [
-        0.0003,
-        0.0003
-      ],
-      "extra_over_best_single_bits": 0.0001,
-      "extra_over_sum_bits": -0.0002,
       "p_resolve": 1.0,
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,

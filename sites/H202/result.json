@@ -1,7 +1,7 @@
 {
   "site_id": "H202",
-  "generated_at": "2026-12-05T09:06:43Z",
-  "state_version": "sha256:f5740c318bac8cf531ce03f88455d0d31daf00b3de7ce8ca4544defd6120ebe6",
+  "generated_at": "2026-12-05T10:14:00Z",
+  "state_version": "sha256:ac0a9c3086ead21caaaf85de47b2d74a81fb785b0946ffd0dad9f68a47247786",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.6141,
@@ -206,6 +206,26 @@
       "p_to_unsuitable": 0.0,
       "mass_in_small_cells": 0.0,
       "rank": 5
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "pool_drop_low_m"
+      ],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0008,
+      "shuffled_label_bits": 0.0,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.0009,
+      "p_resolve": 0.0,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.0,
+      "mass_in_small_cells": 0.0,
+      "rank": 6
     }
   ],
   "measurement_pairs": [
@@ -222,7 +242,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.3583,
-      "shuffled_label_bits": 0.0017,
+      "shuffled_label_bits": 0.002,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.3724,
       "members_gain_bits_same_binning": [
@@ -301,7 +321,7 @@
         "w_scale"
       ],
       "gain_bits": 0.2339,
-      "shuffled_label_bits": 0.0007,
+      "shuffled_label_bits": 0.0003,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.2432,
       "members_gain_bits_same_binning": [

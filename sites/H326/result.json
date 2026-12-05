@@ -1,7 +1,7 @@
 {
   "site_id": "H326",
-  "generated_at": "2026-12-05T09:07:39Z",
-  "state_version": "sha256:4309fa47694c3e1cc348774aaf46d7b12fa6d0048bbbecc1db1b4f5c651d1c4f",
+  "generated_at": "2026-12-05T10:15:05Z",
+  "state_version": "sha256:daaeddb2f832a7d8b29d70aa620491221f4b548fe55a3a0127253be218ed1c6c",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.2578,
@@ -206,6 +206,26 @@
       "p_to_unsuitable": 0.125,
       "mass_in_small_cells": 0.0,
       "rank": 5
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "pool_drop_low_m"
+      ],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0074,
+      "shuffled_label_bits": 0.0001,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.009,
+      "p_resolve": 0.125,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.125,
+      "mass_in_small_cells": 0.0,
+      "rank": 6
     }
   ],
   "measurement_pairs": [
@@ -222,7 +242,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.3745,
-      "shuffled_label_bits": 0.002,
+      "shuffled_label_bits": 0.0018,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.4548,
       "members_gain_bits_same_binning": [
@@ -249,7 +269,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.2854,
-      "shuffled_label_bits": 0.0017,
+      "shuffled_label_bits": 0.0016,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.3467,
       "members_gain_bits_same_binning": [
@@ -275,7 +295,7 @@
         "w_scale"
       ],
       "gain_bits": 0.1765,
-      "shuffled_label_bits": 0.0006,
+      "shuffled_label_bits": 0.0004,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.2143,
       "members_gain_bits_same_binning": [
@@ -318,27 +338,27 @@
     {
       "ids": [
         "echo_sounder",
-        "adcp"
+        "document_research"
       ],
       "resolves": [
         "d_mean_m",
         "bed_slope",
-        "n_manning",
-        "shape_r"
+        "shape_r",
+        "pool_drop_low_m"
       ],
-      "gain_bits": 0.1635,
+      "gain_bits": 0.1733,
       "shuffled_label_bits": 0.0005,
       "bins_per_input": 3,
-      "gain_fraction_of_H": 0.1986,
+      "gain_fraction_of_H": 0.2104,
       "members_gain_bits_same_binning": [
         0.1631,
-        0.106
+        0.0066
       ],
-      "extra_over_best_single_bits": 0.0004,
-      "extra_over_sum_bits": -0.1056,
-      "p_resolve": 0.456,
+      "extra_over_best_single_bits": 0.0102,
+      "extra_over_sum_bits": 0.0036,
+      "p_resolve": 0.4686,
       "p_to_suitable": 0.0,
-      "p_to_unsuitable": 0.456,
+      "p_to_unsuitable": 0.4686,
       "mass_in_small_cells": 0.0
     }
   ],

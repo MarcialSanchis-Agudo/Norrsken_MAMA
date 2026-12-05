@@ -1,7 +1,7 @@
 {
   "site_id": "H1034",
-  "generated_at": "2026-12-05T09:04:30Z",
-  "state_version": "sha256:450db9cf74929ebd6866950a8e0cb41fa516fe2ec780341ff8db277450df1bb1",
+  "generated_at": "2026-12-05T10:12:07Z",
+  "state_version": "sha256:571815260eeab5ce8e8b5928c044cdd2f42e8082482d7c4189b3b03c7b31503e",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0005,
@@ -128,6 +128,26 @@
       "rank": 2
     },
     {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "pool_drop_low_m"
+      ],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0002,
+      "shuffled_label_bits": 0.0001,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.0333,
+      "p_resolve": 1.0,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 1.0,
+      "mass_in_small_cells": 0.0,
+      "rank": 3
+    },
+    {
       "id": "satellite_pass",
       "name": "Satellite pass at a known water level",
       "cost_class": "low",
@@ -143,7 +163,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "echo_sounder",
@@ -163,7 +183,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "adcp",
@@ -183,7 +203,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 5
+      "rank": 6
     }
   ],
   "measurement_pairs": [
@@ -295,22 +315,22 @@
     },
     {
       "ids": [
-        "pressure_logger",
-        "adcp"
+        "document_research",
+        "echo_sounder"
       ],
       "resolves": [
         "d_mean_m",
-        "n_manning",
+        "bed_slope",
         "shape_r",
         "pool_drop_low_m"
       ],
       "gain_bits": 0.0013,
-      "shuffled_label_bits": 0.0007,
+      "shuffled_label_bits": 0.0006,
       "bins_per_input": 3,
-      "gain_fraction_of_H": 0.2132,
+      "gain_fraction_of_H": 0.2164,
       "members_gain_bits_same_binning": [
         0.0001,
-        0.001
+        0.0011
       ],
       "extra_over_best_single_bits": 0.0002,
       "extra_over_sum_bits": 0.0001,

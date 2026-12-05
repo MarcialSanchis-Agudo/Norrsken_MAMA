@@ -1,7 +1,7 @@
 {
   "site_id": "H361",
-  "generated_at": "2026-12-05T09:08:09Z",
-  "state_version": "sha256:41b2061ce0abfbb789f870cb1bd6ece2294b153aae04553abff6629e74694137",
+  "generated_at": "2026-12-05T10:15:22Z",
+  "state_version": "sha256:54a1df5a458b0fcb53f52015ecac7a786ea47824d044a587d89aba2ff6817129",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0029,
@@ -200,6 +200,21 @@
       "p_resolve": 0.0,
       "note": "resolves no input that is uncertain at this site",
       "rank": 5
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "gain_bits": 0.0,
+      "gain_fraction_of_H": 0.0,
+      "p_resolve": 0.0,
+      "note": "resolves no input that is uncertain at this site",
+      "rank": 6
     }
   ],
   "measurement_pairs": [

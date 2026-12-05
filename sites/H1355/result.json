@@ -1,7 +1,7 @@
 {
   "site_id": "H1355",
-  "generated_at": "2026-12-05T09:05:48Z",
-  "state_version": "sha256:814b1f051e8547534975582be5b2976b1789fd0edd1cab9f5795fa2e79d92f52",
+  "generated_at": "2026-12-05T10:13:03Z",
+  "state_version": "sha256:72653549e9e3511e04bcfa7ba879e3bae177181ad6dd29133ac5942dc204dede",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0001,
@@ -140,6 +140,21 @@
       "rank": 3
     },
     {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "gain_bits": 0.0,
+      "gain_fraction_of_H": 0.0,
+      "p_resolve": 0.0,
+      "note": "resolves no input that is uncertain at this site",
+      "rank": 4
+    },
+    {
       "id": "echo_sounder",
       "name": "Echo-sounder transects and a long profile",
       "cost_class": "medium",
@@ -157,7 +172,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "adcp",
@@ -177,7 +192,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 5
+      "rank": 6
     }
   ],
   "measurement_pairs": [

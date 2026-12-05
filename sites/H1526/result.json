@@ -1,7 +1,7 @@
 {
   "site_id": "H1526",
-  "generated_at": "2026-12-05T09:06:11Z",
-  "state_version": "sha256:c52c68176075d976a842c1c367721f23e74cdc294300664788a048541570e623",
+  "generated_at": "2026-12-05T10:13:33Z",
+  "state_version": "sha256:3a42d1e5d7c9dd5245b0b5b3bad2a3e429c7bc74575559612e04fd0d416a7b20",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.1838,
@@ -206,6 +206,26 @@
       "p_to_unsuitable": 0.625,
       "mass_in_small_cells": 0.0,
       "rank": 5
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "pool_drop_low_m"
+      ],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control"
+      ],
+      "gain_bits": 0.0033,
+      "shuffled_label_bits": 0.0001,
+      "bins_per_input": 8,
+      "gain_fraction_of_H": 0.0048,
+      "p_resolve": 0.625,
+      "p_to_suitable": 0.0,
+      "p_to_unsuitable": 0.625,
+      "mass_in_small_cells": 0.0,
+      "rank": 6
     }
   ],
   "measurement_pairs": [
@@ -222,7 +242,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.1838,
-      "shuffled_label_bits": 0.0018,
+      "shuffled_label_bits": 0.0015,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.267,
       "members_gain_bits_same_binning": [
@@ -249,7 +269,7 @@
         "q95_ratio"
       ],
       "gain_bits": 0.1821,
-      "shuffled_label_bits": 0.0016,
+      "shuffled_label_bits": 0.0018,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.2646,
       "members_gain_bits_same_binning": [
@@ -301,7 +321,7 @@
         "w_scale"
       ],
       "gain_bits": 0.1783,
-      "shuffled_label_bits": 0.0007,
+      "shuffled_label_bits": 0.0005,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.2591,
       "members_gain_bits_same_binning": [
@@ -327,7 +347,7 @@
         "pool_drop_low_m"
       ],
       "gain_bits": 0.1541,
-      "shuffled_label_bits": 0.0005,
+      "shuffled_label_bits": 0.0004,
       "bins_per_input": 3,
       "gain_fraction_of_H": 0.224,
       "members_gain_bits_same_binning": [

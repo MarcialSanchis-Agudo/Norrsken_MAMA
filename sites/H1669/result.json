@@ -1,7 +1,7 @@
 {
   "site_id": "H1669",
-  "generated_at": "2026-12-05T09:06:21Z",
-  "state_version": "sha256:0dbb5223578ba8a40c56052e8e81fcfd66c4d35dd7c1e47f1403fbfad7d102ff",
+  "generated_at": "2026-12-05T10:13:35Z",
+  "state_version": "sha256:81d2442022dd52bac0f948bd822a4b969e8bc6cb633e7a59a1a713339d34832d",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0012,
@@ -182,6 +182,21 @@
       "rank": 4
     },
     {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "gain_bits": 0.0,
+      "gain_fraction_of_H": 0.0,
+      "p_resolve": 0.0,
+      "note": "resolves no input that is uncertain at this site",
+      "rank": 5
+    },
+    {
       "id": "adcp",
       "name": "ADCP transects at a known flow",
       "cost_class": "high",
@@ -199,7 +214,7 @@
       "p_to_suitable": 0.0,
       "p_to_unsuitable": 1.0,
       "mass_in_small_cells": 0.0,
-      "rank": 5
+      "rank": 6
     }
   ],
   "measurement_pairs": [
