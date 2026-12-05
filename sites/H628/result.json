@@ -1,7 +1,7 @@
 {
   "site_id": "H628",
-  "generated_at": "2026-12-05T08:06:00Z",
-  "state_version": "sha256:1335cad5cb7faf1b12d95e80fb5af2d004e2aa17a505e2122a91190e1e3575d8",
+  "generated_at": "2026-12-05T08:25:06Z",
+  "state_version": "sha256:7fc24622a5aa20d278644a0362825a78f4332b6409436bc46184db2ac6e3d9fd",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.0413,
