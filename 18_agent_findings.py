@@ -108,6 +108,20 @@ def already_imported(sdir, task_id):
     return False
 
 
+def logged_fields(sdir, task_id):
+    """finding.<field> needs this script logged earlier for this task, with their latest value."""
+    path, latest = Path(sdir) / "evidence.jsonl", {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            try:
+                e = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if e.get("by") == BY and task_id in str(e.get("source", "")) and str(e.get("need", "")).startswith("finding."):
+                latest[e["need"][len("finding."):]] = e.get("value")
+    return {f for f, v in latest.items() if not (isinstance(v, dict) and v.get("withdrawn"))}
+
+
 def run(contest, sdir, accept_partial=False, force=False):
     contest, sdir = Path(contest), Path(sdir)
     task = (contest / "task.md").read_text(encoding="utf-8")
@@ -125,6 +139,10 @@ def run(contest, sdir, accept_partial=False, force=False):
         flag = "" if agree(vals) else "  DISAGREE"
         listed = ", ".join("%g %s (%s/%s)" % (v["value"], v["unit"], v["agent_id"], v["claim_id"]) for v in vals)
         print(f"  finding.{field:40s} {listed}{flag}")
+    for field in sorted(logged_fields(sdir, task_id) - set(found)):   # the evidence log is append-only: withdraw
+        c.append_evidence(str(sdir), f"finding.{field}", {"values": [], "withdrawn": True}, "observation",
+                          src + "; no longer accepted under the current rule", BY)
+        print(f"  finding.{field:40s} WITHDRAWN (no longer accepted)")
     inputs, why = twin_inputs(found)
     for w in why:
         print("  twin:", w)
@@ -183,6 +201,22 @@ def selftest():
         obs = c.observations(str(sdir))
         check("the twin reads them as observations", sorted(o["input"] for o in obs) == ["pool_drop_low_m", "reservoir_control"])
         check("importing the same contest twice adds nothing", run(contest, sdir) is None)
+        audit = json.loads((contest / "claim_verification.json").read_text())
+        for j in audit["judgments"]:
+            if j["claim_id"] == "C3" and j["agent_id"] == "agent_a":
+                j["numbers_seen"] = False
+        (contest / "claim_verification.json").write_text(json.dumps(audit))
+        run(contest, sdir, force=True)
+        last = [json.loads(l) for l in (sdir / "evidence.jsonl").read_text().splitlines() if '"finding.head_m"' in l][-1]
+        check("a re-import replaces a finding with the values still accepted (head_m: agent_b only)",
+              [v["agent_id"] for v in last["value"]["values"]] == ["agent_b"])
+        for j in audit["judgments"]:
+            if j["claim_id"] == "C1" and j["agent_id"] == "agent_b":
+                j["numbers_seen"] = False
+        (contest / "claim_verification.json").write_text(json.dumps(audit))
+        run(contest, sdir, force=True)
+        last = [json.loads(l) for l in (sdir / "evidence.jsonl").read_text().splitlines() if '"finding.head_m"' in l][-1]
+        check("a re-import withdraws a finding no value supports any more", last["value"].get("withdrawn") is True)
     print(f"\n{sum(rows)} of {len(rows)} checks passed")
     return all(rows)
 
