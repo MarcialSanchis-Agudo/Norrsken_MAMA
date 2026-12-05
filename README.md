@@ -29,6 +29,7 @@ pip install -r requirements.txt -r requirements-blocks-3-5.txt
 | 17 | `17_low_water_sensitivity.py` | how much each class depends on the low-water assumption | `sites/low_water_sensitivity.csv` |
 | 18 | `18_agent_findings.py --contest <dir> --site <id>` | verified findings of research agents into the evidence log; downstream control and the reservoir's legal range become a measurement the twin applies | `sites/<id>/evidence.jsonl` |
 | 19 | `19_turbine_envelope.py` | exploration: which turbine requirement (depth, velocity) each site could meet; does not change the class | `sites/turbine_envelope.csv` |
+| 20 | `20_scan_sweden.py` | screening of every large-river kilometre in Sweden (SWORD + HydroRIVERS, cached): below existing plants and new locations | `sites/scan_SE.csv`, `sites/scan_SE.geojson` |
 
 For the usual case (stage B already in `auto/`) three commands are enough:
 
