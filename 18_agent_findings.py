@@ -1,8 +1,9 @@
 """Step 18: bring verified findings of the research agents into a site's evidence log, and from there into the twin.
 
 Reads one contest folder (task.md, raw/<agent>.json, claim_verification.json, written by
-agent_eval/run_claude_research.py). A claim counts only if its status is "direct" and the independent verifier
-judged it "supported" (with --accept-partial also "partly_supported"). Its numbers are logged as evidence
+agent_eval/run_claude_research.py). A claim counts only if its status is "direct", the independent verifier
+judged it "supported" (with --accept-partial also "partly_supported"), and the verifier saw its numbers in the
+page it opened (numbers_seen). Its numbers are logged as evidence
 `finding.<field>` (kind observation, with agent, claim, URL and verdict), so `node ledger/ledger.mjs status`
 and the evidence log show where each value came from. Disagreeing numbers are kept side by side and flagged.
 
@@ -41,13 +42,15 @@ def accepted_findings(contest, accept_partial=False):
     audit = read_json(contest / "claim_verification.json")
     ok = {"supported", "partly_supported"} if accept_partial else {"supported"}
     verdict = {(j["agent_id"], j["claim_id"]): j["verdict"] for j in audit.get("judgments", [])}
+    # a number counts only if the verifier saw it in the page (older audits without the field: not seen)
+    seen = {(j["agent_id"], j["claim_id"]): j.get("numbers_seen") is True for j in audit.get("judgments", [])}
     out, skipped = {}, 0
     for p in sorted((contest / "raw").glob("*.json")):
         r = read_json(p)
         for cl in r.get("claims", []):
             v = verdict.get((r["agent_id"], cl["id"]))
             vals = cl.get("values") or []
-            if cl.get("status") != "direct" or v not in ok:
+            if cl.get("status") != "direct" or v not in ok or (vals and not seen.get((r["agent_id"], cl["id"]))):
                 skipped += len(vals)
                 continue
             for x in vals:
@@ -130,7 +133,7 @@ def run(contest, sdir, accept_partial=False, force=False):
         print(f"{sdir.name}: {MEASUREMENT} logged; run `node ledger/ledger.mjs run --site {sdir.name}` to update the class")
     else:
         print(f"{sdir.name}: no finding maps to a twin input; the class does not change")
-    print(f"  ({skipped} numbers skipped: claim not direct or not supported by the verifier)")
+    print(f"  ({skipped} numbers skipped: claim not direct, not supported, or number not seen by the verifier)")
     return found, inputs
 
 
@@ -163,12 +166,16 @@ def selftest():
             claim("C2", "direct", [{"field": "installed_MW", "value": 152, "unit": "MW"}])]}
         for r in (a, b):
             (contest / "raw" / f"{r['agent_id']}.json").write_text(json.dumps(r))
-        js = [{"agent_id": "agent_a", "claim_id": k, "verdict": "supported"} for k in ("C1", "C2", "C3", "C4")]
-        js += [{"agent_id": "agent_b", "claim_id": "C1", "verdict": "supported"}, {"agent_id": "agent_b", "claim_id": "C2", "verdict": "unsupported"}]
+        js = [{"agent_id": "agent_a", "claim_id": k, "verdict": "supported", "numbers_seen": True} for k in ("C1", "C2", "C3", "C4")]
+        js += [{"agent_id": "agent_b", "claim_id": "C1", "verdict": "supported", "numbers_seen": True},
+               {"agent_id": "agent_b", "claim_id": "C2", "verdict": "unsupported", "numbers_seen": True},
+               {"agent_id": "agent_b", "claim_id": "C3", "verdict": "supported", "numbers_seen": False}]
+        b["claims"].append(claim("C3", "direct", [{"field": "mean_flow_m3s", "value": 320, "unit": "m3/s"}]))
+        (contest / "raw" / "agent_b.json").write_text(json.dumps(b))
         (contest / "claim_verification.json").write_text(json.dumps({"verifier_id": "v", "judgments": js}))
         found, inputs = run(contest, sdir)
-        check("inference claims and claims the verifier did not support are ignored",
-              "turbine_max_flow_m3s" not in found and "installed_MW" not in found)
+        check("inference claims, claims the verifier did not support, and numbers it did not see are ignored",
+              "turbine_max_flow_m3s" not in found and "installed_MW" not in found and "mean_flow_m3s" not in found)
         check("disagreeing values are kept side by side and flagged", len(found["head_m"]) == 2 and not agree(found["head_m"]))
         check("legal range 1.2 m -> pool_drop_low_m mean 0.6, sd 1.2/sqrt(12)",
               abs(inputs["pool_drop_low_m"]["value"] - 0.6) < 1e-9 and abs(inputs["pool_drop_low_m"]["sd"] - 0.346) < 1e-3)
