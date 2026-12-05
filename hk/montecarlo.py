@@ -203,7 +203,9 @@ def evaluate(x, reach_s, reach_w, config=None):
     u0 = sec.local_velocity(0.0, Q50, hj, Wj, hrj, r)
     fr2 = sec.froude2(Q50, hj, Wj, hrj, r)
     frac = trans[rows, j]
-    ratio = cfg["eta_plant"] * (U / u0) * (cfg["C_T"] / cfg["C_P"]) * frac / (1.0 - fr2)
+    # frac = 0 means a critical section lies between the turbines and the outlet: no stage rise reaches the plant
+    ratio = np.where(frac == 0.0, 0.0,
+                     cfg["eta_plant"] * (U / u0) * (cfg["C_T"] / cfg["C_P"]) * frac / (1.0 - np.minimum(fr2, 0.99)))
     nan = np.full(len(j), np.nan)
 
     return {

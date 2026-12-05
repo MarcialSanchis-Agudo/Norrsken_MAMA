@@ -51,6 +51,9 @@ def main():
         reach_text = f.read()
 
     ctl = (site.get("downstream_control") or {}).get("type", "unknown")
+    rc = priors.get("reservoir_control") or {}
+    if ctl == "unknown" and rc.get("dist") in ("fixed", "point") and rc.get("kind") != "assumption":
+        ctl = "reservoir" if float(rc["value"]) > 0.5 else "free"      # control delivered through priors.json
     verified = bool((site.get("outlet") or {}).get("verified"))
     flow = [priors.get("Q50_m3s"), priors.get("Q95_m3s") or priors.get("q95_ratio")]
     geom = {k: priors.get(k) for k in ("d_mean_m", "bed_slope")}

@@ -228,4 +228,13 @@ report("Bayesian update: reweighting and posterior sampling vs closed form (larg
 report("posterior draws of a measured input have the analytic mean for a flat prior (relative)",
        abs(np.mean(xc["n_manning"]) / 0.031 - 1), 5e-3)
 
+# 12. steep reaches with a critical section: every output stays finite ------------------------------
+steep = dict(pri, bed_slope={"dist": "lognormal", "median": 3e-3, "gsd": 3.0}, d_mean_m={"dist": "lognormal", "median": 5.0, "gsd": 2.0},
+             shape_r={"dist": "uniform", "low": 0.2, "high": 0.7})
+_, st = mc.run(steep, [0, 1000], [60, 60], n_draws=20000, seed=9)
+z = st["zone_ok"]
+bad = int(np.sum(~np.isfinite(st["net_energy_ratio"][z])) + np.sum(~np.isfinite(st["stage_rise_frac"][z])) + np.sum(st["net_energy_ratio"][z] < 0))
+print(f"      steep case: {st['critical_control'].mean():.2f} of draws have a critical section, {z.mean():.3f} have a zone, {np.mean(st['stage_rise_frac'][z] == 0):.3f} of those are cut off from the outlet by it")
+report("steep reaches: loss-to-gain ratio is finite and non-negative wherever a zone exists (draws that fail)", bad, 0)
+
 print(f"\n{sum(r[3] for r in rows)} of {len(rows)} checks passed")

@@ -66,6 +66,26 @@ Results go stale when the model code changes as well as when inputs change: the 
 `hk/section.py`, `hk/backwater.py`, `hk/montecarlo.py`, `hk/nextmeas.py`, `run_block3.py`, `run_block4.py` and
 `measurement_catalogue.json`. After any edit to those, `ledger.mjs run --site <id>` recomputes.
 
+## All real sites at once (Block 1 stage B to Blocks 3 to 5)
+
+Block 1 writes its candidate data to `auto/stage_b/<id>/`. Until its own stage C writes `sites/<id>/`, the bridge
+assembles the two files Block 3 needs and the batch driver runs every ready site:
+
+```bash
+python bridge_stage_b.py --all        # sites/<id>/reach.csv and priors.json from auto/stage_b/<id>/
+python run_all.py --all --jobs 2      # ingest, Block 3, Block 4, ledger check -> sites/summary.csv
+python low_water_sensitivity.py       # sites/low_water_sensitivity.csv
+```
+
+The bridge never edits `site.json`, never overwrites a file it did not write, skips sites whose `reach.csv` has
+missing widths, and marks every value it writes with `auto:`. The depth prior is an assumption (lognormal, median
+5 m, factor 2), so every class from this route is provisional.
+
+Result on 2026-12-05 (Sweden, 30 of 40 candidates, 100,000 draws each): 7 uncertain, 23 unsuitable, none suitable.
+`low_water_sensitivity.py` reruns each site with the most favourable low-water state (low-water flow = median
+flow, no pool drawdown): 20 sites are unsuitable in both runs, 5 change class (H202 and H305 to suitable; H1526,
+H716 and H517 to uncertain).
+
 ## Limitations to state with any result
 
 1. **Near field.** The solver is gradually varied flow from s = 0. The outlet jet in the first stretch is not
@@ -80,6 +100,12 @@ Results go stale when the model code changes as well as when inputs change: the 
    same channel (`verify_external.py`), enough to straddle 1.3 m/s. With a pool setting the level the difference
    is 0.3 %.
 5. **Net energy** is a 1D hypothesis, shown as a flag.
+6. **Regulated low water.** Block 1 flags 26 of the 30 Swedish sites as `regulated_low_flow` (storage dam, or a
+   reservoir downstream): the low-water level there is set by operation, not by the modelled Q95. Block 3 still
+   uses Q95 and a low pool level for the depth test, so read the class together with
+   `sites/low_water_sensitivity.csv`. A level record from the operator settles it.
+7. **Duplicate plant entries.** H1669 Sils and H805 Kattstrupeforsen are 65 m apart in the JRC table and share
+   one reach, so they are one site counted twice.
 
 ## Inputs Block 3 expects in `priors.json`
 

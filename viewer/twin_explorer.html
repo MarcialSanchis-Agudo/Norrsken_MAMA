@@ -330,7 +330,7 @@ const TWIN = (() => {
       crit[i] = noRoot;
       const num = (1 - fr2(Q, hn, W[i + 1], hr[i + 1], r)) - 0.5 * ds * k * sfN / hn;
       const den = (1 - fr2(Q, h[i], W[i], hr[i], r)) + 0.5 * ds * k * sf(Q, h[i], W[i], hr[i], r, n, I) / h[i];
-      ratio[i] = (noRoot || crit[i + 1]) ? 0 : num / den;
+      ratio[i] = (noRoot || crit[i + 1]) ? 0 : Math.max(num / den, 0);
     }
     const trans = new Array(ns).fill(1);
     for (let j = 1; j < ns; j++) trans[j] = trans[j - 1] * ratio[j - 1];
@@ -373,7 +373,7 @@ const TWIN = (() => {
       j = okZone.lastIndexOf(true) + k - 1;
       const U = Q50 / area(med.h[j], W[j], hr[j], r);
       frac = med.trans[j];
-      ratio = cfg.eta * (U / uThal[j]) * (cfg.CT / cfg.CP) * frac / (1 - fr2(Q50, med.h[j], W[j], hr[j], r));
+      ratio = frac === 0 ? 0 : cfg.eta * (U / uThal[j]) * (cfg.CT / cfg.CP) * frac / (1 - Math.min(fr2(Q50, med.h[j], W[j], hr[j], r), 0.99));
     }
     return { s, W, zb, hr, r, n, I, Q50, Q95, hMed: med.h, hLow: low.h, trans: med.trans, bDepth, bVel, bZone, uThal,
       okZone, depthOk, velOk, zoneOk, netOk: zoneOk && ratio < 1, k, j, ratio, frac, zoneS: zoneOk ? s[j] : NaN,

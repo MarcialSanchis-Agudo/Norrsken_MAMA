@@ -40,7 +40,7 @@ def read_json(path):
 def write_json(path, obj):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(obj, f, indent=2, sort_keys=False)
+        json.dump(obj, f, indent=2, sort_keys=False, allow_nan=False)   # NaN is not JSON: fail here, not in the ledger
         f.write("\n")
     os.replace(tmp, path)
 

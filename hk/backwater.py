@@ -63,7 +63,8 @@ def solve_profile(Q, zb, W, href, r, n, ds, stage_end, S0_end, reservoir, n_iter
         Sf_i = sec.friction_slope(Q, hi_sol, Wi, hri, r, n)
         num = (1.0 - sec.froude2(Q, hn, Wn, hrn, r)) - 0.5 * ds * k * Sf_next / hn
         den = (1.0 - sec.froude2(Q, hi_sol, Wi, hri, r)) + 0.5 * ds * k * Sf_i / hi_sol
-        ratio[:, i] = np.where(no_root | critical[:, i + 1], 0.0, num / den)
+        # a negative step ratio is an overshoot of the 20 m step near critical flow: nothing is transmitted
+        ratio[:, i] = np.where(no_root | critical[:, i + 1], 0.0, np.maximum(num / den, 0.0))
 
     trans = np.ones((N, ns))
     trans[:, 1:] = np.cumprod(ratio, axis=1)
