@@ -237,4 +237,28 @@ bad = int(np.sum(~np.isfinite(st["net_energy_ratio"][z])) + np.sum(~np.isfinite(
 print(f"      steep case: {st['critical_control'].mean():.2f} of draws have a critical section, {z.mean():.3f} have a zone, {np.mean(st['stage_rise_frac'][z] == 0):.3f} of those are cut off from the outlet by it")
 report("steep reaches: loss-to-gain ratio is finite and non-negative wherever a zone exists (draws that fail)", bad, 0)
 
+# 13. measurements that the update used to ignore ----------------------------------------------------
+# (a) a measurement of an input whose prior is a single value replaces it
+fx = dict(pri, d_mean_m={"dist": "fixed", "value": 6.0})
+xf = mc.draw_inputs(fx, 200000, 11, [{"input": "d_mean_m", "value": 9.0, "sd": 0.2}])
+report("measured input with a fixed prior: posterior mean and sd are the measurement's (largest relative deviation)",
+       max(abs(xf["d_mean_m"].mean() / 9.0 - 1), abs(xf["d_mean_m"].std() / 0.2 - 1)), 1e-2)
+# (b) q95_ratio measured while the priors give Q95_m3s: joint resampling against importance weighting
+pq = {k: v for k, v in pri.items() if k != "q95_ratio"}
+pq["Q50_m3s"] = {"dist": "lognormal", "median": 300.0, "gsd": 1.3}
+pq["Q95_m3s"] = {"dist": "lognormal", "median": 150.0, "gsd": 2.3}
+oq95 = [{"input": "q95_ratio", "value": 0.30, "sd": 0.03}]
+x0 = mc.draw_inputs(pq, 2_000_000, 12)
+w0 = mc.likelihood_weights(x0, oq95)
+x1 = mc.draw_inputs(pq, 200000, 13, oq95)
+ref = [float((w0 * x0[k]).sum() / w0.sum()) for k in ("q95_ratio", "Q50_m3s")]
+got = [float(x1[k].mean()) for k in ("q95_ratio", "Q50_m3s")]
+print(f"      q95_ratio measured 0.30 +/- 0.03: posterior mean ratio {got[0]:.4f} (weighted prior {ref[0]:.4f}, prior {x0['q95_ratio'].mean():.4f}); Q50 {got[1]:.1f} ({ref[1]:.1f})")
+report("q95_ratio measured, priors give Q95_m3s: joint posterior sampling vs importance weighting (largest relative deviation)",
+       max(abs(g / r - 1) for g, r in zip(got, ref)), 1e-2)
+# (c) without measurements the draws are unchanged by the new code path
+xa, xb = mc.draw_inputs(pq, 5000, 3), mc.draw_inputs(pq, 5000, 3, [])
+report("no measurement: draws identical with obs=None and obs=[] (largest absolute difference)",
+       max(float(np.max(np.abs(xa[k] - xb[k]))) for k in xa), 0.0)
+
 print(f"\n{sum(r[3] for r in rows)} of {len(rows)} checks passed")

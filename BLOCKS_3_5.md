@@ -144,6 +144,11 @@ update: it reweights the draws it already has (about a second), or, if fewer tha
 draws the measured inputs from their posterior and reruns the twin (about 20 s). Each value needs a standard
 deviation. Use `--kind assumption` for anything that is not a real measurement.
 
+Two cases the update handles explicitly (both were silent before 2026-12-05, found in the code review):
+a measurement of an input whose prior is a single value (`fixed`, `point`) replaces that value, and `result.json`
+lists the input under `update.fixed_priors_replaced`; a measurement of `q95_ratio` at a site whose priors give
+`Q95_m3s` resamples the pair (Q50, Q95) jointly.
+
 ## When Blocks 1 and 2 deliver or change a site's files
 
 `ledger.mjs run` first calls `ingest_site.py`, which checks `site.json`, `reach.csv` and `priors.json` and logs one

@@ -122,22 +122,55 @@ def effective_sample_size(w):
     return float(w.sum() ** 2 / (w ** 2).sum())
 
 
+BINARY_INPUTS = ("reservoir_control",)
+FIXED_DISTS = ("fixed", "point")
+
+
+def measured_fixed_inputs(priors, obs):
+    """Measured inputs whose prior is a single value. Such a prior carries no uncertainty statement, so the
+    measurement replaces it (see draw_inputs); reweighting cannot do that because every prior draw is equal."""
+    return sorted({o["input"] for o in obs or [] if priors.get(o["input"], {}).get("dist") in FIXED_DISTS})
+
+
+def _from_measurement(name, obs, n, rng):
+    """Draws from the measurements alone: Normal with the precision-weighted mean of the readings."""
+    prec = np.array([1.0 / o["sd"] ** 2 for o in obs])
+    mean = float((prec * np.array([o["value"] for o in obs])).sum() / prec.sum())
+    if name in BINARY_INPUTS:
+        return np.full(n, float(mean >= 0.5))
+    return mean + rng.standard_normal(n) / np.sqrt(prec.sum())
+
+
 def draw_inputs(priors, n, seed, obs=None):
     """Draw every input from its prior. With obs, a measured input is drawn from its posterior instead
-    (prior times Gaussian likelihood, by resampling a large prior sample)."""
+    (prior times Gaussian likelihood, by resampling a large prior sample). Two special cases:
+    - the prior is a single value (fixed, point): the measurement replaces it;
+    - q95_ratio is measured but the priors give Q95_m3s: the pair (Q50, Q95) is resampled jointly on the ratio."""
     rng = np.random.default_rng(seed)
     by_input = {}
     for o in obs or []:
         by_input.setdefault(o["input"], []).append(o)
+    joint = "q95_ratio" not in priors and "q95_ratio" in by_input
     x = {}
     for name in sorted(priors):          # fixed order -> reproducible for a given seed
         spec = priors[name]
-        if name in by_input and spec["dist"] not in ("fixed", "point"):
+        if joint and name in ("Q50_m3s", "Q95_m3s"):
+            continue
+        if name in by_input and spec["dist"] in FIXED_DISTS:
+            x[name] = _from_measurement(name, by_input[name], n, rng)
+        elif name in by_input:
             pool = sample_prior(spec, max(20 * n, 1_000_000), rng)
             w = likelihood_weights({name: pool}, by_input[name])
             x[name] = rng.choice(pool, size=n, replace=True, p=w / w.sum())
         else:
             x[name] = sample_prior(spec, n, rng)
+    if joint:
+        m = max(20 * n, 1_000_000)
+        pool = {k: sample_prior(priors[k], m, rng) for k in ("Q50_m3s", "Q95_m3s")}
+        pool["q95_ratio"] = np.clip(np.minimum(pool["Q95_m3s"] / pool["Q50_m3s"], 1.0), 1e-3, 1.0)
+        w = likelihood_weights(pool, [o for k in pool for o in by_input.get(k, [])])
+        idx = rng.choice(m, size=n, replace=True, p=w / w.sum())
+        x["Q50_m3s"], x["q95_ratio"] = pool["Q50_m3s"][idx], pool["q95_ratio"][idx]
     if "q95_ratio" not in x:
         x["q95_ratio"] = np.minimum(x.pop("Q95_m3s") / x["Q50_m3s"], 1.0)
     x["q95_ratio"] = np.clip(x["q95_ratio"], 1e-3, 1.0)

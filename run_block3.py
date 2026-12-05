@@ -57,9 +57,10 @@ def load_or_run(d, priors, rs, rw, obs, draws, seed):
         save(df, "prior")
         return df, {"method": "none", "effective_draws": draws, "reused_draws": reused}
 
+    replaced = mc.measured_fixed_inputs(priors, obs)
     w = mc.likelihood_weights({o["input"]: df[o["input"]].to_numpy() for o in obs}, obs)
     ess = mc.effective_sample_size(w)
-    if ess >= ESS_MIN:
+    if ess >= ESS_MIN and not replaced:
         df["weight"] = w
         save(df, "prior")
         return df, {"method": "reweighting", "effective_draws": int(ess), "reused_draws": reused}
@@ -68,8 +69,10 @@ def load_or_run(d, priors, rs, rw, obs, draws, seed):
     df = pd.DataFrame({**x, **out})
     df["weight"] = 1.0
     save(df, "posterior")
-    return df, {"method": "posterior sampling", "effective_draws": draws, "reused_draws": False,
-                "note": f"reweighting left {int(ess)} effective draws, below {ESS_MIN}"}
+    note = (f"the prior of {', '.join(replaced)} was a single value, so the measurement replaces it" if replaced
+            else f"reweighting left {int(ess)} effective draws, below {ESS_MIN}")
+    return df, {"method": "posterior sampling", "effective_draws": draws, "reused_draws": False, "note": note,
+                "fixed_priors_replaced": replaced}
 
 
 def main():
