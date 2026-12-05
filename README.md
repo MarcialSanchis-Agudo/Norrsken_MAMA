@@ -5,6 +5,8 @@ probability, and names the measurement that would settle each uncertain site. Cr
 downstream of the outlet, a zone of at least 10 m x 20 m with depth >= 5 m at low water and depth-averaged velocity
 > 1.3 m/s at least 50 % of the time.
 
+**What the agents added, and how they were checked:** [AGENTS_RESULTS.md](AGENTS_RESULTS.md).
+
 ## Run it, step by step
 
 ```bash
@@ -63,5 +65,6 @@ node ledger/test_ledger.mjs   # ledger (10)
 
 ## Current result (Sweden, 30 of 40 candidates)
 
-7 uncertain, 23 unsuitable, none suitable (`sites/summary.csv`). All provisional: depth is an assumed prior
+8 uncertain, 22 unsuitable, none suitable (`sites/summary.csv`). Olidan moved from unsuitable (0.08) to uncertain (0.37)
+after a research agent found the regulated water levels below it: see **[AGENTS_RESULTS.md](AGENTS_RESULTS.md)**. All provisional: depth is an assumed prior
 (median 5 m, factor 2) and outlets are plant points, not verified tailrace outlets.
