@@ -1,0 +1,89 @@
+[1/40] H305 Q50=502.5 ratio=0.717  (Open-Meteo units used so far 104, 2 live calls)
+[2/40] H517 Q50=502.5 ratio=0.717  (Open-Meteo units used so far 104, 2 live calls)
+[3/40] H1064 Q50=448.78 ratio=0.954  (Open-Meteo units used so far 209, 4 live calls)
+[4/40] H716 Q50=422.64 ratio=0.828  (Open-Meteo units used so far 209, 4 live calls)
+[5/40] H706 Q50=455.04 ratio=1.012  (Open-Meteo units used so far 313, 6 live calls)
+[6/40] H1287 Q50=455.04 ratio=1.02  (Open-Meteo units used so far 417, 8 live calls)
+[7/40] H48 Q50=388.94 ratio=0.863  (Open-Meteo units used so far 417, 8 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[8/40] H275 Q50=426.56 ratio=1.047  (Open-Meteo units used so far 522, 10 live calls)
+[9/40] H307 Q50=393.46 ratio=0.849  (Open-Meteo units used so far 626, 12 live calls)
+[10/40] H577 Q50=377.44 ratio=0.835  (Open-Meteo units used so far 730, 14 live calls)
+[11/40] H360 Q50=374.84 ratio=0.841  (Open-Meteo units used so far 835, 16 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[12/40] H388 Q50=373.11 ratio=0.84  (Open-Meteo units used so far 939, 18 live calls)
+[13/40] H628 Q50=371.39 ratio=0.837  (Open-Meteo units used so far 1043, 20 live calls)
+[14/40] H594 Q50=365.44 ratio=0.841  (Open-Meteo units used so far 1147, 22 live calls)
+[15/40] H641 Q50=364.59 ratio=0.845  (Open-Meteo units used so far 1252, 24 live calls)
+[16/40] H202 Q50=361.24 ratio=0.84  (Open-Meteo units used so far 1356, 26 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[17/40] H320 Q50=315.96 ratio=0.848  (Open-Meteo units used so far 1460, 28 live calls)
+[18/40] H707 Q50=316.69 ratio=0.85  (Open-Meteo units used so far 1565, 30 live calls)
+[19/40] H450 Q50=304.49 ratio=0.805  (Open-Meteo units used so far 1669, 32 live calls)
+[20/40] H940 Q50=304.49 ratio=0.805  (Open-Meteo units used so far 1669, 32 live calls)
+[21/40] H1355 Q50=292.09 ratio=0.83  (Open-Meteo units used so far 1773, 34 live calls)
+[22/40] H326 Q50=270.64 ratio=0.825  (Open-Meteo units used so far 1773, 34 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[23/40] H385 Q50=269.4 ratio=0.833  (Open-Meteo units used so far 1878, 36 live calls)
+[24/40] H1034 Q50=278.9 ratio=0.838  (Open-Meteo units used so far 1982, 38 live calls)
+[25/40] H901 Q50=276.97 ratio=0.947  (Open-Meteo units used so far 2086, 40 live calls)
+[26/40] H1526 Q50=276.97 ratio=0.947  (Open-Meteo units used so far 2151, 41 live calls)
+[27/40] H71 Q50=286.74 ratio=1.065  (Open-Meteo units used so far 2256, 43 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[28/40] H285 Q50=276.97 ratio=1.071  (Open-Meteo units used so far 2360, 45 live calls)
+[29/40] H27 Q50=274.42 ratio=1.074  (Open-Meteo units used so far 2464, 47 live calls)
+[30/40] H68 Q50=273.79 ratio=1.075  (Open-Meteo units used so far 2569, 49 live calls)
+[31/40] H805 Q50=239.99 ratio=0.998  (Open-Meteo units used so far 2673, 51 live calls)
+[32/40] H1669 Q50=239.99 ratio=0.998  (Open-Meteo units used so far 2673, 51 live calls)
+[33/40] H839 Q50=212.8 ratio=0.988  (Open-Meteo units used so far 2777, 53 live calls)
+[34/40] H234 Q50=207.45 ratio=0.98  (Open-Meteo units used so far 2882, 55 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[35/40] H502 Q50=197.61 ratio=0.993  (Open-Meteo units used so far 2986, 57 live calls)
+[36/40] H1351 Q50=194.88 ratio=0.995  (Open-Meteo units used so far 3090, 59 live calls)
+[37/40] H938 Q50=188.23 ratio=1.005  (Open-Meteo units used so far 3195, 61 live calls)
+[38/40] H127 Q50=160.44 ratio=0.973  (Open-Meteo units used so far 3299, 63 live calls)
+Open-Meteo minute budget nearly used; pausing 61 s
+[39/40] H530 Q50=137.36 ratio=0.893  (Open-Meteo units used so far 3403, 65 live calls)
+[40/40] H361 Q50=157.49 ratio=0.864  (Open-Meteo units used so far 3403, 65 live calls)
+   id  target_Q_mean_hr_m3s  ratio_match  ring  Q_mean_m3s  Q50_m3s  Q95_m3s                 name                                                                                            flags
+ H305               543.520        0.717     1      520.04   502.50   235.54 Hojum Hojum Hydroele                                                                                                 
+ H517               543.520        0.717     1      520.04   502.50   235.54 Olidan Olidan Hydroe                                                                                                 
+H1064               525.291        0.954     1      514.49   448.78    52.31               Vargön                                                                                                 
+ H716               512.775        0.828     0      465.44   422.64   256.63            Solleftea                                                                                                 
+ H706               505.337        1.012     1      535.33   455.04   351.37 Boden Boden Hydroele                                                                                                 
+H1287               501.423        1.020     0      535.18   455.04   351.37 Vittjärv Vittjarv Hy                                                                                                 
+  H48               494.067        0.863     1      440.42   388.94   164.96 Stornorrfors Stornor                                                                                                 
+ H275               464.995        1.047     1      505.77   426.56   330.89 Laxede Laxede Hydroe                                                                                                 
+ H307               461.846        0.849     0      447.85   393.46   276.91 Bergeforsen Bergefor                                                                                                 
+ H577               454.054        0.835     1      431.83   377.44   267.53           Järkvissle                                                                                                 
+ H360               448.864        0.841     1      429.73   374.84   266.30          Hölleforsen                                                                                                 
+ H388               448.351        0.840     0      428.16   373.11   265.07          Stadsforsen                                                                                                 
+ H628               447.980        0.837     0      426.13   371.39   263.85     Svarthalsforsens                                                                                                 
+ H594               440.477        0.841     0      420.00   365.44   259.62        Hammarforsens                                                                                                 
+ H641               437.734        0.845     1      419.29   364.59   259.02           Gammelänge                                                                                                 
+ H202               437.300        0.840     2      416.12   361.24   257.23 Krångede Krangede Hy                                                                                                 
+ H320               384.644        0.848     0      367.41   315.96   224.42 Midskog Vermunt Hydr                                                                                                 
+ H707               384.644        0.850     0      368.29   316.69   224.94             Näverede                                                                                                 
+ H450               355.160        0.805     1      353.14   304.49   177.20 Älvkarleby Alvkarleb                                                                                                 
+ H940               355.160        0.805     1      353.14   304.49   177.20                Untra                                                                                                 
+H1355               335.206        0.830     0      341.39   292.09   171.19 Näs Nas Hydroelectri                                                                                                 
+ H326               334.046        0.825     1      304.27   270.64   171.58 Forsmo Forsmo Hydroe ambiguous cell: (63.225006, 17.175003) 423 m3/s matches almost as well as 276 m3/s (confluence?)
+ H385               330.075        0.833     0      303.34   269.40   171.15 Moforsen Hydroelectr                                                                                                 
+H1034               317.135        0.838     0      326.70   278.90   164.58               Skedvi                                                                                                 
+ H901               278.831        0.947     2      324.33   276.97   163.44          Kvarnsveden                                                                                                 
+H1526               278.831        0.947     2      324.33   276.97   163.44         Bullerforsen                                                                                                 
+  H71               274.996        1.065     0      301.39   286.74   231.27 Messaure Messaure G1                                                                                                 
+ H285               261.380        1.071     0      286.44   276.97   217.27 Ligga Ligga G3 - Lig                                                                                                 
+  H27               258.094        1.074     1      283.19   274.42   213.29 Harsprånget Harspran                                                                                                 
+  H68               256.549        1.075     0      281.59   273.79   210.79 Porjus Porjus G11 -                                                                                                  
+ H805               244.185        0.998     2      275.26   239.99   170.79     Kattstrupeforsen                                                                                                 
+H1669               244.185        0.998     2      275.26   239.99   170.79                 Sils                                                                                                 
+ H839               243.518        0.988     1      242.18   212.80    88.95         Pengfors krv                                                                                                 
+ H234               241.882        0.980     1      237.39   207.45    86.10             Harrsele                                                                                                 
+ H502               231.181        0.993     0      227.79   197.61    80.85               Tuggen                                                                                                 
+H1351               228.517        0.995     0      225.20   194.88    79.54          Hällforsens                                                                                                 
+ H938               220.684        1.005     0      218.91   188.23    75.74              Rusfors                                                                                                 
+ H127               199.155        0.973     0      173.73   160.44    67.37 Vietas Vietas G1 - V                                                                                                 
+ H530               188.924        0.893     0      163.75   137.36    54.34            Grundfors                                                                                                 
+ H361               188.002        0.864     1      177.77   157.49   100.62               Lasele                                                                                                 
+Open-Meteo: 65 live calls, 3403 rate-limit units

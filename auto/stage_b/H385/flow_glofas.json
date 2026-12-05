@@ -1,0 +1,68 @@
+{
+ "id": "H385",
+ "snap_lat": 63.369401245248106,
+ "snap_lon": 16.993098834576756,
+ "target_Q_mean_hr_m3s": 330.075,
+ "match_period": "2019",
+ "n_cells": 25,
+ "alternatives": [
+  {
+   "lat": 63.375,
+   "lon": 16.975,
+   "ring": 0,
+   "mean": 274.897,
+   "ratio": 0.833
+  },
+  {
+   "lat": 63.325,
+   "lon": 17.025,
+   "ring": 1,
+   "mean": 275.075,
+   "ratio": 0.833
+  },
+  {
+   "lat": 63.325,
+   "lon": 16.975,
+   "ring": 1,
+   "mean": 274.985,
+   "ratio": 0.833
+  },
+  {
+   "lat": 63.375,
+   "lon": 16.925,
+   "ring": 1,
+   "mean": 274.175,
+   "ratio": 0.831
+  },
+  {
+   "lat": 63.325,
+   "lon": 17.075,
+   "ring": 2,
+   "mean": 275.221,
+   "ratio": 0.834
+  },
+  {
+   "lat": 63.425,
+   "lon": 16.875,
+   "ring": 2,
+   "mean": 273.756,
+   "ratio": 0.829
+  }
+ ],
+ "cell_lat": 63.375,
+ "cell_lon": 16.975006,
+ "ring": 0,
+ "ratio_match": 0.833,
+ "Q_mean_m3s": 303.34,
+ "Q50_m3s": 269.4,
+ "Q95_m3s": 171.15,
+ "Q05_m3s": 563.94,
+ "n_days": 5479,
+ "coverage": 1.0,
+ "ratio_full_mean_hr": 0.919,
+ "flags": [],
+ "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (63.375, 16.975) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 330 m3/s (ratio 0.83, 2019); 2010-2024",
+ "Q95_convention": "flow exceeded 95% of days (5th percentile)",
+ "regulated_low_flow": false,
+ "regulated_reason": ""
+}
