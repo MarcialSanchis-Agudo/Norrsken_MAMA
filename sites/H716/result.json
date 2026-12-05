@@ -1,7 +1,7 @@
 {
   "site_id": "H716",
-  "generated_at": "2026-12-05T09:10:28Z",
-  "state_version": "sha256:359463ae5a14185ccdd2c0461adc343990c02601905a12d7f4480021ae5f8d14",
+  "generated_at": "2026-12-05T10:28:55Z",
+  "state_version": "sha256:516d93d979383caa83c62f9e4d76e2b8a28cd8506898ed581453a6c6378ddc07",
   "n_draws": 100000,
   "seed": 0,
   "p_suitable": 0.1166,
@@ -200,6 +200,21 @@
       "p_resolve": 0.0,
       "note": "resolves no input that is uncertain at this site",
       "rank": 5
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [],
+      "resolves_fixed_or_unknown": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "gain_bits": 0.0,
+      "gain_fraction_of_H": 0.0,
+      "p_resolve": 0.0,
+      "note": "resolves no input that is uncertain at this site",
+      "rank": 6
     }
   ],
   "measurement_pairs": [

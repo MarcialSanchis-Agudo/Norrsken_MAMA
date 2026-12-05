@@ -1,6 +1,6 @@
 {
   "site_id": "H388",
-  "generated_at": "2026-12-05T10:15:31Z",
+  "generated_at": "2026-12-05T10:27:25Z",
   "state_version": "sha256:4e9f1db3500237209294acfbd3688acd902e62b198ea4b3bdcb44ce428c983bb",
   "n_draws": 100000,
   "seed": 0,
@@ -53,7 +53,7 @@
   "update": {
     "method": "none",
     "effective_draws": 100000,
-    "reused_draws": false
+    "reused_draws": true
   },
   "inputs_varied": [
     "d_mean_m",

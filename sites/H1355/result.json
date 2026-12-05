@@ -1,6 +1,6 @@
 {
   "site_id": "H1355",
-  "generated_at": "2026-12-05T10:13:03Z",
+  "generated_at": "2026-12-05T10:27:05Z",
   "state_version": "sha256:72653549e9e3511e04bcfa7ba879e3bae177181ad6dd29133ac5942dc204dede",
   "n_draws": 100000,
   "seed": 0,
@@ -53,7 +53,7 @@
   "update": {
     "method": "none",
     "effective_draws": 100000,
-    "reused_draws": false
+    "reused_draws": true
   },
   "inputs_varied": [
     "d_mean_m",
