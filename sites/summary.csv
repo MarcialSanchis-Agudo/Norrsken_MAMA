@@ -1,6 +1,7 @@
 site,name,class,p_suitable,p_depth,p_velocity,net_energy_flag,next_measurement,next_gain_bits,next_p_resolve,zone_within_100_m,status
 H202,Krångede Krangede Hydroelectric Power Plant Sweden - Krangede Hydroelectric Power Plant Sweden,uncertain,0.6141,0.6935,0.9531,net_loss,echo_sounder,0.2972,0.3825,0.0013,ok
 H68,Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden,uncertain,0.4675,0.8735,0.9344,uncertain,echo_sounder,0.3084,0.4314,0.2105,ok
+H517,Olidan Olidan Hydroelectric Power Plant Sweden - Olidan Hydroelectric Power Plant Sweden,uncertain,0.3718,0.5148,0.8637,net_loss,echo_sounder,0.5765,0.8088,0.69,ok
 H285,Ligga Ligga G3 - Ligga Hydroelectric Power Station Sweden,uncertain,0.3617,0.56,0.9057,net_loss,echo_sounder,0.5927,0.7503,0.0,ok
 H71,Messaure Messaure G1 - Messaure Hydroelectric Power Station Sweden,uncertain,0.3614,0.4039,0.9796,net_loss,operating_log,0.2837,0.4289,0.1196,ok
 H1064,Vargön,uncertain,0.3089,0.4648,0.8831,net_loss,echo_sounder,0.5804,0.7585,0.9941,ok
@@ -9,7 +10,6 @@ H326,Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power
 H1526,Bullerforsen,unsuitable,0.1838,0.4645,0.7618,net_loss,echo_sounder,0.3189,0.6836,0.9847,ok
 H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,unsuitable,0.1321,0.4698,0.6551,net_loss,echo_sounder,0.2454,0.7246,0.1577,ok
 H716,Solleftea,unsuitable,0.1166,0.2315,0.7506,net_loss,echo_sounder,0.1429,0.7879,0.0454,ok
-H517,Olidan Olidan Hydroelectric Power Plant Sweden - Olidan Hydroelectric Power Plant Sweden,unsuitable,0.0838,0.084,1.0,uncertain,operating_log,0.1433,0.8154,0.6041,ok
 H628,Svarthalsforsens,unsuitable,0.0413,0.4655,0.5046,net_loss,echo_sounder,0.0939,0.9129,0.0138,ok
 H641,Gammelänge,unsuitable,0.0336,0.4654,0.4825,net_loss,echo_sounder,0.0771,0.9404,0.6532,ok
 H307,Bergeforsen Bergeforsen Hydroelectric Power Station Sweden - Bergeforsen Hydroelectric Power Station Sweden,unsuitable,0.0289,0.0377,0.9969,net_loss,echo_sounder,0.0699,0.9568,0.0382,ok
