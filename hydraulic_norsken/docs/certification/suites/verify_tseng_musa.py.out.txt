@@ -1,0 +1,51 @@
+PASS  A  eq. 10 printed = eq. 4 + eq. 9 rearranged (sympy residual): 0.000e+00 (tol 0e+00)
+      Table 1 Hill et al.: eq. 10 gives 0.182 %, paper 0.18 %
+      Table 1 Chamorro et al.: eq. 10 gives 0.032 %, paper 0.03 %
+      Table 1 Gunawan et al.: eq. 10 gives 0.655 %, paper 0.66 %
+      Table 1 Kartezhnikova & Ravens: eq. 10 gives 0.359 %, paper 0.36 %
+PASS  B  eq. 10 reproduces Table 1 modeled dh/h0 (max abs diff, percentage points; table rounds to 0.01): 4.825e-03 (tol 6e-03)
+PASS  C  Tseng & Musa eq. 10 vs Houlsby cubic (Hunt eq. 14), same physical state (relative): 8.172e-12 (tol 1e-09)
+PASS  D  eq. 7 at eps = 0 vs G&C abstract (useful 2/3): 0.000e+00 (tol 1e-15)
+PASS  D  eq. 7 at eps = 1 vs G&C abstract (useful 1/3): 0.000e+00 (tol 1e-15)
+      between the end points eq. 7 is NOT VERIFIED against Garrett & Cummins (full text not read)
+PASS  E  linearised eq. 10: dh/h0 = K Fr^2 / (2 (1 - Fr^2)): 0.000e+00 (tol 0e+00)
+PASS  E  linearised eq. 15 = 1 / [eta C_T / (C_P (1 - Fr^2))] with C_T = (3/2) c_p (1 + eps): 0.000e+00 (tol 0e+00)
+      Tseng & Musa implied C_T / C_P = 1.500 at eps = 0.0; ours 0.8 / 0.35 = 2.286; Betz (8/9)/(16/27) = 1.500
+      Tseng & Musa implied C_T / C_P = 1.575 at eps = 0.05; ours 0.8 / 0.35 = 2.286; Betz (8/9)/(16/27) = 1.500
+      Tseng & Musa implied C_T / C_P = 1.800 at eps = 0.2; ours 0.8 / 0.35 = 2.286; Betz (8/9)/(16/27) = 1.500
+      Fig. 5a range (c_p 0.45, eta 0.85, Fr 0.05-0.4, eps 0.01-0.2): gain/loss 0.547 to 0.775
+PASS  F  max gain/loss at the dam vs text 'approximately 0.78': -5.396e-03 (tol 1e-02)
+PASS  F  eta = 1, small Fr and eps -> 2/3 (text): -1.333e-04 (tol 1e-03)
+      Fig. 5b point (Fr 0.01, eps 0.5 %, eta 1): 0.6633
+      Fig. 6 (Fr 0.3, S 0.0005, c_p 0.45, eta 0.85) eps 0.05: break-even dL/h0 = 235, 5 % recovery 1820; linear L ln R = 234
+      Fig. 6 (Fr 0.3, S 0.0005, c_p 0.45, eta 0.85) eps 0.10: break-even dL/h0 = 265, 5 % recovery 1822; linear L ln R = 262
+      Fig. 6 (Fr 0.3, S 0.0005, c_p 0.45, eta 0.85) eps 0.15: break-even dL/h0 = 294, 5 % recovery 1825; linear L ln R = 289
+      Fig. 6 (Fr 0.3, S 0.0005, c_p 0.45, eta 0.85) eps 0.20: break-even dL/h0 = 321, 5 % recovery 1828; linear L ln R = 315
+PASS  G  Fig. 6b break-even within the plotted 100-500 window and ordered by eps (read from figure ~230-330): 0.000e+00 (tol 0e+00)
+      Fig. 7 Fr 0.2, S 0.0002: 5 % recovery dL/h0 = 4801 (text ~4800); break-even 682
+PASS  G  Fig. 7 Fr 0.2: 5 % recovery vs text (relative): 2.043e-04 (tol 1e-01)
+      Fig. 7 Fr 0.3, S 0.00045: 5 % recovery dL/h0 = 2028 (text ~2000); break-even 326
+PASS  G  Fig. 7 Fr 0.3: 5 % recovery vs text (relative): 1.387e-02 (tol 1e-01)
+      Fig. 7 Fr 0.4, S 0.0008: 5 % recovery dL/h0 = 1058 (text ~1000); break-even 200
+PASS  G  Fig. 7 Fr 0.4: 5 % recovery vs text (relative): 5.782e-02 (tol 1e-01)
+      Wanapum: our integration of eqs. 11-12 gives 5 % recovery at dL/h0 = 7487 (71.7 km), break-even 795 (7.61 km); paper text: 'zero loss' at ~3000 (28.74 km); ratio ours/paper 2.50
+      Wanapum: under eqs. 11-12, 30 % of the rise still remains at the paper's quoted 'zero loss' distance
+      Priest Rapids: our integration of eqs. 11-12 gives 5 % recovery at dL/h0 = 719 (4.2 km), break-even 128 (0.74 km); paper text: 'zero loss' at ~300 (1.74 km); ratio ours/paper 2.40
+      Priest Rapids: under eqs. 11-12, 29 % of the rise still remains at the paper's quoted 'zero loss' distance
+
+      SeaPattern threshold: h 5 m, U 1.3 m/s (Fr 0.186), uniform wide channel at normal depth, blockage 5 %
+      n 0.025: S 1.24e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | chezy  : rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.926, break-even 5.0 km
+      n 0.025: S 1.24e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | manning: rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.918, break-even 4.5 km
+      n 0.025: S 1.24e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | chezy  : rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.926, break-even 9.9 km
+      n 0.025: S 1.24e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | manning: rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.918, break-even 8.9 km
+      n 0.03: S 1.78e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | chezy  : rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.895, break-even 3.5 km
+      n 0.03: S 1.78e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | manning: rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.885, break-even 3.1 km
+      n 0.03: S 1.78e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | chezy  : rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.895, break-even 6.9 km
+      n 0.03: S 1.78e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | manning: rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.885, break-even 6.2 km
+      n 0.035: S 2.42e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | chezy  : rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.860, break-even 2.6 km
+      n 0.035: S 2.42e-04 | Tseng & Musa closure, c_p 0.35, eta 0.9  | manning: rise 2.5 mm, at dam ratio loss/gain 1.47, transmitted from 1 km 0.846, break-even 2.3 km
+      n 0.035: S 2.42e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | chezy  : rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.860, break-even 5.0 km
+      n 0.035: S 2.42e-04 | ours, C_T 0.8, C_P 0.35, eta 0.9         | manning: rise 3.6 mm, at dam ratio loss/gain 2.13, transmitted from 1 km 0.846, break-even 4.5 km
+PASS  I  Manning integration reproduces VERIFICATION.md 0.8849 at 1 km (n 0.03, 1 cm rise): -2.275e-05 (tol 2e-04)
+
+14 pass, 0 fail

@@ -1,0 +1,684 @@
+{
+ "format": "easyplotter.slaides-chart",
+ "formatVersion": 1,
+ "createChartArguments": {
+  "slide": "current",
+  "chart": {
+   "kind": "line",
+   "data": [
+    {
+     "Distance of the turbine row below the outlet (km)": 0,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.46808,
+     "Measured rotor (Gaurier 2020), 2.03": 1.89219,
+     "Team assumption, 0.8/0.35": 2.13055
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.45016,
+     "Measured rotor (Gaurier 2020), 2.03": 1.8691,
+     "Team assumption, 0.8/0.35": 2.10454
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.43246,
+     "Measured rotor (Gaurier 2020), 2.03": 1.84628,
+     "Team assumption, 0.8/0.35": 2.07885
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.41497,
+     "Measured rotor (Gaurier 2020), 2.03": 1.82374,
+     "Team assumption, 0.8/0.35": 2.05347
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.3977,
+     "Measured rotor (Gaurier 2020), 2.03": 1.80147,
+     "Team assumption, 0.8/0.35": 2.0284
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.38063,
+     "Measured rotor (Gaurier 2020), 2.03": 1.77948,
+     "Team assumption, 0.8/0.35": 2.00364
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.36378,
+     "Measured rotor (Gaurier 2020), 2.03": 1.75776,
+     "Team assumption, 0.8/0.35": 1.97918
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.34713,
+     "Measured rotor (Gaurier 2020), 2.03": 1.7363,
+     "Team assumption, 0.8/0.35": 1.95502
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.33068,
+     "Measured rotor (Gaurier 2020), 2.03": 1.7151,
+     "Team assumption, 0.8/0.35": 1.93115
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 0.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.31444,
+     "Measured rotor (Gaurier 2020), 2.03": 1.69417,
+     "Team assumption, 0.8/0.35": 1.90758
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.29839,
+     "Measured rotor (Gaurier 2020), 2.03": 1.67348,
+     "Team assumption, 0.8/0.35": 1.88429
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.28254,
+     "Measured rotor (Gaurier 2020), 2.03": 1.65305,
+     "Team assumption, 0.8/0.35": 1.86128
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.26688,
+     "Measured rotor (Gaurier 2020), 2.03": 1.63287,
+     "Team assumption, 0.8/0.35": 1.83856
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.25142,
+     "Measured rotor (Gaurier 2020), 2.03": 1.61294,
+     "Team assumption, 0.8/0.35": 1.81612
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.23614,
+     "Measured rotor (Gaurier 2020), 2.03": 1.59325,
+     "Team assumption, 0.8/0.35": 1.79395
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.22105,
+     "Measured rotor (Gaurier 2020), 2.03": 1.5738,
+     "Team assumption, 0.8/0.35": 1.77205
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.20614,
+     "Measured rotor (Gaurier 2020), 2.03": 1.55459,
+     "Team assumption, 0.8/0.35": 1.75041
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.19142,
+     "Measured rotor (Gaurier 2020), 2.03": 1.53561,
+     "Team assumption, 0.8/0.35": 1.72904
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.17687,
+     "Measured rotor (Gaurier 2020), 2.03": 1.51686,
+     "Team assumption, 0.8/0.35": 1.70794
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 1.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.16251,
+     "Measured rotor (Gaurier 2020), 2.03": 1.49834,
+     "Team assumption, 0.8/0.35": 1.68709
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.14832,
+     "Measured rotor (Gaurier 2020), 2.03": 1.48005,
+     "Team assumption, 0.8/0.35": 1.66649
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.1343,
+     "Measured rotor (Gaurier 2020), 2.03": 1.46198,
+     "Team assumption, 0.8/0.35": 1.64615
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.12045,
+     "Measured rotor (Gaurier 2020), 2.03": 1.44414,
+     "Team assumption, 0.8/0.35": 1.62605
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.10677,
+     "Measured rotor (Gaurier 2020), 2.03": 1.42651,
+     "Team assumption, 0.8/0.35": 1.6062
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.09326,
+     "Measured rotor (Gaurier 2020), 2.03": 1.40909,
+     "Team assumption, 0.8/0.35": 1.58659
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.07991,
+     "Measured rotor (Gaurier 2020), 2.03": 1.39189,
+     "Team assumption, 0.8/0.35": 1.56722
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.06673,
+     "Measured rotor (Gaurier 2020), 2.03": 1.3749,
+     "Team assumption, 0.8/0.35": 1.54809
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.05371,
+     "Measured rotor (Gaurier 2020), 2.03": 1.35811,
+     "Team assumption, 0.8/0.35": 1.52919
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.04084,
+     "Measured rotor (Gaurier 2020), 2.03": 1.34153,
+     "Team assumption, 0.8/0.35": 1.51052
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 2.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.02814,
+     "Measured rotor (Gaurier 2020), 2.03": 1.32516,
+     "Team assumption, 0.8/0.35": 1.49208
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.01559,
+     "Measured rotor (Gaurier 2020), 2.03": 1.30898,
+     "Team assumption, 0.8/0.35": 1.47387
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 1.00319,
+     "Measured rotor (Gaurier 2020), 2.03": 1.293,
+     "Team assumption, 0.8/0.35": 1.45587
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.990941,
+     "Measured rotor (Gaurier 2020), 2.03": 1.27721,
+     "Team assumption, 0.8/0.35": 1.4381
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.978844,
+     "Measured rotor (Gaurier 2020), 2.03": 1.26162,
+     "Team assumption, 0.8/0.35": 1.42054
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.966895,
+     "Measured rotor (Gaurier 2020), 2.03": 1.24622,
+     "Team assumption, 0.8/0.35": 1.4032
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.955091,
+     "Measured rotor (Gaurier 2020), 2.03": 1.23101,
+     "Team assumption, 0.8/0.35": 1.38607
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.943431,
+     "Measured rotor (Gaurier 2020), 2.03": 1.21598,
+     "Team assumption, 0.8/0.35": 1.36915
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.931914,
+     "Measured rotor (Gaurier 2020), 2.03": 1.20113,
+     "Team assumption, 0.8/0.35": 1.35244
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.920537,
+     "Measured rotor (Gaurier 2020), 2.03": 1.18647,
+     "Team assumption, 0.8/0.35": 1.33593
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 3.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.909299,
+     "Measured rotor (Gaurier 2020), 2.03": 1.17199,
+     "Team assumption, 0.8/0.35": 1.31962
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.898199,
+     "Measured rotor (Gaurier 2020), 2.03": 1.15768,
+     "Team assumption, 0.8/0.35": 1.30351
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.887234,
+     "Measured rotor (Gaurier 2020), 2.03": 1.14355,
+     "Team assumption, 0.8/0.35": 1.2876
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.876402,
+     "Measured rotor (Gaurier 2020), 2.03": 1.12959,
+     "Team assumption, 0.8/0.35": 1.27188
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.865703,
+     "Measured rotor (Gaurier 2020), 2.03": 1.1158,
+     "Team assumption, 0.8/0.35": 1.25635
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.855135,
+     "Measured rotor (Gaurier 2020), 2.03": 1.10217,
+     "Team assumption, 0.8/0.35": 1.24101
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.844695,
+     "Measured rotor (Gaurier 2020), 2.03": 1.08872,
+     "Team assumption, 0.8/0.35": 1.22586
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.834384,
+     "Measured rotor (Gaurier 2020), 2.03": 1.07543,
+     "Team assumption, 0.8/0.35": 1.2109
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.824197,
+     "Measured rotor (Gaurier 2020), 2.03": 1.0623,
+     "Team assumption, 0.8/0.35": 1.19611
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.814136,
+     "Measured rotor (Gaurier 2020), 2.03": 1.04933,
+     "Team assumption, 0.8/0.35": 1.18151
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 4.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.804197,
+     "Measured rotor (Gaurier 2020), 2.03": 1.03652,
+     "Team assumption, 0.8/0.35": 1.16709
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.794379,
+     "Measured rotor (Gaurier 2020), 2.03": 1.02387,
+     "Team assumption, 0.8/0.35": 1.15284
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.784682,
+     "Measured rotor (Gaurier 2020), 2.03": 1.01137,
+     "Team assumption, 0.8/0.35": 1.13877
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.775102,
+     "Measured rotor (Gaurier 2020), 2.03": 0.999021,
+     "Team assumption, 0.8/0.35": 1.12487
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.76564,
+     "Measured rotor (Gaurier 2020), 2.03": 0.986825,
+     "Team assumption, 0.8/0.35": 1.11113
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.756293,
+     "Measured rotor (Gaurier 2020), 2.03": 0.974778,
+     "Team assumption, 0.8/0.35": 1.09757
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.74706,
+     "Measured rotor (Gaurier 2020), 2.03": 0.962878,
+     "Team assumption, 0.8/0.35": 1.08417
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.73794,
+     "Measured rotor (Gaurier 2020), 2.03": 0.951123,
+     "Team assumption, 0.8/0.35": 1.07093
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.728932,
+     "Measured rotor (Gaurier 2020), 2.03": 0.939512,
+     "Team assumption, 0.8/0.35": 1.05786
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.720033,
+     "Measured rotor (Gaurier 2020), 2.03": 0.928042,
+     "Team assumption, 0.8/0.35": 1.04495
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 5.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.711243,
+     "Measured rotor (Gaurier 2020), 2.03": 0.916713,
+     "Team assumption, 0.8/0.35": 1.03219
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.70256,
+     "Measured rotor (Gaurier 2020), 2.03": 0.905522,
+     "Team assumption, 0.8/0.35": 1.01959
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.693983,
+     "Measured rotor (Gaurier 2020), 2.03": 0.894467,
+     "Team assumption, 0.8/0.35": 1.00714
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.685511,
+     "Measured rotor (Gaurier 2020), 2.03": 0.883548,
+     "Team assumption, 0.8/0.35": 0.994846
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.677143,
+     "Measured rotor (Gaurier 2020), 2.03": 0.872761,
+     "Team assumption, 0.8/0.35": 0.982701
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.668876,
+     "Measured rotor (Gaurier 2020), 2.03": 0.862107,
+     "Team assumption, 0.8/0.35": 0.970704
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.66071,
+     "Measured rotor (Gaurier 2020), 2.03": 0.851582,
+     "Team assumption, 0.8/0.35": 0.958854
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.652645,
+     "Measured rotor (Gaurier 2020), 2.03": 0.841186,
+     "Team assumption, 0.8/0.35": 0.947149
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.644677,
+     "Measured rotor (Gaurier 2020), 2.03": 0.830917,
+     "Team assumption, 0.8/0.35": 0.935586
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.636807,
+     "Measured rotor (Gaurier 2020), 2.03": 0.820773,
+     "Team assumption, 0.8/0.35": 0.924164
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 6.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.629033,
+     "Measured rotor (Gaurier 2020), 2.03": 0.810754,
+     "Team assumption, 0.8/0.35": 0.912882
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.621354,
+     "Measured rotor (Gaurier 2020), 2.03": 0.800856,
+     "Team assumption, 0.8/0.35": 0.901738
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.613768,
+     "Measured rotor (Gaurier 2020), 2.03": 0.791079,
+     "Team assumption, 0.8/0.35": 0.89073
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.606276,
+     "Measured rotor (Gaurier 2020), 2.03": 0.781422,
+     "Team assumption, 0.8/0.35": 0.879856
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.598874,
+     "Measured rotor (Gaurier 2020), 2.03": 0.771882,
+     "Team assumption, 0.8/0.35": 0.869114
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.591563,
+     "Measured rotor (Gaurier 2020), 2.03": 0.762459,
+     "Team assumption, 0.8/0.35": 0.858504
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.584341,
+     "Measured rotor (Gaurier 2020), 2.03": 0.753151,
+     "Team assumption, 0.8/0.35": 0.848024
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.577208,
+     "Measured rotor (Gaurier 2020), 2.03": 0.743957,
+     "Team assumption, 0.8/0.35": 0.837671
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.570161,
+     "Measured rotor (Gaurier 2020), 2.03": 0.734875,
+     "Team assumption, 0.8/0.35": 0.827445
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.563201,
+     "Measured rotor (Gaurier 2020), 2.03": 0.725903,
+     "Team assumption, 0.8/0.35": 0.817344
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 7.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.556325,
+     "Measured rotor (Gaurier 2020), 2.03": 0.717042,
+     "Team assumption, 0.8/0.35": 0.807366
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.549534,
+     "Measured rotor (Gaurier 2020), 2.03": 0.708288,
+     "Team assumption, 0.8/0.35": 0.797509
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.542825,
+     "Measured rotor (Gaurier 2020), 2.03": 0.699641,
+     "Team assumption, 0.8/0.35": 0.787774
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.536198,
+     "Measured rotor (Gaurier 2020), 2.03": 0.6911,
+     "Team assumption, 0.8/0.35": 0.778156
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.529653,
+     "Measured rotor (Gaurier 2020), 2.03": 0.682663,
+     "Team assumption, 0.8/0.35": 0.768657
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.523187,
+     "Measured rotor (Gaurier 2020), 2.03": 0.674329,
+     "Team assumption, 0.8/0.35": 0.759273
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.5168,
+     "Measured rotor (Gaurier 2020), 2.03": 0.666097,
+     "Team assumption, 0.8/0.35": 0.750004
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.510491,
+     "Measured rotor (Gaurier 2020), 2.03": 0.657966,
+     "Team assumption, 0.8/0.35": 0.740848
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.504259,
+     "Measured rotor (Gaurier 2020), 2.03": 0.649933,
+     "Team assumption, 0.8/0.35": 0.731804
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.498103,
+     "Measured rotor (Gaurier 2020), 2.03": 0.641999,
+     "Team assumption, 0.8/0.35": 0.72287
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 8.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.492022,
+     "Measured rotor (Gaurier 2020), 2.03": 0.634162,
+     "Team assumption, 0.8/0.35": 0.714045
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.486015,
+     "Measured rotor (Gaurier 2020), 2.03": 0.62642,
+     "Team assumption, 0.8/0.35": 0.705328
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.1,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.480082,
+     "Measured rotor (Gaurier 2020), 2.03": 0.618772,
+     "Team assumption, 0.8/0.35": 0.696718
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.2,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.474221,
+     "Measured rotor (Gaurier 2020), 2.03": 0.611219,
+     "Team assumption, 0.8/0.35": 0.688212
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.3,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.468432,
+     "Measured rotor (Gaurier 2020), 2.03": 0.603757,
+     "Team assumption, 0.8/0.35": 0.679811
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.4,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.462713,
+     "Measured rotor (Gaurier 2020), 2.03": 0.596386,
+     "Team assumption, 0.8/0.35": 0.671512
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.5,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.457065,
+     "Measured rotor (Gaurier 2020), 2.03": 0.589106,
+     "Team assumption, 0.8/0.35": 0.663314
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.6,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.451485,
+     "Measured rotor (Gaurier 2020), 2.03": 0.581914,
+     "Team assumption, 0.8/0.35": 0.655216
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.7,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.445973,
+     "Measured rotor (Gaurier 2020), 2.03": 0.57481,
+     "Team assumption, 0.8/0.35": 0.647217
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.8,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.440529,
+     "Measured rotor (Gaurier 2020), 2.03": 0.567793,
+     "Team assumption, 0.8/0.35": 0.639316
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 9.9,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.435151,
+     "Measured rotor (Gaurier 2020), 2.03": 0.560861,
+     "Team assumption, 0.8/0.35": 0.631512
+    },
+    {
+     "Distance of the turbine row below the outlet (km)": 10,
+     "Ideal rotor (Tseng & Musa), C_T/C_P 1.58": 0.429839,
+     "Measured rotor (Gaurier 2020), 2.03": 0.554014,
+     "Team assumption, 0.8/0.35": 0.623802
+    }
+   ],
+   "xKey": "Distance of the turbine row below the outlet (km)",
+   "series": [
+    "Ideal rotor (Tseng & Musa), C_T/C_P 1.58",
+    "Measured rotor (Gaurier 2020), 2.03",
+    "Team assumption, 0.8/0.35"
+   ],
+   "xAxis": {
+    "scale": "linear",
+    "label": "Distance of the turbine row below the outlet (km)"
+   },
+   "yAxes": [
+    {
+     "id": "primary",
+     "side": "left",
+     "scale": "linear",
+     "label": "Plant loss / turbine gain"
+    }
+   ],
+   "seriesOptions": [
+    {
+     "key": "Ideal rotor (Tseng & Musa), C_T/C_P 1.58",
+     "color": "#1f77b4",
+     "strokeWidth": 2
+    },
+    {
+     "key": "Measured rotor (Gaurier 2020), 2.03",
+     "color": "#d62728",
+     "strokeWidth": 2
+    },
+    {
+     "key": "Team assumption, 0.8/0.35",
+     "color": "#2ca02c",
+     "strokeWidth": 2
+    }
+   ],
+   "title": "Plant loss over turbine gain, by distance from the outlet",
+   "showLegend": true,
+   "showGrid": true
+  },
+  "bbox": {
+   "x": 160,
+   "y": 200,
+   "w": 1600,
+   "h": 760
+  }
+ },
+ "citation": {
+  "fileId": "easyplotter:recipe:e4eff427",
+  "quote": "EasyPlotter figure export v1 (3 series, 101 rows)",
+  "contentHash": "fnv1a32:f1ce6905"
+ },
+ "provenance": {
+  "generator": "easyplotter",
+  "version": 1,
+  "recipeId": "recipe:e4eff427",
+  "contentHash": "fnv1a32:f1ce6905",
+  "sceneId": "easyplotter-figure-hn-f1-loss-over-gain"
+ },
+ "alignment": "shared-x",
+ "decimation": {
+  "applied": false,
+  "method": "min-max-buckets",
+  "maxPoints": 2000,
+  "inputRows": 101,
+  "outputRows": 101
+ },
+ "droppedRows": 0,
+ "warnings": []
+}

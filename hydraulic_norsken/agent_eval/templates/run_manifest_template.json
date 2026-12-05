@@ -1,0 +1,30 @@
+{
+  "task_id": "<TASK_ID>",
+  "site_id": "<SITE_ID>",
+  "task_prompt_sha256": "<SHA256>",
+  "benchmark_sha256": "<SHA256>",
+  "registered_before_agents_started": true,
+  "agents": [
+    {
+      "agent_id": "agent_a",
+      "base_model_and_version": "<record exact version>",
+      "tools_available": ["<same tool list for each agent>"],
+      "started_at_utc": "<ISO-8601>",
+      "deadline_utc": "<ISO-8601>",
+      "finished_at_utc": "<ISO-8601>",
+      "raw_report": "<path>"
+    },
+    {
+      "agent_id": "agent_b",
+      "base_model_and_version": "<record exact version>",
+      "tools_available": ["<same tool list for each agent>"],
+      "started_at_utc": "<ISO-8601>",
+      "deadline_utc": "<ISO-8601>",
+      "finished_at_utc": "<ISO-8601>",
+      "raw_report": "<path>"
+    }
+  ],
+  "verifier_id": "<independent verifier>",
+  "weights_sha256": "<SHA256>",
+  "notes": []
+}

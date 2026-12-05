@@ -1,0 +1,66 @@
+{
+  "site_id": "H737",
+  "claims": [
+    {
+      "claim": "Edsele kraftverk is identified in court documents as being on Faxälven in Sollefteå municipality; local project metadata should distinguish local river from wider catchment.",
+      "status": "direct",
+      "source_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "evidence": "2025 court notice names Edsele vattenkraftverk i Faxälven, Sollefteå kommun.",
+      "confidence": 0.99
+    },
+    {
+      "claim": "SMHI inventory has a hydrological point named Faxälven vid Edsele kraftverk; it supports local river identification but not actual tailrace coordinates.",
+      "status": "direct",
+      "source_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf",
+      "evidence": "Inventory lists the hydrological point with mapped location and catchment area.",
+      "confidence": 0.96
+    },
+    {
+      "claim": "The plant is regulated and affected by upstream short-term regulation. The court notice states 270 m³/s technical turbine flow, a then-applicable 240 m³/s conditional legal limit, and an application to change the range to 50–270 m³/s.",
+      "status": "direct",
+      "source_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "evidence": "Court notice describes technical flow, conditional limit and requested change; this is an application notice.",
+      "confidence": 0.98
+    },
+    {
+      "claim": "The plant is dammed and regulated at Edsele; these facts do not specify downstream boundary level.",
+      "status": "direct",
+      "source_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf",
+      "evidence": "SMHI describes Faxälven as regulated and dammed at Edsele kraftverk.",
+      "confidence": 0.95
+    },
+    {
+      "claim": "The 2025 court notice says case records including the submitted EIA were available from the court and municipality; their contents were not checked.",
+      "status": "direct",
+      "source_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "evidence": "Notice says case papers were available at Östersund court and Sollefteå municipality.",
+      "confidence": 0.97
+    },
+    {
+      "claim": "A historical flood-mapping report has modeled Faxälven cross-sections digitized from 1:50,000 maps with elevations from Lantmäteriet height data; preliminary lead, not verified modern survey.",
+      "status": "direct",
+      "source_url": "https://www.mcf.se/siteassets/dokument/amnesomraden/skydd-mot-olyckor-och-farliga-amnen/naturolyckor-och-klimat/oversvamning/oversvamningskartering-vattendrag---framstallda-fore-2013/faxalven-2003.pdf",
+      "evidence": "Report describes cross-section mapping and height-data sources.",
+      "confidence": 0.94
+    },
+    {
+      "claim": "Exact tailrace outlet and measured downstream-stage series remain unverified; court exhibits were not checked.",
+      "status": "unknown",
+      "confidence": 0.9
+    },
+    {
+      "claim": "Current legal operating limit after the 2025 application is unverified; the notice is not a later judgment.",
+      "status": "unknown",
+      "confidence": 0.97
+    }
+  ],
+  "unknowns": [
+    "Surveyed outlet/tailrace coordinates and receiving reach",
+    "Measured bathymetry, cross-sections and bed slope over 1 km",
+    "Downstream stage or pool-level series and stage response",
+    "Actual hourly turbine flow and operating/generation records",
+    "Whether subid 14633 matches the discharge reach",
+    "Outcome and current conditions of case M 1666-25"
+  ],
+  "method_note": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series."
+}

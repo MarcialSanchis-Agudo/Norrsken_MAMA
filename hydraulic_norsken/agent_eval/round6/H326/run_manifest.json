@@ -1,0 +1,97 @@
+{
+  "task_id": "H326-SOURCE-R6",
+  "site_id": "H326",
+  "agents": [
+    {
+      "agent_id": "agent_a",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 10:05:08 UTC",
+      "finished_at_utc": "2026-12-05 10:06:37 UTC",
+      "raw_report": "raw/agent_a.json",
+      "cli_log": "runs/agent_a.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.4382947,
+      "dropped_flags": [],
+      "is_error": false,
+      "web_searches": 4,
+      "pages_opened": 10,
+      "opened_urls": [
+        "https://powerplants.vattenfall.com/sv/forsmo/",
+        "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "https://vattenkraft.info/?what=%C3%85ngerman%C3%A4lven",
+        "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/historia",
+        "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf",
+        "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+        "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+        "https://cdn.abicart.com/shop/9098/art95/10527395-397675-1835.pdf",
+        "https://en.wikipedia.org/wiki/Moforsen_Hydroelectric_Power_Station"
+      ],
+      "direct_claims_citing_unopened_url": []
+    },
+    {
+      "agent_id": "agent_b",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 10:05:08 UTC",
+      "finished_at_utc": "2026-12-05 10:06:29 UTC",
+      "raw_report": "raw/agent_b.json",
+      "cli_log": "runs/agent_b.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.4848021,
+      "dropped_flags": [],
+      "is_error": false,
+      "web_searches": 5,
+      "pages_opened": 8,
+      "opened_urls": [
+        "https://powerplants.vattenfall.com/sv/forsmo/",
+        "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+        "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+        "https://vattenkraft.info/?what=Forsmo&where=kraftverk",
+        "https://docplayer.se/185843621-Angermanalvsprojektet.html",
+        "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf"
+      ],
+      "direct_claims_citing_unopened_url": []
+    }
+  ],
+  "task_sha256": "9459bf0de8c1fa548f160636de3ec12cacae23d49c826b3153841153eb0b7b10",
+  "benchmark_sha256": "418115feec782afec821fc9f597dc34f6d6289091806929fbd77a20e02df11a4",
+  "runner": "agent_eval/run_claude_research.py (Claude Code, non-interactive)",
+  "claim_verifier": {
+    "verifier_id": "independent_verifier",
+    "started_at_utc": "2026-12-05 10:09:39 UTC",
+    "finished_at_utc": "2026-12-05 10:10:19 UTC",
+    "cost_usd": 0.28262259999999995,
+    "schema_errors": [],
+    "unjudged": [],
+    "web_searches": 1,
+    "pages_opened": 8,
+    "opened_urls": [
+      "https://powerplants.vattenfall.com/sv/forsmo/",
+      "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "https://vattenkraft.info/?what=%C3%85ngerman%C3%A4lven",
+      "https://en.wikipedia.org/wiki/Moforsen_Hydroelectric_Power_Station",
+      "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/historia",
+      "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf"
+    ],
+    "verdicts_without_opening_the_url": [],
+    "downgraded_to_unverifiable": []
+  }
+}

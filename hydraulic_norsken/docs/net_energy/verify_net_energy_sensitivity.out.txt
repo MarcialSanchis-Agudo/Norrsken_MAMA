@@ -1,0 +1,35 @@
+PASS  1  repository solver (tangent-linear), free outfall, n 0.03, from 1 km vs VERIFICATION.md linear 0.8844: 1.374e-05 (tol 2e-04)
+      pool 0.0 m above normal depth: depth at turbine 5.00 m, U 1.30 m/s, transmitted from 1 km 0.884, local decay length 8 km
+      pool 0.5 m above normal depth: depth at turbine 5.50 m, U 1.18 m/s, transmitted from 1 km 0.922, local decay length 12 km
+      pool 1.0 m above normal depth: depth at turbine 6.00 m, U 1.08 m/s, transmitted from 1 km 0.946, local decay length 18 km
+      pool 2.0 m above normal depth: depth at turbine 7.00 m, U 0.93 m/s, transmitted from 1 km 0.972, local decay length 36 km
+      pool 4.0 m above normal depth: depth at turbine 9.00 m, U 0.72 m/s, transmitted from 1 km 0.991, local decay length 107 km
+      free outfall, n 0.025: transmitted from 1 km 0.918
+      free outfall, n 0.04: transmitted from 1 km 0.804
+      ideal disc C_T/C_P at a = 0.05 and 1/3: [1.05263158 1.5       ]
+      baseline R at 1 km = 1.607 (eta 0.9, C_T/C_P 0.8/0.35, thalweg factor 1/1.1725, Fr 0.186, T 0.884)
+      k    1.575-2.714: R 1.11 to 1.91  (|ln ratio| 0.54)
+      T    0.804-1.000: R 1.46 to 1.82  (|ln ratio| 0.22)
+      Uu0  0.853-1.000: R 1.61 to 1.88  (|ln ratio| 0.16)
+      eta  0.850-0.950: R 1.52 to 1.70  (|ln ratio| 0.11)
+      Fr   0.100-0.300: R 1.57 to 1.71  (|ln ratio| 0.08)
+      all favourable at once (ideal max-power rotor, thalweg, n 0.040, eta 0.85, Fr 0.1): R at 1 km = 0.93
+      with the other baseline values, R < 1 at 1 km needs C_T / C_P < 1.42
+PASS  2  R is linear in C_T/C_P: doubling it doubles R: 0.000e+00 (tol 1e-12)
+      n 0.025: L 11.7 km | Tseng & Musa C_T 0.55 | U/u0 1.000: R0 1.46, break-even 4.5 km
+      n 0.025: L 11.7 km | Tseng & Musa C_T 0.55 | U/u0 0.853: R0 1.25, break-even 2.6 km
+      n 0.025: L 11.7 km | ours C_T 0.80 | U/u0 1.000: R0 2.13, break-even 8.9 km
+      n 0.025: L 11.7 km | ours C_T 0.80 | U/u0 0.853: R0 1.82, break-even 7.0 km
+      n 0.03: L 8.1 km | Tseng & Musa C_T 0.55 | U/u0 1.000: R0 1.46, break-even 3.1 km
+      n 0.03: L 8.1 km | Tseng & Musa C_T 0.55 | U/u0 0.853: R0 1.25, break-even 1.8 km
+      n 0.03: L 8.1 km | ours C_T 0.80 | U/u0 1.000: R0 2.13, break-even 6.2 km
+      n 0.03: L 8.1 km | ours C_T 0.80 | U/u0 0.853: R0 1.82, break-even 4.9 km
+      n 0.04: L 4.6 km | Tseng & Musa C_T 0.55 | U/u0 1.000: R0 1.46, break-even 1.7 km
+      n 0.04: L 4.6 km | Tseng & Musa C_T 0.55 | U/u0 0.853: R0 1.25, break-even 1.0 km
+      n 0.04: L 4.6 km | ours C_T 0.80 | U/u0 1.000: R0 2.13, break-even 3.5 km
+      n 0.04: L 4.6 km | ours C_T 0.80 | U/u0 0.853: R0 1.82, break-even 2.7 km
+      S0 5e-04 (steeper reach, same h and U): L 2.9 km, break-even 1.11-2.19 km
+      S0 1e-03 (steeper reach, same h and U): L 1.4 km, break-even 0.55-1.10 km
+      S0 2e-03 (steeper reach, same h and U): L 0.7 km, break-even 0.28-0.55 km
+
+2 pass, 0 fail

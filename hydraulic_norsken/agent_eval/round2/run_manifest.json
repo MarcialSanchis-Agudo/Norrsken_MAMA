@@ -1,0 +1,32 @@
+{
+  "task_id": "H737-SOURCE-COMP-002",
+  "agents": [
+    {
+      "agent_id": "round2_research_a",
+      "run_id": "round2a-2026-12-05",
+      "tool_reported": "Web search and direct source opens",
+      "base_model": "not recorded"
+    },
+    {
+      "agent_id": "round2_research_b",
+      "run_id": "2026-12-05-round2-b",
+      "tool_reported": "mcp__codex_apps__search_service_web_run",
+      "base_model": "not recorded"
+    }
+  ],
+  "same_task_and_baseline": true,
+  "baseline_subid": 14633,
+  "benchmark_registered_before_agents": true,
+  "benchmark_sha256": "68ff8db286d90e79467b0f63c4c28d6e42a7811b14427a2620c730cc27a81e7f",
+  "exact_started_finished_times": "not recorded",
+  "measured_time_limit": "not recorded",
+  "verifier": "round2_source_verifier",
+  "scorecard": "scorecard_round2.json",
+  "limitations": [
+    "one site",
+    "two agents",
+    "base models and measured time limit unknown",
+    "VISS PDF inaccessible during independent audit",
+    "official 2026 judgment/finality not located"
+  ]
+}

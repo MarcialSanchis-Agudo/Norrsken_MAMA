@@ -1,0 +1,27 @@
+{
+  "task_id": "H336-SOURCE-COMP-001",
+  "site_id": "H336",
+  "registered_at_utc": "2026-12-05 08:31:53 UTC",
+  "registered_before_agent_start": true,
+  "benchmarks": [
+    {
+      "benchmark_id": "RAMSELE_TUNNEL_RETURN",
+      "expected_finding": "SMHI Hydrologi 78 says Ramselesjön is regulated at Ramsele at the lake outlet, and turbine water is carried through a tunnel that discharges to Faxälven downstream of Vagnforsdammen; this does not give a surveyed tailrace coordinate.",
+      "reference_source": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+      "locator": "PDF p. 231, note 134"
+    },
+    {
+      "benchmark_id": "RAMSELE_BYPASS_RULES",
+      "expected_finding": "Länsstyrelsen/VISS plan says Ramsele is at Ramselesjön outlet, flow is routed through an underground tunnel and returned at Ramsele; the approximately 9 km natural channel has prescribed minimum flow 50 l/s in winter and 200 l/s in summer.",
+      "reference_source": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=12",
+      "locator": "PDF p. 12, Ramsele section"
+    }
+  ],
+  "weights": {
+    "claim_support": 0.45,
+    "topic_coverage": 0.15,
+    "unknown_handling": 0.15,
+    "benchmark_recall": 0.25,
+    "calibration_adjustment": 0.1
+  }
+}

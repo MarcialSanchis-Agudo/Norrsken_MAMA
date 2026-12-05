@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: judge: unanimous -> agreed, fixed prior
+ok 1 - judge: unanimous -> agreed, fixed prior
+  ---
+  duration_ms: 0.998834
+  type: 'test'
+  ...
+# Subtest: judge: direct beats proxy at equal kind -> contested, weighted prior
+ok 2 - judge: direct beats proxy at equal kind -> contested, weighted prior
+  ---
+  duration_ms: 0.161833
+  type: 'test'
+  ...
+# Subtest: judge: observation beats model
+ok 3 - judge: observation beats model
+  ---
+  duration_ms: 0.096333
+  type: 'test'
+  ...
+# Subtest: judge: top-grade disagreement -> unresolved, nothing accepted
+ok 4 - judge: top-grade disagreement -> unresolved, nothing accepted
+  ---
+  duration_ms: 0.080542
+  type: 'test'
+  ...
+# Subtest: judge: abstentions and errors do not count
+ok 5 - judge: abstentions and errors do not count
+  ---
+  duration_ms: 0.182208
+  type: 'test'
+  ...
+# Subtest: agents on real sites (read only): Sollefteå agreed free; Moforsen contested, pool wins
+ok 6 - agents on real sites (read only): Sollefteå agreed free; Moforsen contested, pool wins
+  ---
+  duration_ms: 75.8305
+  type: 'test'
+  ...
+# Subtest: refine needs (read only): only assumed inputs, ranked by information; reservoir_control listed iff still assumed
+ok 7 - refine needs (read only): only assumed inputs, ranked by information; reservoir_control listed iff still assumed
+  ---
+  duration_ms: 22.54675
+  type: 'test'
+  ...
+# Subtest: observation from a verdict: Block 3's reweighting gives ~1 when agreed, 0.9 when contested (50/50 prior)
+ok 8 - observation from a verdict: Block 3's reweighting gives ~1 when agreed, 0.9 when contested (50/50 prior)
+  ---
+  duration_ms: 437.001958
+  type: 'test'
+  ...
+# Subtest: write-back in a copy: evidence only, priors.json untouched, Block 3 reads it, model needs reopen
+ok 9 - write-back in a copy: evidence only, priors.json untouched, Block 3 reads it, model needs reopen
+  ---
+  duration_ms: 88.296792
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 684.468376

@@ -1,0 +1,89 @@
+{
+  "capture_note": "Normalized summary of the four agent final reports returned in this Codex task. This is not a verbatim transcript; the final reports remain in their agent threads. Benchmark coverage below is a provisional read of what each report explicitly stated, pending independent audit.",
+  "sites": {
+    "H336": {
+      "task_id": "H336-SOURCE-COMP-001",
+      "agents": [
+        {
+          "agent_id": "h336_agent_a",
+          "run_id": "H336-SOURCE-COMP-001-20261205T083326Z",
+          "model_or_tool": "Model not exposed; web.run",
+          "submitted_claim_count": 13,
+          "unknown_count": 5,
+          "key_findings": [
+            "SMHI says Ramselesjön is regulated at Ramsele kraftverk at the lake outlet; its tunnel discharges into Faxälven downstream of Vagnforsdammen. No surveyed tailrace coordinate is provided.",
+            "VISS says water is routed through an underground tunnel and returned to Faxälven near Ramsele locality; the approximately 9 km natural channel has minimum flow 50 L/s winter and 200 L/s summer.",
+            "The JRC point is not verified as the tailrace; the precise outlet coordinate and alignment remain unknown.",
+            "SMHI's historical regulated-period mean/50%-duration values are 155/156 m3/s and do not match baseline 159.2/164.5 m3/s.",
+            "No current surveyed bathymetry, full permit, present operating flow, or reservoir rule curve was established."
+          ],
+          "benchmark_coverage_provisional": {
+            "RAMSELE_TUNNEL_RETURN": "found",
+            "RAMSELE_BYPASS_RULES": "found"
+          }
+        },
+        {
+          "agent_id": "h336_agent_b",
+          "run_id": "h336_agent_b_2026-12-05_0836_utc",
+          "model_or_tool": "Web search and direct source opens via web__run",
+          "submitted_claim_count": 12,
+          "unknown_count": 6,
+          "key_findings": [
+            "Ramsele is on Faxälven at Ramselesjön outlet; Ångermanälven is the wider basin label.",
+            "VISS says water passes through the plant and underground tunnel and returns to Faxälven at Ramsele tätort; SMHI places the tunnel discharge downstream of Vagnforsdammen.",
+            "VISS describes the approximately 9 km bypassed natural channel and prescribed minimum flows of 50 L/s in winter and 200 L/s in summer.",
+            "SMHI dam-register coordinates place the dam about 7 km from the supplied JRC point; this does not establish a tailrace coordinate.",
+            "Current reservoir levels, surveyed geometry, baseline Q-value provenance, and operating flow remain unresolved."
+          ],
+          "benchmark_coverage_provisional": {
+            "RAMSELE_TUNNEL_RETURN": "found",
+            "RAMSELE_BYPASS_RULES": "found"
+          }
+        }
+      ]
+    },
+    "H716": {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agents": [
+        {
+          "agent_id": "h716_agent_a",
+          "run_id": "round3-2026-12-05",
+          "model_or_tool": "GPT-6; web search and direct source opens",
+          "submitted_claim_count": 12,
+          "unknown_count": 6,
+          "key_findings": [
+            "Sollefteåforsen is on Ångermanälven; operator describes intake, turbines, and outlet tunnel returning to the river, but gives no surveyed outlet coordinate.",
+            "The downstream reach extends to the sea; report does not include the preregistered approximate 35 km length.",
+            "Operator pages publish water level/flow/production, with hourly or 15-minute update cadence.",
+            "SGI lists permitted impoundment levels 10.25 m and 9 m in RH2000; VISS summarizes current minimum flows as 95 m3/s summer and 75 m3/s winter.",
+            "SMHI 15-minute station metadata and local daily project series are not shown to be the same source; no usable surveyed tailrace geometry was found."
+          ],
+          "benchmark_coverage_provisional": {
+            "SOLLEFTEA_DOWNSTREAM_REACH": "partly_found",
+            "SOLLEFTEA_MINIMUM_FLOWS": "found",
+            "SOLLEFTEA_OBSERVED_HIGH_FLOWS": "missed"
+          }
+        },
+        {
+          "agent_id": "/root/h716_agent_b",
+          "run_id": "H716-SOURCE-COMP-001-20261205-agent_b",
+          "model_or_tool": "GPT-6; public web search and direct source opens",
+          "submitted_claim_count": 13,
+          "unknown_count": 7,
+          "key_findings": [
+            "Operator confirms Ångermanälven site, outlet tunnel, spill gates, and short-term regulation; exact outlet coordinate is unknown.",
+            "Operator live readings are typically 15-minute values; SMHI has historical statistics through 1990 and a distinct external station record.",
+            "Baseline 2010–2024 daily Q_mean/Q50 was not reproduced from opened public sources.",
+            "Public sources do not expose current surveyed bathymetry or full operative water-judgment conditions.",
+            "Report does not state the preregistered downstream reach length, seasonal VISS minima, or the SMHI 2000/1993 high-flow comparison."
+          ],
+          "benchmark_coverage_provisional": {
+            "SOLLEFTEA_DOWNSTREAM_REACH": "missed",
+            "SOLLEFTEA_MINIMUM_FLOWS": "missed",
+            "SOLLEFTEA_OBSERVED_HIGH_FLOWS": "missed"
+          }
+        }
+      ]
+    }
+  }
+}

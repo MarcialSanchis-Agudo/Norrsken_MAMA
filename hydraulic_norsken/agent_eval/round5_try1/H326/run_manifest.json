@@ -1,0 +1,54 @@
+{
+  "task_id": "H326-SOURCE-20261205",
+  "site_id": "H326",
+  "agents": [
+    {
+      "agent_id": "agent_a",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 09:32:10 UTC",
+      "finished_at_utc": "2026-12-05 09:33:08 UTC",
+      "raw_report": "raw/agent_a.json",
+      "cli_log": "runs/agent_a.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.2977153,
+      "dropped_flags": [],
+      "is_error": false
+    },
+    {
+      "agent_id": "agent_b",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 09:32:10 UTC",
+      "finished_at_utc": "2026-12-05 09:32:59 UTC",
+      "raw_report": "raw/agent_b.json",
+      "cli_log": "runs/agent_b.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.22974409999999992,
+      "dropped_flags": [],
+      "is_error": false
+    }
+  ],
+  "task_sha256": "b240a40d0be271dd24571ab33418d17771c95575a1dfdf01a1f898b1b15820ab",
+  "runner": "agent_eval/run_claude_research.py (Claude Code, non-interactive)",
+  "claim_verifier": {
+    "verifier_id": "independent_verifier",
+    "started_at_utc": "2026-12-05 09:33:08 UTC",
+    "finished_at_utc": "2026-12-05 09:33:37 UTC",
+    "cost_usd": 0.19428330000000002,
+    "schema_errors": [],
+    "unjudged": []
+  }
+}

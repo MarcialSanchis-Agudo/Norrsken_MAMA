@@ -1,0 +1,23 @@
+Fr = 0.18561960598051838
+unit discharge q = U*h = 6.5 m2/s
+flow through 10 m wide zone = 65.0 m3/s
+Q50=100: max mean width for q>=6.5 -> 15 m ; mean U in 200 m x 5 m section = 0.10 m/s
+Q50=200: max mean width for q>=6.5 -> 31 m ; mean U in 200 m x 5 m section = 0.20 m/s
+Q50=500: max mean width for q>=6.5 -> 77 m ; mean U in 200 m x 5 m section = 0.50 m/s
+U=1.3: kinetic flux 1.10 kW/m2 ; at Cp=0.35 0.38 kW/m2
+U=1.5: kinetic flux 1.69 kW/m2 ; at Cp=0.35 0.59 kW/m2
+U=2.0: kinetic flux 4.00 kW/m2 ; at Cp=0.35 1.40 kW/m2
+U=2.5: kinetic flux 7.81 kW/m2 ; at Cp=0.35 2.73 kW/m2
+mean kW for 1 and 3 GWh/yr: 114.15525114155251 342.4657534246575
+n=0.025: Sf=1.24e-04, L_bw=11.7 km, fraction of stage rise reaching outlet from 1 km = 0.92
+n=0.03: Sf=1.78e-04, L_bw=8.1 km, fraction of stage rise reaching outlet from 1 km = 0.88
+n=0.035: Sf=2.42e-04, L_bw=6.0 km, fraction of stage rise reaching outlet from 1 km = 0.85
+d(rhs)/dh at h=hn: -10*S_0/(3*h_n*(Fr2 - 1))
+loss/gain = -C_T*eta/(C_P*(Fr2 - 1))
+Betz: CT/CP = 3/2
+CT=0.89,CP=0.59, eta=0.9 -> ratio 1.40; break-even transmitted fraction 0.72; needs x > 0.34 L_bw
+CT=0.80,CP=0.40, eta=0.9 -> ratio 1.86; break-even transmitted fraction 0.54; needs x > 0.62 L_bw
+CT=0.80,CP=0.35, eta=0.9 -> ratio 2.13; break-even transmitted fraction 0.47; needs x > 0.76 L_bw
+dh for CT=0.8, blockage 5%, U=1.5: 4.587155963302753 mm
+parabolic section: thalweg velocity / section-mean velocity = 1.1724796558899115 ; hmax/hmean = 1.5000750037501875
+GVF numeric: fraction of 1 cm rise remaining 1 km upstream = 0.8848772504882696  linearised exp(-x/L) = 0.884413796208646

@@ -1,0 +1,14 @@
+{
+  "task_id": "H326-SOURCE-R6",
+  "site_id": "H326",
+  "registered_before_agent_start": false,
+  "benchmarks": [],
+  "weights": {
+    "claim_support": 0.45,
+    "topic_coverage": 0.15,
+    "unknown_handling": 0.15,
+    "benchmark_recall": 0.25,
+    "calibration_adjustment": 0.1
+  },
+  "note": "No benchmarks were preregistered for this round, so benchmark_recall is 0 for every agent; compare agents only on the other components."
+}

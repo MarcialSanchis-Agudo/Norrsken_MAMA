@@ -1,0 +1,256 @@
+{
+  "task_id": "H336-SOURCE-COMP-001",
+  "agent_id": "h336_agent_a",
+  "run_id": "H336-SOURCE-COMP-001-20261205T083326Z",
+  "model_or_tool": "Model not exposed; web.run",
+  "claims": [
+    {
+      "id": "H336-A-001",
+      "topic": "river_location",
+      "text": "Ramsele kraftverk is on Faxälven, in the outlet of Ramselesjön. SMHI identifies station 38-2294 Ramsele KRV as being on Faxälven, associated with Ramselesjön, with a 6,050 km² catchment.",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=77",
+        "publisher": "SMHI",
+        "title": "Vattenföring i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 75; station 38-2294 RAMSELE KRV",
+        "supporting_paraphrase": "The station listing names Faxälven and Ramselesjön and reports a 6,050 km² catchment."
+      }
+    },
+    {
+      "id": "H336-A-002",
+      "topic": "tailrace_outlet",
+      "text": "The plant conveys water from the Ramselesjön outlet through a tunnel; SMHI says the tunnel discharges into Faxälven downstream of Vagnforsdammen. This establishes the outlet reach, but not a surveyed outlet coordinate or exact route geometry.",
+      "status": "direct",
+      "confidence": 0.98,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+        "publisher": "SMHI",
+        "title": "Avrinningsområden i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 225; item 134 Ramsele",
+        "supporting_paraphrase": "The entry says the lake is regulated at Ramsele power station at the lake outlet and that water is led through a tunnel discharging to Faxälven downstream of Vagnforsdammen."
+      }
+    },
+    {
+      "id": "H336-A-003",
+      "topic": "tailrace_outlet",
+      "text": "The supplied JRC point (63.541981, 16.45496) is not verified as the tailrace outlet. Official descriptions place the tunnel discharge in Faxälven downstream of Vagnforsdammen, while the point has not been matched to a surveyed outlet location.",
+      "status": "inference",
+      "confidence": 0.85,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+        "publisher": "SMHI",
+        "title": "Avrinningsområden i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 225; item 134 Ramsele",
+        "supporting_paraphrase": "SMHI identifies a specific tunnel discharge reach downstream of Vagnforsdammen, but gives no lat/lon for it. Comparison to the supplied JRC point is therefore not a surveyed coordinate check."
+      }
+    },
+    {
+      "id": "H336-A-004",
+      "topic": "downstream_control",
+      "text": "The Faxälven reach below Ramsele is further controlled by Edsele kraftverk, roughly 30 km downstream. The county watershed action plan says Edsele has no prescribed minimum flow in its approximately 1 km natural channel and no upstream or downstream fish passage.",
+      "status": "direct",
+      "confidence": 0.97,
+      "source": {
+        "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=13",
+        "publisher": "County Administrative Board / VISS",
+        "title": "Åtgärdsplan för Ångermanälvens avrinningsområde, Del 5",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 13, Faxälven",
+        "supporting_paraphrase": "The report places Edsele knapp 30 km below Ramsele and describes the missing passage and minimum-flow provision at Edsele."
+      }
+    },
+    {
+      "id": "H336-A-005",
+      "topic": "water_levels",
+      "text": "Ramselesjön is regulated at Ramsele kraftverk, but the reviewed public sources did not establish its authorized upper/lower levels, seasonal rule curve, or current operating range.",
+      "status": "direct",
+      "confidence": 0.97,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+        "publisher": "SMHI",
+        "title": "Avrinningsområden i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 225; item 134 Ramsele",
+        "supporting_paraphrase": "SMHI states the lake is regulated at the plant but gives no level limits there."
+      }
+    },
+    {
+      "id": "H336-A-006",
+      "topic": "geometry_bathymetry",
+      "text": "A national flood-mapping report includes Ramsele kraftverk as a modeled flow location and describes its historical geometry method: cross-sections digitized from 1:50,000 maps, elevations from Lantmäteriet digital elevation data, and approximate bed profiles/depths informed by waterfall profiles, dam and bridge drawings, and lake-depth maps. This is not a current surveyed bathymetric dataset.",
+      "status": "direct",
+      "confidence": 0.97,
+      "source": {
+        "url": "https://www.mcf.se/siteassets/dokument/amnesomraden/skydd-mot-olyckor-och-farliga-amnen/naturolyckor-och-klimat/oversvamning/oversvamningskartering-vattendrag---framstallda-fore-2013/faxalven-2003.pdf#page=7",
+        "publisher": "Swedish Civil Contingencies Agency (MCF; formerly MSB)",
+        "title": "Översiktlig översvämningskartering längs Faxälven",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 7, modeled cross-sections / method",
+        "supporting_paraphrase": "The report gives model flow estimates at Ramsele and explains that cross-sections were digitized from green maps, elevations came from digital elevation data, and bed depths were estimated using profiles, drawings, and lake-depth charts."
+      }
+    },
+    {
+      "id": "H336-A-007",
+      "topic": "flow_operations",
+      "text": "SMHI historical statistics for Ramsele KRV list a regulated-period (1970–1990) mean flow of 155 m³/s and 50% duration flow of 156 m³/s. The same entry reports an average annual maximum of 271 m³/s, average annual minimum of 54 m³/s, and catchment of 6,050 km².",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=77",
+        "publisher": "SMHI",
+        "title": "Vattenföring i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 75; characteristic values, regulated period 1970–1990",
+        "supporting_paraphrase": "The table gives mean 155 m³/s and 50% duration 156 m³/s; it labels the period regulated 1970–1990."
+      }
+    },
+    {
+      "id": "H336-A-008",
+      "topic": "flow_operations",
+      "text": "SMHI attributes Ramsele KRV flow records to an external data provider and states that flow was regulated throughout the listed period. These statistics should not be treated as naturalized flow.",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=77",
+        "publisher": "SMHI",
+        "title": "Vattenföring i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 75; note below station statistics",
+        "supporting_paraphrase": "SMHI notes the flow is regulated for the entire period and data are from an external data provider."
+      }
+    },
+    {
+      "id": "H336-A-009",
+      "topic": "flow_operations",
+      "text": "The supplied baseline values Qmean 159.2 and Q50 164.5 m³/s are not reproduced by SMHI's cited 1970–1990 statistics (155 and 156 m³/s). Because the JRC source period, location, and calculation method were not verified, the difference cannot be resolved from these sources.",
+      "status": "inference",
+      "confidence": 0.91,
+      "source": {
+        "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=77",
+        "publisher": "SMHI",
+        "title": "Vattenföring i Sverige. Del 2. Vattendrag till Bottenhavet",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 75; characteristic values, regulated period 1970–1990",
+        "supporting_paraphrase": "The table gives a 1970–1990 mean of 155 m³/s and a median-duration value of 156 m³/s, distinct from the user-supplied baseline values."
+      }
+    },
+    {
+      "id": "H336-A-010",
+      "topic": "flow_operations",
+      "text": "The county watershed action plan reports a prescribed minimum discharge to Ramsele’s natural channel of 50 L/s in winter and 200 L/s in summer. It describes the natural channel as about 9 km long, with several low dams; turbine flow is otherwise routed through an underground tunnel and returned to Faxälven near Ramsele locality.",
+      "status": "direct",
+      "confidence": 0.98,
+      "source": {
+        "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=12",
+        "publisher": "County Administrative Board / VISS",
+        "title": "Åtgärdsplan för Ångermanälvens avrinningsområde, Del 5",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 12, section C Faxälven",
+        "supporting_paraphrase": "The report describes the dam lacking fish passage, the tunnel return near Ramsele, the natural channel length and low dams, and prescribed 50 L/s winter / 200 L/s summer minimum flow."
+      }
+    },
+    {
+      "id": "H336-A-011",
+      "topic": "operating/legal conditions",
+      "text": "An Östersund court case notice for Edsele says its turbines have technical capacity of 270 m³/s but a legal limit of 240 m³/s while short-term regulation occurs upstream of Ramsele. The notice describes a pending request to change Edsele’s diversion; it is evidence of a downstream operating constraint, not a complete statement of Ramsele’s own permit.",
+      "status": "direct",
+      "confidence": 0.96,
+      "source": {
+        "url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf#page=1",
+        "publisher": "Östersunds tingsrätt, Mark- och miljödomstolen",
+        "title": "Kungörelse i mål M 1666-25, Sydkraft Hydropower AB",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 1, notice text",
+        "supporting_paraphrase": "The court notice states the existing 240 m³/s legal restriction at Edsele applies during short-term regulation upstream of Ramsele."
+      }
+    },
+    {
+      "id": "H336-A-012",
+      "topic": "operating/legal conditions",
+      "text": "A later Mark- och miljööverdomstolen judgment refers to a permit granted to Ramsele kraftverk by Östersund court on 2014-05-07 in case M 2262-13 for efficiency improvements. The reviewed later judgment does not reproduce the full Ramsele permit terms.",
+      "status": "direct",
+      "confidence": 0.96,
+      "source": {
+        "url": "https://www.domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2017/m-2650-16.pdf#page=24",
+        "publisher": "Mark- och miljööverdomstolen",
+        "title": "MÖD 2017, mål M 2650-16",
+        "access_date": "2026-12-05",
+        "page_or_section": "PDF page 24",
+        "supporting_paraphrase": "The judgment says a corresponding permit application for efficiency improvements at Ramsele was granted by Östersund court on 2014-05-07, case M 2262-13."
+      }
+    },
+    {
+      "id": "H336-A-013",
+      "topic": "water_levels",
+      "text": "Vattenregleringsföretagen states that it measures water levels and flows at selected locations to support compliance with water-court judgments and water management. Its public water-level interface provides monitored lake levels and historical summary fields, but the reviewed capture did not establish a Ramselesjön entry or the legally authorized operating levels for Ramsele.",
+      "status": "direct",
+      "confidence": 0.91,
+      "source": {
+        "url": "https://www.vattenreglering.se/",
+        "publisher": "Vattenregleringsföretagen",
+        "title": "Vattenregleringsföretagen",
+        "access_date": "2026-12-05",
+        "page_or_section": "About / hydrology monitoring section and public water-level service",
+        "supporting_paraphrase": "The company says it measures water level and discharge to monitor water management and compliance; the accessible service lists observed levels and historical ranges for monitored lakes."
+      }
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "H336-A-U01",
+      "topic": "tailrace_outlet",
+      "search_attempts": [
+        "Opened SMHI Svenskt Vattenarkiv catchment description for item 134 Ramsele.",
+        "Searched official and general web results for Ramsele kraftverk tunnel outlet, tailrace coordinates, and Vagnforsdammen.",
+        "Reviewed county watershed action plan describing the outlet reach near Ramsele locality."
+      ],
+      "reasons": "Public sources identify the tunnel discharge reach downstream of Vagnforsdammen and near Ramsele locality, but no surveyed outlet coordinate, alignment drawing, or precise GIS feature was found."
+    },
+    {
+      "id": "H336-A-U02",
+      "topic": "water_levels",
+      "search_attempts": [
+        "Opened the Vattenregleringsföretagen public water-level interface.",
+        "Searched for Ramselesjön level, Ramsele water level, and Ramsele dämningsgräns.",
+        "Reviewed SMHI’s catchment description and the watershed action plan."
+      ],
+      "reasons": "No verified seasonal dämningsgräns/sänkningsgräns or Ramselesjön level series was recovered from the reviewed pages; the live interface did not expose a matching Ramsele lake record in the captured result."
+    },
+    {
+      "id": "H336-A-U03",
+      "topic": "geometry_bathymetry",
+      "search_attempts": [
+        "Opened MCF’s Faxälven flood-mapping report.",
+        "Reviewed SMHI station and dam-register entries for Ramsele.",
+        "Searched for Ramsele MKB, river sections, depth charts, and bathymetry."
+      ],
+      "reasons": "The available flood report describes approximate legacy cross-section and bed-depth methods, not a current surveyed channel model, turbine intake geometry, or detailed Ramselesjön bathymetry."
+    },
+    {
+      "id": "H336-A-U04",
+      "topic": "flow_operations",
+      "search_attempts": [
+        "Opened SMHI station 38-2294 Ramsele KRV historical flow table.",
+        "Searched SMHI current flow observations for Ramsele and official flow statistics.",
+        "Compared the official historical statistics against supplied Qmean/Q50 baseline values."
+      ],
+      "reasons": "SMHI reports regulated historical flow statistics and an external data provider, but source-period metadata and method behind the supplied JRC Qmean 159.2 / Q50 164.5 values were not located. Recent operational turbine releases or subdaily flow traces were not verified."
+    },
+    {
+      "id": "H336-A-U05",
+      "topic": "operating/legal conditions",
+      "search_attempts": [
+        "Searched for and opened court materials citing Ramsele case M 2262-13.",
+        "Opened the official court notice in Edsele case M 1666-25 for the downstream short-term regulation limitation.",
+        "Reviewed VISS watershed action plan for prescribed natural-channel releases."
+      ],
+      "reasons": "The original 2014 Ramsele judgment and complete current water-management conditions were not retrieved. The available sources establish the efficiency permit reference and minimum natural-channel flows, but not the complete operative permit, seasonal reservoir rule curve, or any amendments."
+    }
+  ],
+  "method_note": "Searched public web sources with preference for official SMHI, court, MCF, County Administrative Board/VISS, and Vattenregleringsföretagen materials, then opened the principal primary sources directly. The SMHI 1970–1990 statistics are historical regulated-period values credited to an external provider, not naturalized flow or verified current operations. The JRC coordinate has not been verified as a turbine or tunnel outlet coordinate."
+}

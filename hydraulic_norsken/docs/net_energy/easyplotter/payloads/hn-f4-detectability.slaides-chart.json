@@ -1,0 +1,120 @@
+{
+ "format": "easyplotter.slaides-chart",
+ "formatVersion": 1,
+ "createChartArguments": {
+  "slide": "current",
+  "chart": {
+   "kind": "line",
+   "data": [
+    {
+     "Turbine blockage of the cross-section (%)": 2,
+     "Gauge noise 1 mm": 7,
+     "3 mm": 61,
+     "10 mm": 674
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 3,
+     "Gauge noise 1 mm": 3,
+     "3 mm": 27,
+     "10 mm": 300
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 5,
+     "Gauge noise 1 mm": 2,
+     "3 mm": 10,
+     "10 mm": 108
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 7.5,
+     "Gauge noise 1 mm": 1,
+     "3 mm": 5,
+     "10 mm": 48
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 10,
+     "Gauge noise 1 mm": 1,
+     "3 mm": 3,
+     "10 mm": 27
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 15,
+     "Gauge noise 1 mm": 1,
+     "3 mm": 2,
+     "10 mm": 12
+    },
+    {
+     "Turbine blockage of the cross-section (%)": 20,
+     "Gauge noise 1 mm": 1,
+     "3 mm": 1,
+     "10 mm": 7
+    }
+   ],
+   "xKey": "Turbine blockage of the cross-section (%)",
+   "series": [
+    "Gauge noise 1 mm",
+    "3 mm",
+    "10 mm"
+   ],
+   "xAxis": {
+    "scale": "linear",
+    "label": "Turbine blockage of the cross-section (%)"
+   },
+   "yAxes": [
+    {
+     "id": "primary",
+     "side": "left",
+     "scale": "log",
+     "label": "On/off pairs (5 % test, 80 % power)"
+    }
+   ],
+   "seriesOptions": [
+    {
+     "key": "Gauge noise 1 mm",
+     "color": "#1f77b4",
+     "strokeWidth": 2
+    },
+    {
+     "key": "3 mm",
+     "color": "#d62728",
+     "strokeWidth": 2
+    },
+    {
+     "key": "10 mm",
+     "color": "#2ca02c",
+     "strokeWidth": 2
+    }
+   ],
+   "title": "On/off pairs needed to see the rise on the plant's tailwater gauge",
+   "showLegend": true,
+   "showGrid": true
+  },
+  "bbox": {
+   "x": 160,
+   "y": 200,
+   "w": 1600,
+   "h": 760
+  }
+ },
+ "citation": {
+  "fileId": "easyplotter:recipe:05e6b7f7",
+  "quote": "EasyPlotter figure export v1 (3 series, 7 rows)",
+  "contentHash": "fnv1a32:3c593dbd"
+ },
+ "provenance": {
+  "generator": "easyplotter",
+  "version": 1,
+  "recipeId": "recipe:05e6b7f7",
+  "contentHash": "fnv1a32:3c593dbd",
+  "sceneId": "easyplotter-figure-hn-f4-detectability"
+ },
+ "alignment": "shared-x",
+ "decimation": {
+  "applied": false,
+  "method": "min-max-buckets",
+  "maxPoints": 2000,
+  "inputRows": 7,
+  "outputRows": 7
+ },
+ "droppedRows": 0,
+ "warnings": []
+}

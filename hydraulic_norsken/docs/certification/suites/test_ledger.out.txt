@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: Python and Node agree on the state version and on the evidence chain
+ok 1 - Python and Node agree on the state version and on the evidence chain
+  ---
+  duration_ms: 47.173459
+  type: 'test'
+  ...
+# Subtest: with inputs only, model Needs are open and the twin is the next agent
+ok 2 - with inputs only, model Needs are open and the twin is the next agent
+  ---
+  duration_ms: 12.8535
+  type: 'test'
+  ...
+# Subtest: run: deterministic agents satisfy every model Need, each through evidence
+ok 3 - run: deterministic agents satisfy every model Need, each through evidence
+  ---
+  duration_ms: 14567.023424
+  type: 'test'
+  ...
+# Subtest: measurement Needs are ranked by information gain
+ok 4 - measurement Needs are ranked by information gain
+  ---
+  duration_ms: 0.963375
+  type: 'test'
+  ...
+# Subtest: a criterion cannot change status without an evidence entry
+ok 5 - a criterion cannot change status without an evidence entry
+  ---
+  duration_ms: 5.762584
+  type: 'test'
+  ...
+# Subtest: editing an earlier evidence entry breaks the chain
+ok 6 - editing an earlier evidence entry breaks the chain
+  ---
+  duration_ms: 1.572125
+  type: 'test'
+  ...
+# Subtest: an explanation may use only numbers from the brief, and not the wrong class
+ok 7 - an explanation may use only numbers from the brief, and not the wrong class
+  ---
+  duration_ms: 4.031417
+  type: 'test'
+  ...
+# Subtest: a new measurement reopens the model Needs; rerunning closes them on new evidence
+ok 8 - a new measurement reopens the model Needs; rerunning closes them on new evidence
+  ---
+  duration_ms: 14701.536715
+  type: 'test'
+  ...
+# Subtest: an agent that writes no evidence does not satisfy its Need
+ok 9 - an agent that writes no evidence does not satisfy its Need
+  ---
+  duration_ms: 438.097125
+  type: 'test'
+  ...
+# Subtest: editing the model code makes every model result stale
+ok 10 - editing the model code makes every model result stale
+  ---
+  duration_ms: 38348.614227
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68237.475824

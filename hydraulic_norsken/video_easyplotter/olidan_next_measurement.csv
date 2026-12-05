@@ -1,0 +1,7 @@
+rank,measurement,cost,share_of_uncertainty_pct,p_resolves_class
+1,echo_sounder,medium,60.6,0.8088
+2,adcp,high,58.9,0.8496
+3,operating_log,low,2.2,0.0164
+4,satellite_pass,low,1.4,0.0
+5,pressure_logger,low,0.1,0.0
+6,document_research,low,0.1,0.0

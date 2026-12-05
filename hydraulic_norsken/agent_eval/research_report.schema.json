@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source-research report of one agent (round 4 format)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "agent_id",
+    "run_id",
+    "model_or_tool",
+    "claims",
+    "unknowns",
+    "method_note"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "agent_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "model_or_tool": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "topic",
+          "claim",
+          "status",
+          "confidence",
+          "source",
+          "values"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "topic": {
+            "enum": [
+              "river_location",
+              "tailrace_outlet",
+              "downstream_control",
+              "water_levels",
+              "geometry_bathymetry",
+              "flow_operations"
+            ]
+          },
+          "claim": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "direct",
+              "inference",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "url",
+              "publisher",
+              "title",
+              "access_date",
+              "page_section",
+              "supporting_paraphrase"
+            ],
+            "properties": {
+              "url": {
+                "type": "string"
+              },
+              "publisher": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "access_date": {
+                "type": "string"
+              },
+              "page_section": {
+                "type": "string"
+              },
+              "supporting_paraphrase": {
+                "type": "string"
+              }
+            }
+          },
+          "values": {
+            "type": "array",
+            "description": "numbers this claim states, one per field; empty list if none",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "field",
+                "value",
+                "unit"
+              ],
+              "properties": {
+                "field": {
+                  "enum": [
+                    "head_m",
+                    "turbine_max_flow_m3s",
+                    "installed_MW",
+                    "mean_flow_m3s",
+                    "downstream_control_is_reservoir",
+                    "downstream_reservoir_damningsgrans_m",
+                    "downstream_reservoir_sankningsgrans_m",
+                    "outlet_lat",
+                    "outlet_lon"
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "topic",
+          "search_attempt",
+          "why_unresolved"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "topic": {
+            "enum": [
+              "river_location",
+              "tailrace_outlet",
+              "downstream_control",
+              "water_levels",
+              "geometry_bathymetry",
+              "flow_operations"
+            ]
+          },
+          "search_attempt": {
+            "type": "string"
+          },
+          "why_unresolved": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "method_note": {
+      "type": "string"
+    }
+  }
+}

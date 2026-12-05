@@ -1,0 +1,65 @@
+{
+  "task_ids": [
+    "H336-SOURCE-COMP-001",
+    "H716-SOURCE-COMP-001"
+  ],
+  "verifier_id": "round3_verifier",
+  "metric": "preregistered benchmark recall only",
+  "ranking_is_pilot_only": true,
+  "scorecards_by_task": [
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "scorecards": [
+        {
+          "task_id": "H336-SOURCE-COMP-001",
+          "agent_id": "h336_agent_a",
+          "found": 2,
+          "partly_found": 0,
+          "missed": 0,
+          "points": 2.0,
+          "total": 2,
+          "benchmark_recall": 1.0,
+          "rank_within_task": 1
+        },
+        {
+          "task_id": "H336-SOURCE-COMP-001",
+          "agent_id": "h336_agent_b",
+          "found": 2,
+          "partly_found": 0,
+          "missed": 0,
+          "points": 2.0,
+          "total": 2,
+          "benchmark_recall": 1.0,
+          "rank_within_task": 1
+        }
+      ]
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "scorecards": [
+        {
+          "task_id": "H716-SOURCE-COMP-001",
+          "agent_id": "h716_agent_a",
+          "found": 1,
+          "partly_found": 1,
+          "missed": 1,
+          "points": 1.5,
+          "total": 3,
+          "benchmark_recall": 0.5,
+          "rank_within_task": 1
+        },
+        {
+          "task_id": "H716-SOURCE-COMP-001",
+          "agent_id": "/root/h716_agent_b",
+          "found": 0,
+          "partly_found": 0,
+          "missed": 3,
+          "points": 0.0,
+          "total": 3,
+          "benchmark_recall": 0.0,
+          "rank_within_task": 2
+        }
+      ]
+    }
+  ]
+}

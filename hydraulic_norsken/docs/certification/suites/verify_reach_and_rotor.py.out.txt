@@ -1,0 +1,43 @@
+A. Tailwater of each plant (DG - head) against the next reservoir's DG
+      Stenkullafors (H766): tailwater ~ 302.50 m; Åsele DG  303.00 m; gap -0.50 m; next amplitude 0.35 m -> head of next reservoir  [12.4]
+      Åsele         (not in screen): tailwater ~ 292.00 m; Hällby DG  292.00 m; gap +0.00 m; next amplitude 0.80 m -> head of next reservoir  [14.4 (DG up to 303.75 at times)]
+      Hällby        (H617): tailwater ~ 263.00 m; Gulsele DG  263.20 m; gap -0.20 m; next amplitude 1.25 m -> head of next reservoir  [15.5]
+      Gulsele       (H697): tailwater ~ 234.50 m; Degerforsen DG  234.50 m; gap +0.00 m; next amplitude 1.25 m -> head of next reservoir  [16.4 (tailrace outlet 4.4 km below dam, 16.1)]
+      Degerforsen   (not in screen): tailwater ~ 210.50 m; Edensforsen DG  210.50 m; gap +0.00 m; next amplitude 1.25 m -> head of next reservoir  [17.4]
+      Edensforsen   (H757): tailwater ~ 182.50 m; Långbjörn DG  182.00 m; gap +0.50 m; next amplitude 1.00 m -> head of next reservoir  [18.4]
+      Långbjörn     (H533): tailwater ~ 148.00 m; Lasele DG  148.20 m; gap -0.20 m; next amplitude 1.50 m -> head of next reservoir  [20.4, 20.5.1]
+      Lasele        (H361): tailwater ~  94.20 m; Nämforsen DG   94.00 m; gap +0.20 m; next amplitude 1.00 m -> head of next reservoir  [21.4, 21.5.1]
+      Nämforsen     (not in screen): tailwater ~  72.00 m; Moforsen DG   71.50 m; gap +0.50 m; next amplitude 1.00 m -> head of next reservoir  [23.4, 23.5.1]
+      Moforsen      (H385): tailwater ~  43.40 m; Forsmo DG   43.40 m; gap +0.00 m; next amplitude 1.60 m -> head of next reservoir  [24.4]
+      Forsmo        (H326): tailwater ~  10.40 m; Sollefteå DG   10.25 m; gap +0.15 m; next amplitude 1.25 m -> head of next reservoir  [25.4, 25.5.1]
+      Sollefteå     (H716): tailwater ~1.05 m RH00; no plant downstream; the river falls about 1.1 m to sea level (datum, distance NOT VERIFIED)
+      Stalon        (H402): tailwater ~ 343.21 m; Malgomaj DG  343.50 m; gap -0.29 m; next amplitude 6.50 m -> head of next reservoir  [7.4, 8.4]
+PASS  A  every checked plant (Stenkullafors to Forsmo, and Stalon) discharges into the next reservoir or lake: 0.000e+00 (tol 0e+00)
+
+B. C_T / C_P = T U / P at maximum power (TSR ~ 4), nominal U
+      IFREMER  U 0.8: C_P 0.422, C_T 0.857, C_T/C_P 2.03
+      IFREMER  U 1.0: C_P 0.433, C_T 0.917, C_T/C_P 2.12
+      CNR-INM  U 0.8: C_P 0.416, C_T 0.843, C_T/C_P 2.03
+      CNR-INM  U 1.0: C_P 0.422, C_T 0.848, C_T/C_P 2.01
+      FLOWAVE  U 0.8: C_P 0.502, C_T 1.006, C_T/C_P 2.00
+      FLOWAVE  U 1.0: C_P 0.505, C_T 1.001, C_T/C_P 1.98
+      range 1.98 to 2.12, mean 2.03. Speeds were at least 2 cm/s above nominal (paper, Table 4 text), so each ratio is low by about 2 to 3 %
+PASS  B  C_P, C_T from Table 5 are consistent: C_T/C_P = T U / P identity: 0.000e+00 (tol 1e-12)
+
+C. Loss/gain with the measured ratio
+      measured min       C_T/C_P 1.98: at outlet R0 1.85; n 0.025: break-even 7.2 km; n 0.035: break-even 3.7 km; pool T 0.92: R 1.70; pool T 0.97: R 1.79; pool T 0.99: R 1.83;
+      measured mean      C_T/C_P 2.03: at outlet R0 1.89; n 0.025: break-even 7.5 km; n 0.035: break-even 3.8 km; pool T 0.92: R 1.74; pool T 0.97: R 1.83; pool T 0.99: R 1.87;
+      measured max       C_T/C_P 2.12: at outlet R0 1.97; n 0.025: break-even 8.0 km; n 0.035: break-even 4.1 km; pool T 0.92: R 1.81; pool T 0.97: R 1.91; pool T 0.99: R 1.95;
+      Tseng & Musa ideal C_T/C_P 1.58: at outlet R0 1.47; n 0.025: break-even 4.5 km; n 0.035: break-even 2.3 km; pool T 0.92: R 1.35; pool T 0.97: R 1.42; pool T 0.99: R 1.45;
+      ours (0.8/0.35)    C_T/C_P 2.29: at outlet R0 2.13; n 0.025: break-even 8.9 km; n 0.035: break-even 4.5 km; pool T 0.92: R 1.96; pool T 0.97: R 2.07; pool T 0.99: R 2.11;
+PASS  C  measured ratio sits between Tseng & Musa ideal and ours: 0.000e+00 (tol 0e+00)
+
+D. Sollefteå (H716): about 1.05 m of fall to sea level (DG 10.25 - head 9.2, RH00)
+      straight-line distance to the mouth 52.6 km (river length is longer)
+      fall spread to the mouth (upper bound on slope): S 2.0e-05, L 72.6 km, transmitted from 1 km 0.986, break-even 46.2 km (C_T/C_P 2.03)
+      whole fall in the 3 km dredged reach (extreme): S 3.5e-04, L 4.1 km, transmitted from 1 km 0.785, break-even 2.6 km (C_T/C_P 2.03)
+      2 m fall in the first 3 km, thalweg factor 1.000: L 2.17 km, break-even 1.38 km
+      2 m fall in the first 3 km, thalweg factor 0.853: L 2.17 km, break-even 1.04 km
+PASS  D  even with the whole fall in the first 3 km, break-even at Sollefteå lies beyond 1 km: 0.000e+00 (tol 0e+00)
+
+4 pass, 0 fail

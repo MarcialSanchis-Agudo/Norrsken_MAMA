@@ -1,0 +1,33 @@
+{
+  "task_id": "H716-SOURCE-COMP-001",
+  "site_id": "H716",
+  "registered_at_utc": "2026-12-05 08:31:53 UTC",
+  "registered_before_agent_start": true,
+  "benchmarks": [
+    {
+      "benchmark_id": "SOLLEFTEA_DOWNSTREAM_REACH",
+      "expected_finding": "Länsstyrelsen/VISS plan identifies Sollefteå as the last power plant in the Ångermanälven main stem before the sea; the downstream reach is classified as natural and about 35 km long.",
+      "reference_source": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, lines 321–325"
+    },
+    {
+      "benchmark_id": "SOLLEFTEA_MINIMUM_FLOWS",
+      "expected_finding": "The same plan reports current permit minimum flow through Sollefteå as 95 m3/s in summer and 75 m3/s in winter; report it as the plan’s statement, not as independently verified 2026 permit text.",
+      "reference_source": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, lines 321–325"
+    },
+    {
+      "benchmark_id": "SOLLEFTEA_OBSERVED_HIGH_FLOWS",
+      "expected_finding": "SMHI reports measured flow at Sollefteå kraftverk peaked at 1,665 m3/s on 25 July 2000, below an August 1993 event of 2,628 m3/s.",
+      "reference_source": "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-oversvamningar/2000---oversvamningarna-i-sodra-norrland-i-juli",
+      "locator": "Ångermanälven section"
+    }
+  ],
+  "weights": {
+    "claim_support": 0.45,
+    "topic_coverage": 0.15,
+    "unknown_handling": 0.15,
+    "benchmark_recall": 0.25,
+    "calibration_adjustment": 0.1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "task_id": "H326-SOURCE-20261205",
+  "site_id": "H326",
+  "agents": [
+    {
+      "agent_id": "agent_a",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 09:41:09 UTC",
+      "finished_at_utc": "2026-12-05 09:42:03 UTC",
+      "raw_report": "raw/agent_a.json",
+      "cli_log": "runs/agent_a.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.325279,
+      "dropped_flags": [],
+      "is_error": false,
+      "web_searches": 3,
+      "pages_opened": 7,
+      "opened_urls": [
+        "https://powerplants.vattenfall.com/sv/forsmo/",
+        "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "https://fiskevatten.vattenfall.com/forsmo/",
+        "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "https://vattenkraft.info/?what=Forsmo&where=kraftverk",
+        "https://www.vonklopp.se/wordpress/?p=5581",
+        "https://cdn.abicart.com/shop/9098/art95/10527395-397675-1835.pdf"
+      ],
+      "direct_claims_citing_unopened_url": []
+    },
+    {
+      "agent_id": "agent_b",
+      "base_model": "claude-haiku-5-5, claude-sonnet-5-5",
+      "cli": "Claude Code 2.1.319 (Claude Code)",
+      "tools": [
+        "WebSearch",
+        "WebFetch"
+      ],
+      "started_at_utc": "2026-12-05 09:41:09 UTC",
+      "finished_at_utc": "2026-12-05 09:42:12 UTC",
+      "raw_report": "raw/agent_b.json",
+      "cli_log": "runs/agent_b.cli.json",
+      "raw_report_status": "full JSON report saved in raw/ and validated",
+      "schema_errors": [],
+      "ids_overridden": {},
+      "cost_usd": 0.3914606,
+      "dropped_flags": [],
+      "is_error": false,
+      "web_searches": 4,
+      "pages_opened": 7,
+      "opened_urls": [
+        "https://powerplants.vattenfall.com/sv/forsmo/",
+        "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "https://vattenkraft.info/?id=124",
+        "https://de.wikipedia.org/wiki/Kraftwerk_Forsmo",
+        "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+        "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf"
+      ],
+      "direct_claims_citing_unopened_url": []
+    }
+  ],
+  "task_sha256": "b240a40d0be271dd24571ab33418d17771c95575a1dfdf01a1f898b1b15820ab",
+  "benchmark_sha256": "98a80dcd4c152a7f3aeda8613fee86cea61aac2f552e7b91dcb1d4b8076087a6",
+  "runner": "agent_eval/run_claude_research.py (Claude Code, non-interactive)",
+  "claim_verifier": {
+    "verifier_id": "independent_verifier",
+    "started_at_utc": "2026-12-05 09:42:13 UTC",
+    "finished_at_utc": "2026-12-05 09:42:41 UTC",
+    "cost_usd": 0.1706756,
+    "schema_errors": [],
+    "unjudged": [],
+    "web_searches": 0,
+    "pages_opened": 5,
+    "opened_urls": [
+      "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "https://powerplants.vattenfall.com/sv/forsmo/",
+      "https://www.vonklopp.se/wordpress/?p=5581",
+      "https://vattenkraft.info/?id=124",
+      "https://de.wikipedia.org/wiki/Kraftwerk_Forsmo"
+    ],
+    "verdicts_without_opening_the_url": [],
+    "downgraded_to_unverifiable": []
+  }
+}

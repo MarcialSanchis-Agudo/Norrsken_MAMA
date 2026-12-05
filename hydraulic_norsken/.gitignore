@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+cache/
+# Monte Carlo draws are large and can be regenerated
+sites/*/samples.parquet
+sites/*/samples_meta.json
+sites/*/shype_*.xls
+viewer/twin_explorer.html.bak

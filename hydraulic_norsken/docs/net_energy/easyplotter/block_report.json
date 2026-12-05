@@ -1,0 +1,65 @@
+{
+ "mamasBrain1": "/sessions/rcw-0123kfvvnrsjupceh7wom1mj/mnt/Business/MamasBrain1",
+ "figures": [
+  {
+   "figure": "hn-f1-loss-over-gain",
+   "recipeId": "recipe:e4eff427",
+   "recipeValid": true,
+   "recipeIssues": [],
+   "commandSchemaIssues": [],
+   "exported": true,
+   "exportReason": null,
+   "kind": "line",
+   "rows": 101,
+   "exportWarnings": [],
+   "slaidesImport": "ok",
+   "contentHashMatches": true,
+   "recipeTagOnElement": true
+  },
+  {
+   "figure": "hn-f2-pool-control",
+   "recipeId": "recipe:aee811d3",
+   "recipeValid": true,
+   "recipeIssues": [],
+   "commandSchemaIssues": [],
+   "exported": true,
+   "exportReason": null,
+   "kind": "line",
+   "rows": 17,
+   "exportWarnings": [],
+   "slaidesImport": "ok",
+   "contentHashMatches": true,
+   "recipeTagOnElement": true
+  },
+  {
+   "figure": "hn-f3-staircase",
+   "recipeId": "recipe:4f80dfca",
+   "recipeValid": true,
+   "recipeIssues": [],
+   "commandSchemaIssues": [],
+   "exported": true,
+   "exportReason": null,
+   "kind": "bar",
+   "rows": 9,
+   "exportWarnings": [],
+   "slaidesImport": "ok",
+   "contentHashMatches": true,
+   "recipeTagOnElement": true
+  },
+  {
+   "figure": "hn-f4-detectability",
+   "recipeId": "recipe:05e6b7f7",
+   "recipeValid": true,
+   "recipeIssues": [],
+   "commandSchemaIssues": [],
+   "exported": true,
+   "exportReason": null,
+   "kind": "line",
+   "rows": 7,
+   "exportWarnings": [],
+   "slaidesImport": "ok",
+   "contentHashMatches": true,
+   "recipeTagOnElement": true
+  }
+ ]
+}

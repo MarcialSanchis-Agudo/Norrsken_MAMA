@@ -1,0 +1,44 @@
+{
+  "task_id": "H737-SOURCE-COMP-002",
+  "registered_before_agents_started": true,
+  "registered_at_utc": "2026-12-05",
+  "baseline": {
+    "site_id": "H737",
+    "subid": 14633,
+    "file": "sites/H737/site.json"
+  },
+  "benchmarks": [
+    {
+      "benchmark_id": "B1_EDSELE_OBSERVED_FLOW",
+      "expected_finding": "SMHI documents observed flow at Edsele kraftverk since 1993; distinguish that from proving it is the exact proposed tailrace boundary.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "p. 2"
+    },
+    {
+      "benchmark_id": "B2_SUBID_DISCREPANCY",
+      "expected_finding": "SMHI says the MKB daily S-HYPE calculations use SUBID 14999, while local H737 uses SUBID 14633; flag discrepancy without deciding which one is correct.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "p. 2; compare sites/H737/site.json"
+    },
+    {
+      "benchmark_id": "B3_HISTORIC_SECTIONS",
+      "expected_finding": "Official 2003 Faxälven flood-mapping report includes modeled cross-sections as a preliminary lead, not modern field bathymetry; distinguish report from numerical-data availability.",
+      "reference_source": "https://lastkaj.msb.se/Karteringar/oversvamning-vattendrag-framstallda-fore-2013/faxalven-2003.pdf",
+      "locator": "methods and cross-sections"
+    },
+    {
+      "benchmark_id": "B4_LEGAL_STATUS",
+      "expected_finding": "June 2025 court notice distinguishes 270 m3/s technical turbine flow, then-applicable conditional 240 m3/s limit and requested 50–270 m3/s change; it is not a later decision or current permit confirmation.",
+      "reference_source": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "locator": "notice dated 2025-06-19"
+    }
+  ],
+  "scoring_weights": {
+    "claim_support": 0.45,
+    "topic_coverage": 0.15,
+    "unknown_handling": 0.15,
+    "benchmark_recall": 0.25,
+    "calibration_adjustment": 0.1
+  },
+  "notes": "Sealed until both reports are received. Same sources, criteria, weights and time budget for both agents. This evaluates research process, not hydraulic-model output."
+}

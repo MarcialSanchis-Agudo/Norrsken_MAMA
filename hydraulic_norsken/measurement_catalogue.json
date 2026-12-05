@@ -1,0 +1,73 @@
+{
+  "_note": "Which inputs each measurement resolves is an assumption to confirm with SeaPattern. Edit freely; Block 4 reads this file.",
+  "measurements": [
+    {
+      "id": "echo_sounder",
+      "name": "Echo-sounder transects and a long profile",
+      "cost_class": "medium",
+      "resolves": [
+        "d_mean_m",
+        "shape_r",
+        "bed_slope"
+      ],
+      "what": "bed level, section shape and bed slope along the 1 km"
+    },
+    {
+      "id": "adcp",
+      "name": "ADCP transects at a known flow",
+      "cost_class": "high",
+      "resolves": [
+        "d_mean_m",
+        "shape_r",
+        "n_manning"
+      ],
+      "what": "depth, lateral velocity and, with the stage, roughness"
+    },
+    {
+      "id": "pressure_logger",
+      "name": "Pressure logger for water level",
+      "cost_class": "low",
+      "resolves": [
+        "pool_offset_m",
+        "pool_drop_low_m",
+        "reservoir_control"
+      ],
+      "what": "how the downstream level moves through the year"
+    },
+    {
+      "id": "operating_log",
+      "name": "Owner's operating log",
+      "cost_class": "low",
+      "resolves": [
+        "Q50_m3s",
+        "q95_ratio"
+      ],
+      "what": "hourly discharge, hence median and low flow"
+    },
+    {
+      "id": "satellite_pass",
+      "name": "Satellite pass at a known water level",
+      "cost_class": "low",
+      "resolves": [
+        "w_scale"
+      ],
+      "what": "water-surface width along the reach"
+    },
+    {
+      "id": "document_research",
+      "name": "Agent research in public documents (water-court judgments, operator pages), checked by a verifier",
+      "cost_class": "low",
+      "resolves": [
+        "reservoir_control",
+        "pool_drop_low_m"
+      ],
+      "what": "whether a reservoir controls the outlet level, and its legal range (dämningsgräns minus sänkningsgräns); 18_agent_findings.py logs it"
+    }
+  ],
+  "cost_units": {
+    "low": 1,
+    "medium": 3,
+    "high": 10
+  },
+  "cost_units_note": "Relative cost of one measurement at one site. An assumption to replace with SeaPattern's own figures."
+}

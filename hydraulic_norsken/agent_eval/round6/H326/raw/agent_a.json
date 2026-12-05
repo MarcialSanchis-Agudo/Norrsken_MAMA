@@ -1,0 +1,247 @@
+{
+  "task_id": "H326-SOURCE-R6",
+  "agent_id": "agent_a",
+  "run_id": "H326-SOURCE-R6-agent_a-20261205T100508Z",
+  "model_or_tool": "Claude Code 2.1.319 (Claude Code); claude-haiku-5-5, claude-sonnet-5-5; WebSearch, WebFetch",
+  "claims": [
+    {
+      "id": "C1",
+      "topic": "river_location",
+      "claim": "Forsmo kraftverk is on Ångermanälven, owned 100% by Vattenfall, Kaplan turbines, first unit in service 1948, remaining units 1958. The page gives no coordinates.",
+      "status": "direct",
+      "confidence": 0.9,
+      "source": {
+        "url": "https://powerplants.vattenfall.com/sv/forsmo/",
+        "publisher": "Vattenfall",
+        "title": "Våra kraftverk: Forsmo",
+        "access_date": "2026-12-05",
+        "page_section": "plant data panel",
+        "supporting_paraphrase": "River Ångermanälven, location Forsmoforsen, Kaplan, 100% Vattenfall, first unit 1948, remaining 1958."
+      },
+      "values": []
+    },
+    {
+      "id": "C2",
+      "topic": "geometry_bathymetry",
+      "claim": "Vattenfall states head 34 m for Forsmo.",
+      "status": "direct",
+      "confidence": 0.9,
+      "source": {
+        "url": "https://powerplants.vattenfall.com/sv/forsmo/",
+        "publisher": "Vattenfall",
+        "title": "Våra kraftverk: Forsmo",
+        "access_date": "2026-12-05",
+        "page_section": "plant data panel",
+        "supporting_paraphrase": "Fallhöjd 34 m."
+      },
+      "values": [
+        {
+          "field": "head_m",
+          "value": 34,
+          "unit": "m"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "topic": "flow_operations",
+      "claim": "Vattenfall states water flow 600 m³/s (turbine design flow) and electrical power 152 MWe. This conflicts with the baseline 155 MW and with Wikipedia's 160 MW infobox.",
+      "status": "direct",
+      "confidence": 0.85,
+      "source": {
+        "url": "https://powerplants.vattenfall.com/sv/forsmo/",
+        "publisher": "Vattenfall",
+        "title": "Våra kraftverk: Forsmo",
+        "access_date": "2026-12-05",
+        "page_section": "plant data panel",
+        "supporting_paraphrase": "Vattenföring 600 m³/s; effekt 152 MWe."
+      },
+      "values": [
+        {
+          "field": "turbine_max_flow_m3s",
+          "value": 600,
+          "unit": "m3/s"
+        },
+        {
+          "field": "installed_MW",
+          "value": 152,
+          "unit": "MW (Vattenfall, MWe)"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "topic": "flow_operations",
+      "claim": "Swedish Wikipedia gives mean flow 320 m³/s and design flow 600 m³/s. It says the station is underground with four Kaplan units and a 34 m head. The infobox lists 160 MW and about 730 GWh/yr, while the history text mentions 155 MW after the 1955 expansion. Secondary source.",
+      "status": "direct",
+      "confidence": 0.65,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Wikipedia (sv)",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "infobox and Historia",
+        "supporting_paraphrase": "Mean flow 320 m³/s, design flow 600 m³/s, 34 m head, underground station, 155 MW after 1955 expansion, 160 MW in infobox."
+      },
+      "values": [
+        {
+          "field": "mean_flow_m3s",
+          "value": 320,
+          "unit": "m3/s"
+        },
+        {
+          "field": "installed_MW",
+          "value": 155,
+          "unit": "MW (history text; infobox says 160)"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "topic": "river_location",
+      "claim": "vattenkraft.info lists Forsmo as plant no. 2 on Ångermanälven with 157.5 MW and 34 m head, and Moforsen as no. 3. The numbering direction is not stated on the page. It reports about 490 m³/s mean flow to the Bothnian Sea for the river as a whole.",
+      "status": "direct",
+      "confidence": 0.5,
+      "source": {
+        "url": "https://vattenkraft.info/?what=%C3%85ngerman%C3%A4lven",
+        "publisher": "vattenkraft.info",
+        "title": "Ångermanälven - vattenkraft.info",
+        "access_date": "2026-12-05",
+        "page_section": "plant list",
+        "supporting_paraphrase": "Forsmo 157.5 MW, 34 m; Moforsen 160 MW, 28.1 m; river mean about 490 m³/s at the sea."
+      },
+      "values": []
+    },
+    {
+      "id": "C6",
+      "topic": "downstream_control",
+      "claim": "Moforsen lies about 15 km upstream of Forsmo, and the Ångerman dam list on the page ends with Sollefteå after Forsmo. Sollefteå is therefore the next plant downstream of Forsmo. The page does not state the order explicitly, so this is an inference. A search-result summary also called Sollefteå the first plant from the sea and Forsmo the second.",
+      "status": "inference",
+      "confidence": 0.8,
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Moforsen_Hydroelectric_Power_Station",
+        "publisher": "Wikipedia (en)",
+        "title": "Moforsen Hydroelectric Power Station",
+        "access_date": "2026-12-05",
+        "page_section": "intro and navbox",
+        "supporting_paraphrase": "About 15 km downstream of Moforsen is Forsmo; dam list ends ...Moforsen, Forsmo, Sollefteå."
+      },
+      "values": []
+    },
+    {
+      "id": "C7",
+      "topic": "water_levels",
+      "claim": "Sollefteå kraftverk's earth dam has an upper dämningsgräns of 10.25 m över havet. The head is just over 9 m, and the reservoirs are used for short-term regulation. The page gives no sänkningsgräns. The height system is not named beyond 'över havet'.",
+      "status": "direct",
+      "confidence": 0.8,
+      "source": {
+        "url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+        "publisher": "Sollefteå kommun",
+        "title": "Teknik",
+        "access_date": "2026-12-05",
+        "page_section": "dam and reservoir text",
+        "supporting_paraphrase": "Upper damming limit 10.25 m above sea level; head just over nine meters; short-term regulation."
+      },
+      "values": [
+        {
+          "field": "downstream_reservoir_damningsgrans_m",
+          "value": 10.25,
+          "unit": "m ö.h. (system unspecified)"
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "topic": "water_levels",
+      "claim": "Sollefteå water judgment of 25 Jan 1966 (dom A25/1961). According to search-result summaries of the 2011 Skogsstyrelsen report and the WWF/Naturskyddsföreningen tables, the level interval is +9.50 to +10.25 and the amplitude 1.25 m. I could not read these PDFs because the fetch returned binary data, so this is not verified from the judgment. The judgment's wording on lowering is also unverified: the summary said the level may fall 1.00 m on 1 Jun–31 Aug and 1.25 m otherwise, and gave +9.50 only for flows above 1,960 m³/s. A low-water limit of +9.00 (10.25−1.25) is my own derivation.",
+      "status": "inference",
+      "confidence": 0.4,
+      "source": {
+        "url": "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+        "publisher": "Skogsstyrelsen",
+        "title": "Rapport 5/2011 Nedre Ångermanälven och Faxälven",
+        "access_date": "2026-12-05",
+        "page_section": "Sollefteå section (not readable; opened but returned binary)",
+        "supporting_paraphrase": "Opened but unreadable; the content is known only from a search summary of this report."
+      },
+      "values": [
+        {
+          "field": "downstream_reservoir_sankningsgrans_m",
+          "value": 9,
+          "unit": "m (+9.00 derived from 10.25−1.25; system unspecified; unverified)"
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "topic": "downstream_control",
+      "claim": "Forsmo's tailwater is probably inside Sollefteå's reservoir. Forsmo's dämning is reportedly about +43.4 (from a search-result snippet of the Naturskyddsföreningen table, not opened) and its head is 34 m, so tailwater is about +9.4. That is close to Sollefteå's +9.5 to +10.25. This is an inference only. No source opened says the Forsmo tailrace discharges into the Sollefteå reservoir.",
+      "status": "inference",
+      "confidence": 0.45,
+      "source": {
+        "url": "https://powerplants.vattenfall.com/sv/forsmo/",
+        "publisher": "Vattenfall",
+        "title": "Våra kraftverk: Forsmo",
+        "access_date": "2026-12-05",
+        "page_section": "head 34 m",
+        "supporting_paraphrase": "Only the 34 m head is from an opened source. The +43.4 value and the downstream-reservoir relation are not verified."
+      },
+      "values": [
+        {
+          "field": "downstream_control_is_reservoir",
+          "value": 1,
+          "unit": "flag (inference)"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "topic": "flow_operations",
+      "claim": "Sollefteå's three spillway gates can each pass up to 1,000 m³/s. The Sollefteå historia page says the head was built up in stages to 9.6 m.",
+      "status": "direct",
+      "confidence": 0.7,
+      "source": {
+        "url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/historia",
+        "publisher": "Sollefteå kommun",
+        "title": "Historia",
+        "access_date": "2026-12-05",
+        "page_section": "head description",
+        "supporting_paraphrase": "The head was built up to 9.6 m, about a third from clearing the riverbed downstream. The 1,000 m³/s per gate figure comes from the Teknik page."
+      },
+      "values": []
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "U1",
+      "topic": "tailrace_outlet",
+      "search_attempt": "Searched Vattenfall, Wikipedia and vattenkraft.info for Forsmo coordinates and tailrace. The Vattenfall page and the sv.wikipedia fetch showed no coordinates.",
+      "why_unresolved": "No opened source gives tailrace-outlet coordinates. The baseline point (63.266912, 17.204441) is a JRC plant point, and I did not treat it as the outlet."
+    },
+    {
+      "id": "U2",
+      "topic": "water_levels",
+      "search_attempt": "Tried to read the Sollefteå 1966 judgment (A25/1961) via the Skogsstyrelsen PDF, its abicart mirror and the Naturskyddsföreningen PDF.",
+      "why_unresolved": "The PDFs returned binary or were too large and could not be parsed. The full judgment text and the exact sänkningsgräns are unverified. The height system (RH 00 or local) is unknown."
+    },
+    {
+      "id": "U3",
+      "topic": "water_levels",
+      "search_attempt": "Looked for Forsmo's own dämningsgräns and sänkningsgräns (the 2000 judgment).",
+      "why_unresolved": "The +43.40 and 1.60 m amplitude appear only in a search-result summary, not in an opened source."
+    },
+    {
+      "id": "U4",
+      "topic": "geometry_bathymetry",
+      "search_attempt": "Searched for bathymetry and cross-sections of the Forsmo-to-Sollefteå reach.",
+      "why_unresolved": "No public bathymetry or cross-section source was found."
+    },
+    {
+      "id": "U5",
+      "topic": "flow_operations",
+      "search_attempt": "Looked for operator or measured flow and level series for Forsmo and the Sollefteå reservoir (SMHI, Vattenfall).",
+      "why_unresolved": "Not found within the budget. Annual GWh is also unverified: the Wikipedia infobox says about 730 GWh, against the baseline 753."
+    }
+  ],
+  "method_note": "I ran several Swedish web searches and opened the Vattenfall, Wikipedia (sv and en), vattenkraft.info and Sollefteå kommun pages. The Skogsstyrelsen and Naturskyddsföreningen PDFs could not be parsed, so the 1966 judgment is cited only through search summaries and marked as inference. The baseline's 155 MW and head_m=null are not confirmed as stated: Vattenfall gives 152 MW and head 34 m, and mean flow 320 m³/s is from Wikipedia only. The baseline outlet coordinate is not verified as a tailrace."
+}

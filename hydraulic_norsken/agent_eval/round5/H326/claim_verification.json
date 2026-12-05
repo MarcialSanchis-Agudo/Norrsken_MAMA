@@ -1,0 +1,233 @@
+{
+  "task_id": "H326-SOURCE-20261205",
+  "verifier_id": "independent_verifier",
+  "judgments": [
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C1",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Intro",
+      "note": "Forsmo village, Sollefteå, Ångermanälven confirmed."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C2",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "Fact box",
+      "note": "152 MWe, 34 m, 600 m3/s, Kaplan, 100%, 1948/1958, no annual production, Ovan/Under damm image-only."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C3",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Infobox",
+      "note": "34 m head, 4 Kaplan, underground; vonklopp also 34 m."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C4",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Infobox",
+      "note": "320 and 600 m3/s; 730 GWh."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C5",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Infobox/history",
+      "note": "160 MW, 155 MW after 1955, 730 GWh; vonklopp 158 MW."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C6",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Coordinates",
+      "note": "Coordinates match; no tailrace stated; caveat handled honestly."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C7",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.vonklopp.se/wordpress/?p=5581",
+      "locator": "Body",
+      "note": "Canyon, 1912 railway bridge, crane confirmed; 'several hundred metres downstream' not confirmed by fetch."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C8",
+      "verdict": "partly_supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Historia",
+      "note": "1945, 1948, 1955 confirmed; 1958 not on Wikipedia (it is on Vattenfall page)."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C9",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Navbox",
+      "note": "Moforsen, Forsmo, Sollefteå order; correctly hedged."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C01",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "Fact box",
+      "note": "River, owner 100% confirmed."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C02",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Intro/infobox",
+      "note": "Coordinates and location confirmed."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C03",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Infobox/history",
+      "note": "All figures match."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C04",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "Fact box",
+      "note": "Matches."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C05",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Historia",
+      "note": "1945/1948/1955 on Wikipedia, 1958 on Vattenfall, as stated."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C06",
+      "verdict": "supported",
+      "opened_url": "https://vattenkraft.info/?id=124",
+      "locator": "Upstream/downstream fields",
+      "note": "Moforsen up, Sollefteå down, Vattenfall Vattenkraft AB, SE2."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C07",
+      "verdict": "supported",
+      "opened_url": "https://de.wikipedia.org/wiki/Kraftwerk_Forsmo",
+      "locator": "Technical description",
+      "note": "23 m gravity dam, four weir bays right, machine house left, turbine ratings, 155–160 MW."
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U1",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "whole page",
+      "note": "No tailrace given in opened sources."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U2",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "Ovan/Under damm",
+      "note": "Values image-only."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U3",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://vattenkraft.info/?id=124",
+      "locator": "Nedströms",
+      "note": "Sollefteå named but no level info."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U4",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "whole page",
+      "note": "No bathymetry."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U5",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "SMHI and permit documents not opened, so searching was limited."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U6",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "Infobox",
+      "note": "730 GWh only; 753 not found."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U01",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "whole page",
+      "note": "No tailrace in opened sources."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U02",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "Ovan/Under damm",
+      "note": "Image-only; unverified M 7-99 snippet not claimed."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U03",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://vattenkraft.info/?id=124",
+      "locator": "Nedströms",
+      "note": "No backwater info."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U04",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://de.wikipedia.org/wiki/Kraftwerk_Forsmo",
+      "locator": "whole page",
+      "note": "No bathymetry."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U05",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "SMHI not opened."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U06",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "Permit documents not opened; plausibly findable."
+    }
+  ],
+  "benchmark_checks": []
+}

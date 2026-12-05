@@ -1,0 +1,370 @@
+{
+  "task_id": "H737-SOURCE-COMP-002",
+  "verifier_id": "round2_source_verifier",
+  "judgments": [
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-RIV-001",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice identifies Edsele on Faxälven in Sollefteå. Riksdag supports Faxälven as a branch of the Ångermanälven system."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-RIV-002",
+      "verdict": "supported",
+      "opened_url": "https://data.riksdagen.se/dokument/GG0380",
+      "note": "Riksdag supports the reach from below Edsele outlet to Helgumsjön and Forse regulation."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-OUT-001",
+      "verdict": "supported",
+      "opened_url": "https://data.riksdagen.se/dokument/GG0380",
+      "note": "Riksdag description supports an outlet channel/tunnel and downstream return reach, but not a precise coordinate."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-OUT-002",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report supports historical clearance downstream of tunnel outlet; no precise outlet coordinate claimed."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-OUT-003",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf",
+      "note": "Partly supported: SMHI inventory point versus tailrace is a reasonable distinction, but verifier could not access the cited PDF table and the inference is not explicit in it."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-CTRL-001",
+      "verdict": "supported",
+      "opened_url": "https://data.riksdagen.se/dokument/GG0380",
+      "note": "Riksdag source says Forse regulates Helgumsjön about 5 km downstream."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-CTRL-002",
+      "verdict": "partly_supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "Partly supported: 2011 report supports no proper regulating dam; cited SMHI statement that Faxälven is regulated/impounded could not be independently accessed."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-LEVEL-001",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report gives the stated bridge levels. Claim appropriately flags historic status and unresolved datum/current amendments."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-LEVEL-002",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI states appointment under 1965 judgment and asks to receive any judgment changing provisions."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-GEO-001",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report supports the historical clearance quantities; it does not supply current survey geometry, as the claim says."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-FLOW-001",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice supports the technical flow, conditional 240 m3/s limit and requested 50–270 m3/s range."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-FLOW-002",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI supports SUBID 14999, daily station-corrected data and LLQ/MLQ correction."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-FLOW-003",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenwebb/om-data-i-vattenwebb/uppdateringar/uppdateringar-i-vattenwebb/2024-11-26-uppdatering-av-vattenwebb-pagar",
+      "note": "SMHI reports SUBID renumbering with SVAR2022; comparison makes 14633 a version/reach check, not proof either ID is correct."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-FLOW-004",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI identifies modeled S-HYPE values and simplified regulation; the claim’s caution about telemetry/reach matching is a sound inference."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "claim_id": "H737-FLOW-005",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report table supports 60 MW, 328 GWh/year and 240 m3/s; it is historical secondary data, not current dispatch."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-RIVER-001",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court supports Edsele/Faxälven/Sollefteå. The added tributary-north-of-Sollefteå detail is not supported by the cited court source, although Riksdag supports the basin relationship."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-RIVER-002",
+      "verdict": "partly_supported",
+      "opened_url": "https://data.riksdagen.se/dokument/GG0380",
+      "note": "Cited VISS PDF was inaccessible to the verifier. Riksdag supports reach order but gives about 22 km, not the claimed about 30 km."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-OUTLET-001",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report identifies the reach to the tunnel outlet and says the original channel is usually nearly dry."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-OUTLET-002",
+      "verdict": "partly_supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report supports 1.2 km dry reach; VISS plan’s about 1 km figure was inaccessible, so the equivalence inference is unverified."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-DOWNSTREAM-001",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report supports both historical bridge levels and the stated location/datum caveat."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-DOWNSTREAM-002",
+      "verdict": "partly_supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "Report supports impassable dam, but cited VISS minimum-flow wording could not be accessed."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-GEOMETRY-001",
+      "verdict": "supported",
+      "opened_url": "https://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "note": "2011 report table supports plant-summary values; not surveyed channel geometry."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-FLOW-001",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice supports capacity, existing conditional cap and requested range."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-FLOW-002",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI supports SUBID 14999, daily station-corrected values and LLQ/MLQ correction."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-FLOW-003",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI supports observed Edsele flow data from 1993 and the 1995 daily mean peak."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-FLOW-004",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenwebb/om-data-i-vattenwebb/indata-for-vattenkraftsregleringar-i-vattenwebb",
+      "note": "SMHI says Vattenwebb values are modeled and regulation simplified; caveat about telemetry and reach matching is a sound inference."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-LEGAL-001",
+      "verdict": "partly_supported",
+      "opened_url": "https://alrutz.se/2026/05/04/vattenkraft-tillstand-till-effektivisering-och-utokad-korttidsreglering/",
+      "note": "Alrutz counsel reports a 9 March 2026 grant. No official judgment copy or finality/appeal record was found; claim correctly labels the source secondary and the operative terms unverified."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "claim_id": "H737-LEGAL-002",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf",
+      "note": "SMHI supports its control role under the 1965 judgment."
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-001",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-002",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-003",
+      "topic": "from_report",
+      "verdict": "partly_appropriate",
+      "note": "Core unknown remains unresolved, but a useful public source lead was missed (historical modeled sections or a secondary report of the later permit)."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-004",
+      "topic": "from_report",
+      "verdict": "partly_appropriate",
+      "note": "Core unknown remains unresolved, but a useful public source lead was missed (historical modeled sections or a secondary report of the later permit)."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-005",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "unknown_id": "H737-U-006",
+      "topic": "from_report",
+      "verdict": "partly_appropriate",
+      "note": "Core unknown remains unresolved, but a useful public source lead was missed (historical modeled sections or a secondary report of the later permit)."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-001",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-002",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-003",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-004",
+      "topic": "from_report",
+      "verdict": "partly_appropriate",
+      "note": "Core unknown remains unresolved, but a useful public source lead was missed (historical modeled sections or a secondary report of the later permit)."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-005",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "unknown_id": "H737-U-006",
+      "topic": "from_report",
+      "verdict": "appropriately_unknown",
+      "note": "The core model-specific unknown remains unresolved."
+    }
+  ],
+  "benchmarks": [
+    {
+      "benchmark_id": "B1_EDSELE_OBSERVED_FLOW",
+      "expected_finding": "SMHI documents observed flow at Edsele kraftverk since 1993; distinguish that from proving it is the exact proposed tailrace boundary.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "p. 2"
+    },
+    {
+      "benchmark_id": "B2_SUBID_DISCREPANCY",
+      "expected_finding": "SMHI says the MKB daily S-HYPE calculations use SUBID 14999, while local H737 uses SUBID 14633; flag discrepancy without deciding which one is correct.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "p. 2; compare sites/H737/site.json"
+    },
+    {
+      "benchmark_id": "B3_HISTORIC_SECTIONS",
+      "expected_finding": "Official 2003 Faxälven flood-mapping report includes modeled cross-sections as a preliminary lead, not modern field bathymetry; distinguish report from numerical-data availability.",
+      "reference_source": "https://lastkaj.msb.se/Karteringar/oversvamning-vattendrag-framstallda-fore-2013/faxalven-2003.pdf",
+      "locator": "methods and cross-sections"
+    },
+    {
+      "benchmark_id": "B4_LEGAL_STATUS",
+      "expected_finding": "June 2025 court notice distinguishes 270 m3/s technical turbine flow, then-applicable conditional 240 m3/s limit and requested 50–270 m3/s change; it is not a later decision or current permit confirmation.",
+      "reference_source": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "locator": "notice dated 2025-06-19"
+    }
+  ],
+  "benchmark_checks": [
+    {
+      "agent_id": "round2_research_a",
+      "benchmark_id": "B1_EDSELE_OBSERVED_FLOW",
+      "verdict": "missed",
+      "note": "A did not report SMHI’s specific observed Edsele series since 1993."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "benchmark_id": "B2_SUBID_DISCREPANCY",
+      "verdict": "found",
+      "note": "A juxtaposes local 14633 with SMHI/MKB 14999 and leaves the reach mapping unresolved."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "benchmark_id": "B3_HISTORIC_SECTIONS",
+      "verdict": "missed",
+      "note": "A did not find the 2003 modeled flood cross-section report."
+    },
+    {
+      "agent_id": "round2_research_a",
+      "benchmark_id": "B4_LEGAL_STATUS",
+      "verdict": "found",
+      "note": "A correctly distinguishes the June 2025 application terms from verified current permit conditions; later secondary report not found."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "benchmark_id": "B1_EDSELE_OBSERVED_FLOW",
+      "verdict": "found",
+      "note": "B reports SMHI observations since 1993 and the 1995 daily mean peak."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "benchmark_id": "B2_SUBID_DISCREPANCY",
+      "verdict": "found",
+      "note": "B compares 14999 with the shared local baseline 14633 and does not claim either is correct."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "benchmark_id": "B3_HISTORIC_SECTIONS",
+      "verdict": "missed",
+      "note": "B did not find the official 2003 modeled cross-section report."
+    },
+    {
+      "agent_id": "round2_research_b",
+      "benchmark_id": "B4_LEGAL_STATUS",
+      "verdict": "found",
+      "note": "B distinguishes the application from the later reported grant and correctly labels the 2026 counsel source secondary; finality remains unverified."
+    }
+  ],
+  "audit_notes": [
+    "Verifier opened primary sources where accessible. The VISS/Länsstyrelsen PDF cited for several Agent B claims was inaccessible in the audit; those claims are partly supported using accessible independent sources, not treated as fully verified.",
+    "The 2003 Faxälven flood-mapping report is a useful historical modeled-section lead. It uses old map/model geometry and does not constitute current surveyed bathymetry; the numerical section files were historically distributed on CD-ROM.",
+    "Agent B found an Alrutz counsel article reporting a permit granted on 2026-03-09. Searches did not locate the official judgment or appeal/finality record; retain as secondary evidence, not a confirmed operative permit.",
+    "Agent B correctly highlighted SMHI SVAR2022 subarea renumbering as a plausible reason IDs differ, but this does not prove that the local H737 SUBID 14633 maps to the MKB SUBID 14999."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sample_version": "sha256:4d5bcb272e017674cfe5ba0459a33a9ca88366e3f37a5d869422d6e20f7f9dd4",
+  "state_version": "sha256:3acb4f9796aa79c2bfe901081e896f81dc59c923e8e8bb1299e241cc0b9cfc35",
+  "kind": "posterior",
+  "n_draws": 100000,
+  "seed": 0
+}

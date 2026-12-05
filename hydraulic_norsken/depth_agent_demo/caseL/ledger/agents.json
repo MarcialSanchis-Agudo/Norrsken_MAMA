@@ -1,0 +1,17 @@
+{
+  "_note": "Agents have no fixed role. Any agent whose 'satisfies' matches an open Need can take it. 'deterministic' agents are commands the ledger runs; 'human' agents are people or field teams who add evidence.",
+  "agents": [
+    {"id": "hydraulic_twin", "kind": "deterministic",
+     "satisfies": ["criterion.*", "class", "flag.net_energy"],
+     "command": ["python3", "12_hydraulic_twin.py", "--site", "{site}"]},
+    {"id": "next_measurement", "kind": "deterministic",
+     "satisfies": ["next_measurement"],
+     "command": ["python3", "13_next_measurement.py", "--site", "{site}"]},
+    {"id": "scenario_runner", "kind": "deterministic",
+     "satisfies": ["scenarios"],
+     "command": ["python3", "15_scenarios.py", "--site", "{site}"]},
+    {"id": "block1_sites_geometry", "kind": "human", "satisfies": ["input.site", "input.reach"]},
+    {"id": "block2_flow_regime", "kind": "human", "satisfies": ["input.flow_regime", "input.priors"]},
+    {"id": "field_team", "kind": "human", "satisfies": ["measure.*"]}
+  ]
+}

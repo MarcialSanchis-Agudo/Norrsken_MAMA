@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "id": "recipe:hn-olidan-next",
+ "mode": "plotty",
+ "atomic": true,
+ "title": "Olidan: what would settle it",
+ "description": "Share of remaining uncertainty each measurement would resolve at Olidan.",
+ "sources": [
+  {
+   "id": "d1",
+   "reader": "csv",
+   "uri": "video_easyplotter/olidan_next_measurement.csv",
+   "fingerprint": "sha256:f7916513395449a90401efab6b6b817e72a268639156102eb2f2209b569cc58c"
+  }
+ ],
+ "expectations": [],
+ "metadata": {
+  "project": "Hydraulic_norsken",
+  "generator": "video_easyplotter/make_recipes.py"
+ },
+ "commands": [
+  {
+   "name": "plotty.dataset.load",
+   "input": {
+    "path": "video_easyplotter/olidan_next_measurement.csv",
+    "reader": "auto",
+    "seriesId": 1
+   }
+  },
+  {
+   "name": "plotty.series.set-data",
+   "input": {
+    "seriesId": 1,
+    "x": "measurement",
+    "y": "share_of_uncertainty_pct"
+   }
+  },
+  {
+   "name": "plotty.series.set-style",
+   "input": {
+    "seriesId": 1,
+    "label": "Share of uncertainty resolved",
+    "plotType": "bar",
+    "color": "#534AB7"
+   }
+  },
+  {
+   "name": "plotty.plot.set-labels",
+   "input": {
+    "title": "Olidan: next measurement",
+    "x": "",
+    "y": "Share of remaining uncertainty (%)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+  "task_id": "H757-SOURCE-COMP-001",
+  "verifier_id": "independent_verifier",
+  "judgments": [
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C001",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=16",
+      "locator": "PDF page 16, Table 2; PDF page 24 / printed p.23, lines 758–760",
+      "note": "The plan's plant table lists Edensforsen on Huvudfåran at 71 MW and 322 GWh/year; its site section calls it the seventh main-stem plant."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C002",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Lines 28–34 and Appendix A lines 127–138",
+      "note": "The case concerns the Edensforsen plant in Ångermanälven, Sollefteå municipality; Appendix A lists SWEREF 99 N 7063325, E 599325 as case/plant coordinates, not tailrace coordinates."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C003",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169, Edensforsen subsection and site map",
+      "note": "The NGO field report says the tunnel/outlet channel meets the river 2.2 km downstream of the plant dam and labels the outlet, dry natural channel, and Uman on its map; it gives no surveyed outlet coordinate."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C004",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 / printed p.23, lines 758–760",
+      "note": "The plan says the natural channel is about 2 km, lacks minimum flow, and has no fishway; this is a plan description, not level or control-rating data."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C005",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Appendix A, lines 192–193",
+      "note": "The lower-court record says upstream raising/lowering limits would not change and provides no numeric elevations in that passage."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C006",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=170",
+      "locator": "Printed p.166 / PDF p.170, Edensforsen biotope inventory",
+      "note": "The field inventory describes bedrock near the plant, gravel/stone/boulders near banks and in the lower reach, and shallow pools with still water at the visit; it is qualitative habitat evidence, not surveyed bathymetry."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C007",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 / printed p.23, lines 761–767",
+      "note": "The plan assesses seasonal minimum flow through the plant and natural channel, ecological flow regulation, and a functional fish passage as needed measures; the claim correctly identifies them as recommendations."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C008",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Lines 32–34, 102–106; Appendix A lines 135–145",
+      "note": "MÖD affirmed the lower-court disposition permitting the unit-1 upgrade and diversion at the turbines' nominal 340 m³/s capacity. This is a historical permit decision, not a live-flow measurement or consolidated statement of all current conditions."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C009",
+      "verdict": "supported",
+      "opened_url": "https://vattenwebb.smhi.se/modelarea/",
+      "locator": "Lines 19–23; also https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing lines 45–52",
+      "note": "SMHI describes S-HYPE as a catchment model with daily calculations and daily/monthly/annual mean flow retrievals, optionally updated by observed values at gauged points; SMHI distinguishes modeled flows from observations."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C010",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/data/sok-oppna-data-i-utforskaren/hydrologisk-modell-s-hype-historiska-analysdata",
+      "locator": "Dataset description/use; see also https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing lines 71–85",
+      "note": "SMHI describes daily S-HYPE calculations by subcatchment, with geographic/land inputs and daily precipitation and temperature forcing; its separate observations/model page distinguishes observed and modeled data."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C011",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169, Edensforsen subsection",
+      "note": "The report attributes zero-tapping events during 2004–2019 to station-corrected SMHI daily flows. The claim appropriately attributes this to the NGO report rather than verified operator telemetry."
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "H757-C012",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Appendix A, lines 192–194; appellate reasoning lines 92–99",
+      "note": "The lower-court record says limits remain unchanged and forecasts fewer spill days as more water is diverted through the upgraded unit; the judgment contains no plant-specific operator stage/discharge time series."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B01",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 / printed p.23 lines 758–760; court lines 127–130",
+      "note": "The plan identifies the seventh main-stem plant; the court case record places it in Ångermanälven, Sollefteå municipality."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B02",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Appendix A, lines 127–138",
+      "note": "The lower-court application record gives the stated SWEREF 99 coordinates for the plant case; it does not identify them as an outlet point."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B03",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169, Edensforsen description and map",
+      "note": "The report describes a tunnel and outlet channel returning to Ångermanälven 2.2 km below the dam and does not provide a surveyed WGS84 outlet coordinate."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B04",
+      "verdict": "partly_supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "Plan PDF p.24 lines 758–760; NGO report printed p.165 / PDF p.169",
+      "note": "The sources support a roughly 2 km bypassed natural channel without minimum flow and an outlet about 2.2 km downstream. The absence of a separate downstream structure/control rating is a search result, not a directly documented source fact."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B05",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169",
+      "note": "The report states Gärdselet is the plant's impoundment, used for short-term regulation under a water-right amplitude of 1.25 m. This is a secondary report, not a numerical current permit schedule."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B06",
+      "verdict": "supported",
+      "opened_url": "https://www.vattenreglering.se/",
+      "locator": "Homepage, monitoring statement and Mätvärden links; https://login.vattenreglering.se/m/vattenstand.asp, public daily table",
+      "note": "VRF says it follows about 300 measurement points daily and offers level/flow displays. The sample public level table does not establish an Edensforsen-specific gauge, consistent with the claim's caveat."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B09",
+      "verdict": "supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169",
+      "note": "The report lists regulated MQ 184 m³/s and says station-corrected daily SMHI data for 2004–2019 show zero-tapping events; these differ from the supplied 2010–2024 series/statistics."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B10",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing",
+      "locator": "Lines 45–52 and 89–91",
+      "note": "SMHI describes station-specific rating curves from level/discharge measurements, S-HYPE where stations are absent, and exclusion of about 90 externally owned hydropower stations from the station GIS layers. The task baseline labels its series model/S-HYPE."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B11",
+      "verdict": "supported",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Lines 32–34, 84–90, 97–106; Appendix A lines 135–145",
+      "note": "MÖD affirmed the unit-1 upgrade disposition and nominal 340 m³/s diversion; it states existing permit rights remained operative and this was not an overall reconsideration. The minimum-flow issue in this proceeding was limited by that procedural scope."
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "B12",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 lines 758–767; PDF p.34 lines 1172–1201",
+      "note": "The Edensforsen section recommends seasonal minimum flow, ecological regulation, soft transitions and functional fish passage. Table 3 marks passage and increased natural-channel flow NEJ; the key says NEJ means ecological benefit is assessed but with significant production/regulation impact. It is an action-plan assessment, not an operative permit."
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U001",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169",
+      "note": "Report gives the outlet route/distance and a map but no surveyed outlet coordinate; court SWEREF coordinate is a plant/case point, not identified as tailrace."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U002",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Appendix A lines 192–193; SMHI/VRF public sources reviewed",
+      "note": "The judgment confirms only that upstream limits would not change, without numerical elevations; no site-specific downstream level, datum, rating curve or current level series was located."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U003",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=170",
+      "locator": "Printed p.166 / PDF p.170; SMHI dam/lake register product description lines 81–86",
+      "note": "A qualitative habitat inventory exists, but no site-specific surveyed bathymetry, cross-sections or bed elevations were identified in the sources searched."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U004",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://vattenwebb.smhi.se/modelarea/",
+      "locator": "Lines 19–23; SMHI model flow data page",
+      "note": "SMHI offers catchment model output, but search did not identify/export subid 15508 and reproduce the exact date span, mean and Q50; task baseline alone is not public verification."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U005",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing",
+      "locator": "Lines 45–68, 89–91; VRF homepage and level display",
+      "note": "Public sources describe station networks and generic displays, but no verified plant-specific operator inflow/turbine/spill/generation or stage series with resolution/provenance was found."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U006",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Lines 87–90, 97–106; Appendix A lines 135–145; VISS plan lines 758–767",
+      "note": "The old rights remain operative and the 2010 proceeding declined to impose minimum flow; the plan records absent current minimum flow/fishway and recommends measures. A consolidated current permit and later Edensforsen-specific operative amendment were not found, so the broader unknown remains."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "H757-U007",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169; court Appendix A lines 127–138",
+      "note": "Neither the report map nor court plant coordinates identify the supplied JRC point as the tailrace outlet."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU01",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169; court Appendix A lines 127–138",
+      "note": "Sources distinguish plant/case coordinates from an outlet channel about 2.2 km downstream and give no surveyed WGS84 outlet point."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU02",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "Plan lines 758–767; NGO report printed p.165 / PDF p.169",
+      "note": "Sources describe the bypassed reach and outlet but do not identify a separate downstream control, tailwater gauge, rating curve or rule."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU03",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf#page=169",
+      "locator": "Printed p.165 / PDF p.169; court Appendix A lines 192–193",
+      "note": "The report gives only a 1.25 m regulation amplitude; the court says the existing upstream limits are unchanged but supplies no values/datum or current level series."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU04",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenwebb/om-tjanster-i-vattenwebb/damm--och-sjoregister",
+      "locator": "Lines 75–86; NGO report printed p.166 / PDF p.170",
+      "note": "SMHI's general inventory and selected lake maps do not establish local bathymetry; the NGO inventory is qualitative and not a survey/cross-section set."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU05",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing",
+      "locator": "Lines 71–91; https://vattenwebb.smhi.se/modelarea/ lines 19–23",
+      "note": "SMHI makes daily S-HYPE catchment data available, but direct searches did not establish the exact subid export/statistics or a verified plant operator series."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "BU06",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "Lines 87–90, 97–106; Appendix A lines 135–145; VISS plan lines 758–767",
+      "note": "The 2010 court record establishes continued force of old permits and the basin plan describes absent minimum flow/fishway, but no complete consolidated current Edensforsen permit or later operative amendment was found."
+    }
+  ],
+  "benchmark_checks": [
+    {
+      "benchmark_id": "EDENSFORSEN_NATURAL_REACH",
+      "agent_id": "agent_a",
+      "verdict": "found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 lines 758–760",
+      "note": "C001/C004 jointly report seventh main-stem station, roughly 2 km natural channel, no minimum flow and no fishway."
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_NATURAL_REACH",
+      "agent_id": "agent_b",
+      "verdict": "found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 lines 758–760",
+      "note": "B01/B04 jointly report the seventh main-stem station, roughly 2 km natural channel, no minimum flow and no fishway."
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_RECOMMENDED_MEASURES",
+      "agent_id": "agent_a",
+      "verdict": "partly_found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 lines 761–767",
+      "note": "C007 identifies seasonal minimum flows, ecological regulation and functional fish passage as proposed needs, and distinguishes them from operative terms; it omits the plan's soft transitions between high and low releases."
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_RECOMMENDED_MEASURES",
+      "agent_id": "agent_b",
+      "verdict": "found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF p.24 lines 761–767",
+      "note": "B12 reports all specified recommendations, including soft transitions and functional fish-passage flow, and correctly separates planning recommendations from operative permit terms."
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_HISTORIC_DIVERSION",
+      "agent_id": "agent_a",
+      "verdict": "partly_found",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "MÖD judgment lines 32–34, 102–106; Appendix A lines 135–145",
+      "note": "C008 reports the historical upgrade/diversion permission at nominal 340 m³/s and cautions that this is not live flow/current full permit conditions, but relies on the primary 2010 judgment rather than identifying the later district-court judgment that recounts it."
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_HISTORIC_DIVERSION",
+      "agent_id": "agent_b",
+      "verdict": "partly_found",
+      "opened_url": "https://lagen.nu/dom/mod/2010:52",
+      "locator": "MÖD lines 32–34, 84–90, 102–106; Appendix A lines 135–145",
+      "note": "B11 reports the historical nominal 340 m³/s diversion, operative-old-permit caveat, and limited proceeding, but cites the primary MÖD decision rather than identifying the later district-court judgment's account."
+    }
+  ]
+}

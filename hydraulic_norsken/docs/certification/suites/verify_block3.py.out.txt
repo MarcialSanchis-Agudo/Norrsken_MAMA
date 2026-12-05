@@ -1,0 +1,36 @@
+PASS  area A = T h/(1+r) vs quadrature of local depth: residual 9.669e-12 (tol 1e-07)
+PASS  lateral velocity profile integrates back to Q: residual 8.086e-12 (tol 1e-07)
+PASS  shape integral I(r) (Gamma form) vs quadrature: residual 1.397e-11 (tol 1e-07)
+PASS  momentum function: dM/dh = A (1 - Fr^2) (relative to A): residual 8.133e-08 (tol 1e-05)
+      parabola: thalweg velocity / section mean = 1.1725 (earlier log: 1.17)
+PASS  parabola thalweg/mean velocity vs earlier verified 1.17: residual 2.480e-03 (tol 5e-03)
+PASS  critical depth gives Fr^2 = 1: residual 1.998e-15 (tol 1e-10)
+PASS  normal depth gives Sf = S0 (relative): residual 2.665e-15 (tol 1e-10)
+PASS  dE/dh = 1 - Fr^2: residual 2.468e-07 (tol 1e-06)
+PASS  dSf/dh = -2 (5/3 + r) Sf / h (relative): residual 3.388e-10 (tol 1e-06)
+PASS  uniform rectangular channel, free outfall: depth = normal depth (m): residual 1.535e-11 (tol 1e-08)
+PASS  uniform rectangular channel, pool at normal depth: depth = normal depth (m): residual 1.535e-11 (tol 1e-08)
+      fraction of a 1 cm rise reaching the outlet from 1 km: step 0.88488, ODE 0.88488, tangent 0.88441
+PASS  stage-rise decay: standard step vs ODE (earlier log 0.885): residual 5.564e-08 (tol 2e-04)
+PASS  stage-rise decay: tangent-linear vs finite difference: residual 4.635e-04 (tol 5e-04)
+PASS  stage-rise decay vs earlier logged 0.8849: residual 2.275e-05 (tol 1e-03)
+PASS  non-prismatic reach: outlet depth, standard step (5 m) vs ODE (m): residual 3.218e-06 (tol 2e-04)
+PASS  non-prismatic reach: tangent-linear transmission vs finite difference: residual 6.891e-06 (tol 1e-05)
+PASS  thalweg velocity does not fall when Q rises 10 % (min du, m/s; 400 draws x 51 stations): residual 0.000e+00 (tol 0e+00)
+      p_suitable: Monte Carlo 0.4854, closed form 0.4854, draws that differ 0 of 20000
+PASS  synthetic rectangular site: per-draw class vs closed form (mismatching draws): residual 0.000e+00 (tol 0e+00)
+PASS  net-energy ratio = eta C_T/(C_P (1-Fr^2)) x transmitted fraction (rectangular): residual 8.882e-16 (tol 1e-08)
+PASS  transmitted fraction vs linearised exp(-x/L), x = 1000 m (uniform flow): residual 4.766e-07 (tol 2e-03)
+      known answers: suitable 1, shallow 0 (depth_ok 0, velocity_ok 1), slow 0 (velocity_ok 0)
+PASS  known-answer sites classified as designed: residual 0.000e+00 (tol 0e+00)
+      net_energy_ok share: default 0.000, harsh turbine 0.000, mild turbine 0.485; suitable share 0.4854 in all three
+PASS  class label = zone_ok and does not change with turbine coefficients (draws that differ): residual 0.000e+00 (tol 0e+00)
+PASS  net_energy_ok = zone_ok and loss/gain < 1 (draws that differ): residual 0.000e+00 (tol 0e+00)
+PASS  scenario options: n_factor equals scaling n; exclude 0 m changes nothing; exclude 2 km leaves no zone: residual 0.000e+00 (tol 0e+00)
+      after measuring n and slope: closed form 0.5152, reweighting 0.5157 (13078 effective draws), posterior sampling 0.5142; prior was 0.4898
+PASS  Bayesian update: reweighting and posterior sampling vs closed form (largest deviation, standard errors): residual 2.950e-01 (tol 4e+00)
+PASS  posterior draws of a measured input have the analytic mean for a flat prior (relative): residual 5.697e-04 (tol 5e-03)
+      steep case: 0.35 of draws have a critical section, 0.345 have a zone, 0.118 of those are cut off from the outlet by it
+PASS  steep reaches: loss-to-gain ratio is finite and non-negative wherever a zone exists (draws that fail): residual 0.000e+00 (tol 0e+00)
+
+27 of 27 checks passed

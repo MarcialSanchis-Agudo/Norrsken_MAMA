@@ -1,0 +1,9 @@
+id,name,lon,lat,x_km,y_km,MW,state,state_code,p_suitable,next_measurement,drop_reason
+H1064,Vargön,12.3744,58.3556,-182.3,-456.61,35.3,uncertain,3,0.3089,echo_sounder,
+H202,Krångede Krangede,16.0706,63.1462,28.66,71.98,250.0,uncertain,3,0.6141,echo_sounder,
+H285,Ligga Ligga G3 - Ligga,19.8963,66.8094,192.37,485.97,175.0,uncertain,3,0.3617,echo_sounder,
+H305,Hojum Hojum,12.2785,58.2802,-188.29,-464.72,172.0,uncertain,3,0.287,operating_log,
+H326,Forsmo Forsmo,17.2044,63.2669,85.25,86.41,155.0,uncertain,3,0.2578,echo_sounder,
+H517,Olidan Olidan,12.2726,58.275,-188.67,-465.28,104.0,uncertain,3,0.3718,echo_sounder,
+H68,Porjus Porjus G11 - Porj,19.7961,66.9543,186.88,501.75,455.0,uncertain,3,0.4675,echo_sounder,
+H71,Messaure Messaure G1 - M,20.3453,66.6912,213.01,474.32,450.0,uncertain,3,0.3614,operating_log,

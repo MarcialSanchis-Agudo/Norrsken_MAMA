@@ -1,0 +1,154 @@
+{
+  "task_id": "H737-SOURCE-COMP-001",
+  "agent_id": "research_agent_b",
+  "run_id": "pilot-2026-12-04-B",
+  "model_or_tool": "Codex research sub-agent; model not recorded",
+  "claims": [
+    {
+      "claim_id": "B1",
+      "topic": "river_location",
+      "claim": "Edsele kraftverk is identified in court documents as being on Faxälven in Sollefteå municipality; local project metadata should distinguish local river from wider catchment.",
+      "status": "direct",
+      "confidence": 0.99,
+      "evidence": [
+        {
+          "url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+          "publisher": "Swedish Courts",
+          "title": "Court notice M 1666-25",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "court notice pp. 1–2",
+          "support_paraphrase": "2025 court notice names Edsele vattenkraftverk i Faxälven, Sollefteå kommun."
+        }
+      ]
+    },
+    {
+      "claim_id": "B2",
+      "topic": "tailrace_outlet",
+      "claim": "SMHI inventory has a hydrological point named Faxälven vid Edsele kraftverk; it supports local river identification but not actual tailrace coordinates.",
+      "status": "direct",
+      "confidence": 0.96,
+      "evidence": [
+        {
+          "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf",
+          "publisher": "SMHI",
+          "title": "Svenskt Vattenarkiv Hydrologi 78",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "Hydrologi 78 p. 71",
+          "support_paraphrase": "Inventory lists the hydrological point with mapped location and catchment area."
+        }
+      ]
+    },
+    {
+      "claim_id": "B3",
+      "topic": "flow_operations",
+      "claim": "The plant is regulated and affected by upstream short-term regulation. The court notice states 270 m³/s technical turbine flow, a then-applicable 240 m³/s conditional legal limit, and an application to change the range to 50–270 m³/s.",
+      "status": "direct",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+          "publisher": "Swedish Courts",
+          "title": "Court notice M 1666-25",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "court notice 2025-06-19",
+          "support_paraphrase": "Court notice describes technical flow, conditional limit and requested change; this is an application notice."
+        }
+      ]
+    },
+    {
+      "claim_id": "B4",
+      "topic": "downstream_control",
+      "claim": "The plant is dammed and regulated at Edsele; these facts do not specify downstream boundary level.",
+      "status": "direct",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf",
+          "publisher": "SMHI",
+          "title": "Svenskt Vattenarkiv Hydrologi 78",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "Hydrologi 78 p. 231",
+          "support_paraphrase": "SMHI describes Faxälven as regulated and dammed at Edsele kraftverk."
+        }
+      ]
+    },
+    {
+      "claim_id": "B5",
+      "topic": "geometry_bathymetry",
+      "claim": "The 2025 court notice says case records including the submitted EIA were available from the court and municipality; their contents were not checked.",
+      "status": "direct",
+      "confidence": 0.97,
+      "evidence": [
+        {
+          "url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+          "publisher": "Swedish Courts",
+          "title": "Court notice M 1666-25",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "court notice records-access paragraph",
+          "support_paraphrase": "Notice says case papers were available at Östersund court and Sollefteå municipality."
+        }
+      ]
+    },
+    {
+      "claim_id": "B6",
+      "topic": "geometry_bathymetry",
+      "claim": "A historical flood-mapping report has modeled Faxälven cross-sections digitized from 1:50,000 maps with elevations from Lantmäteriet height data; preliminary lead, not verified modern survey.",
+      "status": "direct",
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "url": "https://lastkaj.msb.se/Karteringar/oversvamning-vattendrag-framstallda-fore-2013/faxalven-2003.pdf",
+          "publisher": "MCF / Swedish Civil Contingencies Agency",
+          "title": "Faxälven 2003 flood mapping report",
+          "accessed_at_utc": "2026-12-04",
+          "locator": "Faxälven report methodology",
+          "support_paraphrase": "Report describes cross-section mapping and height-data sources."
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    {
+      "unknown_id": "BU1",
+      "topic": "tailrace_outlet",
+      "question": "Surveyed outlet/tailrace coordinates and receiving reach",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    },
+    {
+      "unknown_id": "BU2",
+      "topic": "geometry_bathymetry",
+      "question": "Measured bathymetry, cross-sections and bed slope over 1 km",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    },
+    {
+      "unknown_id": "BU3",
+      "topic": "water_levels",
+      "question": "Downstream stage or pool-level series and stage response",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    },
+    {
+      "unknown_id": "BU4",
+      "topic": "flow_operations",
+      "question": "Actual hourly turbine flow and operating/generation records",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    },
+    {
+      "unknown_id": "BU5",
+      "topic": "flow_operations",
+      "question": "Whether subid 14633 matches the discharge reach",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    },
+    {
+      "unknown_id": "BU6",
+      "topic": "flow_operations",
+      "question": "Outcome and current conditions of case M 1666-25",
+      "search_attempt": "Official SMHI and Swedish Courts sources plus official flood-mapping report; no verified tailrace coordinates, modern bathymetry or downstream-stage series.",
+      "why_unresolved": "Sources checked do not establish this site-specific item at the resolution needed."
+    }
+  ]
+}

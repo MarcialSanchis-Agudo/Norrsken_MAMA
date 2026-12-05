@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydraulic twin explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* layout: a hydrographic chart sheet. Controls left, drawings right, reference material below in one reading column. */
+:root{--paper:#edf1f3;--panel:#ffffff;--ink:#13232e;--muted:#566873;--line:#cdd6db;--water-1:#d6e8f4;--water-2:#17557f;--bed:#9a8468;--land:#e7e2d2;--mark:#a81f8a;--good:#1c7a45;--bad:#b8402a;
+--display:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0d161c;--panel:#15212a;--ink:#e3ecf1;--muted:#93a5b0;--line:#2b3b46;--water-1:#183549;--water-2:#5aa7dc;--bed:#b59c7b;--land:#26271f;--mark:#e372c8;--good:#4cc27f;--bad:#f0806a}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0d161c;--panel:#15212a;--ink:#e3ecf1;--muted:#93a5b0;--line:#2b3b46;--water-1:#183549;--water-2:#5aa7dc;--bed:#b59c7b;--land:#26271f;--mark:#e372c8;--good:#4cc27f;--bad:#f0806a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.15}
+h2{font-size:26px;margin-bottom:10px}h3{font-size:18px}
+p{margin:0 0 12px;max-width:68ch}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+section{padding:28px 0}
+:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:30px 0 6px}
+header h1{font-size:40px;letter-spacing:-.01em}
+.tag{display:inline-block;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mark);border:1px solid var(--mark);border-radius:3px;padding:2px 8px;margin-bottom:12px}
+header p{color:var(--muted);font-size:17px}
+</style>
+<header class="wrap">
+  <span class="tag">Synthetic test case, not a real river</span>
+  <h1>Hydraulic twin explorer</h1>
+  <p>One kilometre of river below a hydropower outlet, as the screening model sees it. Move a slider and the same equations that run in the Monte Carlo recompute the water surface, the velocity field and the place where floating turbines could sit.</p>
+</header>
+
+<style>
+.explore{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:860px){.explore{grid-template-columns:minmax(0,1fr)}}
+.controls{padding:16px;display:flex;flex-direction:column;gap:12px}
+.controls label{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted)}
+.controls label b{font:500 13px var(--mono);color:var(--ink)}
+.controls input[type=range]{width:100%;accent-color:var(--mark);margin:2px 0 0}
+.controls select,.controls button{font:500 14px var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:7px 10px;width:100%;cursor:pointer}
+.controls button:hover,.controls select:hover{border-color:var(--ink)}
+.controls h3{margin-top:4px}
+.ctl small{display:block;font-size:12px;color:var(--muted);line-height:1.35;margin-top:1px}
+.stage{display:flex;flex-direction:column;gap:14px}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{padding:10px 12px}
+.tile span{display:block;font-size:12px;color:var(--muted);line-height:1.3}
+.tile b{display:block;font:500 22px var(--mono);margin-top:2px}
+.tile i{font-style:normal;font-size:12px}
+.ok{color:var(--good)}.no{color:var(--bad)}
+.vbar{padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.pill{display:inline-flex;align-items:center;font:600 16px var(--display);padding:6px 14px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.fig{padding:14px 16px 12px}
+.fig h3{margin-bottom:2px}
+.fig .cap{font-size:13px;color:var(--muted);margin:0 0 8px;max-width:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:8px 0 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:18px;height:0;border-top:2px solid var(--ink)}
+canvas,svg{display:block;width:100%}
+svg text{font:11px var(--mono);fill:var(--muted)}
+svg .axis{font:11px var(--body)}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.sect{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted);margin-top:8px}
+.sect input{flex:1;accent-color:var(--ink)}
+</style>
+<section class="wrap" id="explore" style="padding-top:14px">
+ <div class="explore">
+  <div class="panel controls">
+    <h3>Test case</h3>
+    <select id="preset" aria-label="Test case">
+      <option value="pool">Reach above a pool</option>
+      <option value="rect">Rectangular channel</option>
+    </select>
+    <button id="reset" type="button">Reset to prior medians</button>
+    <h3>Flow</h3>
+    <div class="ctl"><label for="Q50_m3s">Median flow Q50 <b id="o_Q50_m3s"></b></label><input type="range" id="Q50_m3s" min="300" max="1800" step="10"></div>
+    <div class="ctl"><label for="q95_ratio">Low flow, Q95 / Q50 <b id="o_q95_ratio"></b></label><input type="range" id="q95_ratio" min="0.3" max="1" step="0.005"></div>
+    <h3>Bed and banks</h3>
+    <div class="ctl"><label for="d_mean_m">Mean depth of the deepest line <b id="o_d_mean_m"></b></label><input type="range" id="d_mean_m" min="3.5" max="12" step="0.1"></div>
+    <div class="ctl"><label for="bed_slope">Bed slope <b id="o_bed_slope"></b></label><input type="range" id="bed_slope" min="-4.3" max="-3" step="0.001"></div>
+    <div class="ctl"><label for="shape_r">Section shape r <b id="o_shape_r"></b></label><input type="range" id="shape_r" min="0" max="1" step="0.01"><small>0 box, 0.5 parabola, 1 triangle</small></div>
+    <div class="ctl"><label for="w_scale">Width multiplier <b id="o_w_scale"></b></label><input type="range" id="w_scale" min="0.7" max="1.3" step="0.01"></div>
+    <div class="ctl"><label for="n_manning">Manning roughness n <b id="o_n_manning"></b></label><input type="range" id="n_manning" min="0.02" max="0.05" step="0.001"></div>
+    <h3>Downstream end</h3>
+    <select id="reservoir_control" aria-label="Downstream control">
+      <option value="1">Level set by a pool</option>
+      <option value="0">Free outfall (normal depth)</option>
+    </select>
+    <div class="ctl"><label for="pool_drop_low_m">Pool drop at low water <b id="o_pool_drop_low_m"></b></label><input type="range" id="pool_drop_low_m" min="0" max="1.5" step="0.05"></div>
+  </div>
+
+  <div class="stage">
+    <div class="panel vbar">
+      <span class="pill" id="pill">&nbsp;</span>
+      <span id="why" style="font-size:14px;color:var(--muted);flex:1;min-width:220px"></span>
+      <span id="mc" style="font-size:13px;color:var(--muted)"></span>
+    </div>
+    <div class="verdict">
+      <div class="panel tile"><span>Deepest point at low water</span><b id="t_depth"></b><i id="s_depth"></i></div>
+      <div class="panel tile"><span>Fastest point at median flow</span><b id="t_vel"></b><i id="s_vel"></i></div>
+      <div class="panel tile"><span>Widest band meeting both</span><b id="t_band"></b><i id="s_band"></i></div>
+      <div class="panel tile"><span>Stage rise reaching the outlet</span><b id="t_frac"></b><i id="s_frac"></i></div>
+      <div class="panel tile" style="border-style:dashed"><span>Net energy flag, not part of the class: plant loss / turbine gain</span><b id="t_ratio"></b><i id="s_ratio"></i></div>
+    </div>
+
+    <div class="panel fig">
+      <h3>Plan view at true scale</h3>
+      <p class="cap">Tints are local depth at low water in 1 m steps. Streaks move with the depth-averaged velocity at median flow.</p>
+      <canvas id="plan" role="img" aria-label="Plan view of the reach with depth tints, the band that meets both criteria and the turbine zone"></canvas>
+      <div class="legend">
+        <span><i class="sw" style="border-color:var(--ink)"></i>5 m depth at low water</span>
+        <span><i class="sw" style="border-top-style:dashed;border-color:var(--mark)"></i>1.3 m/s at median flow</span>
+        <span><i style="display:inline-block;width:14px;height:10px;background:var(--mark);opacity:.3"></i>both hold</span>
+        <span><i style="display:inline-block;width:14px;height:8px;border:2px solid var(--mark)"></i>turbine zone, 10 m by 20 m</span>
+        <span><i class="sw" style="border-top-style:dotted"></i>section shown below</span>
+      </div>
+    </div>
+
+    <div class="panel fig">
+      <h3>Along the deepest line</h3>
+      <p class="cap" id="exag"></p>
+      <svg id="long" viewBox="0 0 860 230" role="img" aria-label="Bed level and water surface along the reach"></svg>
+      <svg id="vel" viewBox="0 0 860 140" role="img" aria-label="Velocity over the deepest line along the reach"></svg>
+      <div class="legend">
+        <span><i class="sw" style="border-color:var(--water-2)"></i>water surface, median flow</span>
+        <span><i class="sw" style="border-top-style:dashed;border-color:var(--water-2)"></i>water surface, low water</span>
+        <span><i class="sw" style="border-top-style:dashed;border-color:var(--mark)"></i>thresholds: 5 m below low water; 1.3 m/s</span>
+        <span><i class="sw" style="border-color:var(--bed);border-top-width:4px"></i>bed</span>
+      </div>
+    </div>
+
+    <div class="panel fig">
+      <h3>Cross-section <span class="num" id="secLabel" style="font-weight:400;font-size:15px"></span></h3>
+      <p class="cap">Looking downstream. Below it, the velocity each vertical carries at median flow.</p>
+      <svg id="xs" viewBox="0 0 860 220" role="img" aria-label="Cross-section of the river at the chosen station"></svg>
+      <svg id="uy" viewBox="0 0 860 140" role="img" aria-label="Depth-averaged velocity across the section"></svg>
+      <div class="sect"><label for="station">Section at</label><input type="range" id="station" min="0" max="50" step="1" value="25"><span class="num" id="o_station"></span></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{padding:16px 18px}
+.card h3{margin-bottom:6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:14px;margin:8px 0 0}
+.kv dt{color:var(--muted)}.kv dd{margin:0;font-family:var(--mono);font-size:13px}
+</style>
+<section class="wrap" id="case">
+  <h2>What the artificial case is</h2>
+  <p>Two invented reaches, built so Blocks 3 to 5 could be developed and checked before any real site data existed. Every value below is an assumption. Neither reach is a place.</p>
+  <div class="cols">
+    <div class="panel card">
+      <h3>Rectangular channel</h3>
+      <p style="font-size:14px">A straight box channel with a free outfall. Flow is uniform, so depth and velocity have closed-form answers. It exists to prove the solver: the Monte Carlo result matches the formula on every one of 20,000 draws.</p>
+      <dl class="kv"><dt>Width</dt><dd>100 m, constant</dd><dt>Median flow</dt><dd>900 m³/s, ×/÷ 1.1</dd><dt>Low flow</dt><dd>0.65 to 0.90 of median</dd><dt>Bed slope</dt><dd>1.9e-4, ×/÷ 1.3</dd><dt>Roughness n</dt><dd>0.025 to 0.035</dd><dt>Result</dt><dd>p = 0.49, uncertain</dd></dl>
+    </div>
+    <div class="panel card">
+      <h3>Reach above a pool</h3>
+      <p style="font-size:14px">Width varies from 140 to 200 m, the section is curved, and the downstream level is held by a pool. No closed form exists. It exercises every input and shows the method on a case that looks like a river.</p>
+      <dl class="kv"><dt>Width</dt><dd>140, 150, 175, 160, 185, 200 m</dd><dt>Median flow</dt><dd>900 m³/s, ×/÷ 1.15</dd><dt>Low flow</dt><dd>0.4 to 0.8 of median</dd><dt>Mean depth</dt><dd>7 m, ×/÷ 1.25</dd><dt>Shape r</dt><dd>0.2 to 0.7</dd><dt>Pool drop</dt><dd>0 to 1 m at low water</dd><dt>Result</dt><dd>p = 0.57, uncertain</dd></dl>
+    </div>
+  </div>
+</section>
+
+<style>
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13px var(--display);letter-spacing:.03em;text-transform:uppercase;color:var(--muted)}
+.tw{overflow-x:auto}
+.st{font:500 11px var(--mono);border:1px solid currentColor;border-radius:3px;padding:1px 6px;white-space:nowrap}
+</style>
+<section class="wrap" id="models">
+  <h2>The models in use</h2>
+  <p>Nothing here is learned from data and no language model produces a number. Each layer is a small physical or statistical model with its status stated.</p>
+  <div class="panel tw"><table>
+    <thead><tr><th>Layer</th><th>Model</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Bed and banks</td><td>Symmetric power-law section, straight bed slope, widths from a water mask</td><td><span class="st">assumption</span></td></tr>
+      <tr><td>Flow resistance</td><td>Manning's equation on each vertical, one friction slope, no lateral mixing</td><td><span class="st">assumption</span></td></tr>
+      <tr><td>Along the reach</td><td>Steady gradually varied flow, standard step on the energy equation</td><td><span class="st ok">checked against an independent solver</span></td></tr>
+      <tr><td>Downstream end</td><td>Pool level, or normal depth for a free outfall</td><td><span class="st">from site data</span></td></tr>
+      <tr><td>Flow regime</td><td>Two flows: exceeded 50 % and 95 % of the time</td><td><span class="st">from Block 2</span></td></tr>
+      <tr><td>Uncertainty and class</td><td>Monte Carlo over the priors, 100,000 draws; class by a fixed rule on the share of draws with a qualifying zone (the three criteria of the brief)</td><td><span class="st ok">checked against a closed form</span></td></tr>
+      <tr><td>Net energy flag</td><td>Thrust raises the stage; the rise is carried upstream to the outlet. Reported beside the class, never part of it</td><td><span class="st no">hypothesis</span></td></tr>
+      <tr><td>Next measurement</td><td>Mutual information with the class, split by SURD into unique, redundant and synergistic parts</td><td><span class="st ok">toy cases reproduced</span></td></tr>
+      <tr><td>Coordination</td><td>Needs closed only by evidence entries (Position Less Hoopers)</td><td><span class="st ok">9 tests</span></td></tr>
+    </tbody></table></div>
+</section>
+
+<style>
+.math{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.eqb{padding:16px 18px}
+.eqb h3{margin-bottom:8px}
+.eqb p{font-size:14.5px;margin-bottom:8px}
+.eq{overflow-x:auto;padding:6px 0 10px;font-size:15px}
+.chk{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;margin:4px 0 0;max-width:none}
+</style>
+<section class="wrap" id="maths">
+  <h2>The maths</h2>
+  <p>Symbols: s distance below the outlet, y distance across from the deepest line, h depth over the deepest line, Q discharge, n Manning roughness, g gravity.</p>
+  <div class="math">
+    <div class="panel eqb"><h3>1. Shape of the bed</h3>
+      <p>The deepest line falls at a constant slope around a mean depth. Across the river the bed rises as a power law set by one shape number r, and the water-surface width T follows from it.</p>
+      <div class="eq" data-tex="z_b(s) = -\bar d + S_0\left(\tfrac{L}{2}-s\right),\qquad h_{\mathrm{ref}}(s) = -z_b(s),\qquad W(s) = w\,W_{\mathrm{obs}}(s)"></div>
+      <div class="eq" data-tex="h(y) = h\left[1-\left|\frac{2y}{T}\right|^{1/r}\right],\qquad T(h) = W\left(\frac{h}{h_{\mathrm{ref}}}\right)^{r},\qquad A(h) = \frac{T\,h}{1+r}"></div>
+      <p class="chk">Checked: area against numerical integration of the local depth, 25 random sections, relative error 1e-11.</p></div>
+    <div class="panel eqb"><h3>2. Velocity across the river</h3>
+      <p>Each vertical carries Manning flow under the same friction slope. Integrating across gives the conveyance K, and inverting gives the velocity at any point once Q is known. Roughness cancels out of the lateral profile.</p>
+      <div class="eq" data-tex="u(y) = \frac{\sqrt{S_f}}{n}\,h(y)^{2/3},\qquad K = \frac{1}{n}\,T\,h^{5/3}\,I(r),\qquad I(r) = \frac{\Gamma(1+r)\,\Gamma(8/3)}{\Gamma(8/3+r)}"></div>
+      <div class="eq" data-tex="S_f = \left(\frac{Q}{K}\right)^{2}\quad\Longrightarrow\quad u(y) = \frac{Q\,h(y)^{2/3}}{T\,h^{5/3}\,I(r)}"></div>
+      <p class="chk">Checked: the profile integrates back to Q, relative error 8e-12. For a parabola the deepest line runs 1.17 times faster than the section mean.</p></div>
+    <div class="panel eqb"><h3>3. Water surface along the reach</h3>
+      <p>Energy is balanced between neighbouring stations 20 m apart, starting from the downstream end and marching upstream, because the flow is subcritical.</p>
+      <div class="eq" data-tex="z_i + E_i = z_{i+1} + E_{i+1} + \tfrac12\left(S_{f,i}+S_{f,i+1}\right)\Delta s,\qquad E = h + \frac{Q^{2}}{2gA^{2}},\qquad \mathrm{Fr}^{2} = \frac{Q^{2}\,T}{g\,A^{3}}"></div>
+      <div class="eq" data-tex="\text{pool: } h_N = \eta_{\mathrm{pool}} - z_N \qquad\qquad \text{free outfall: } K(h_N)\sqrt{S_0} = Q"></div>
+      <p class="chk">Checked: a uniform channel returns normal depth to 2e-11 m; a reach of varying width matches an independent ODE integration to 3e-6 m; the same method agrees with EPA SWMM 5 to 4e-5 m. Where friction sets the depth, the twin runs 5 to 8 % faster than SWMM because of how it sums conveyance.</p></div>
+    <div class="panel eqb"><h3>4. The three criteria</h3>
+      <p>Depth is tested at low water, velocity at median flow. Each holds on a central band; the zone needs both bands at least 10 m wide over 20 m of river.</p>
+      <div class="eq" data-tex="b_{\mathrm{depth}} = T_{\mathrm{low}}\left(1-\frac{5}{h_{\mathrm{low}}}\right)^{r},\qquad b_{\mathrm{vel}} = T\left(1-\frac{h_{\mathrm{req}}}{h}\right)^{r},\qquad h_{\mathrm{req}} = \left(\frac{1.3\;T\,h^{5/3}\,I(r)}{Q_{50}}\right)^{3/2}"></div>
+      <div class="eq" data-tex="\text{zone at } s_i:\quad \min\!\big(b_{\mathrm{depth}},\,b_{\mathrm{vel}}\big) \ge 10\ \mathrm{m}\ \text{ at } s_i \text{ and } s_{i+1}"></div>
+      <p class="chk">Checked: velocity never fell when Q rose, over 400 draws at 51 stations, so "above 1.3 m/s at least half the time" equals the value at Q50. This is a sampled check, not a proof.</p></div>
+    <div class="panel eqb"><h3>5. What the turbines do to the plant</h3>
+      <p>Turbine thrust raises the water level upstream of the row. The march in step 3, differentiated, gives the share τ of that rise that reaches the outlet, where it costs the plant head. This is a flag shown beside the class. It never decides the class.</p>
+      <div class="eq" data-tex="\Delta h = \frac{C_T\,A_t\,u_0^{2}}{2g\,A\,(1-\mathrm{Fr}^{2})},\qquad \tau_j = \prod_{i<j}\frac{\partial h_i}{\partial h_{i+1}},\qquad \frac{\partial h_i}{\partial h_{i+1}} = \frac{(1-\mathrm{Fr}^{2}_{i+1}) - \tfrac12\Delta s\,k\,S_{f,i+1}/h_{i+1}}{(1-\mathrm{Fr}^{2}_{i}) + \tfrac12\Delta s\,k\,S_{f,i}/h_i}"></div>
+      <div class="eq" data-tex="\frac{\text{plant loss}}{\text{turbine gain}} = \frac{\rho g Q\,\tau\,\Delta h\,\eta}{\tfrac12\rho\,C_P\,A_t\,u_0^{3}} = \eta\,\frac{U}{u_0}\,\frac{C_T}{C_P}\,\frac{\tau}{1-\mathrm{Fr}^{2}},\qquad k = 2\left(\tfrac53+r\right)"></div>
+      <p class="chk">Checked: the stage rise agrees with the open-channel actuator-disc cubic of Houlsby, Draper and Oldfield (2008) within 0.5 % for blockage up to 10 %; τ matches a finite-difference rerun to 7e-6. The share reaching the plant and the ratio itself are not compared with measurements.</p></div>
+    <div class="panel eqb"><h3>6. From one case to a class, and to the next measurement</h3>
+      <p>The sliders show one draw. The screening repeats it for 100,000 draws from the priors, and the class follows from the share that qualify. A measurement is worth the information it carries about that yes or no.</p>
+      <div class="eq" data-tex="p = \frac{1}{N}\sum_{k=1}^{N}\mathbf 1\big[\text{zone exists in draw } k\big],\qquad \text{suitable if } p\ge 0.8,\quad \text{unsuitable if } p\le 0.2,\quad \text{otherwise uncertain}"></div>
+      <div class="eq" data-tex="I(C;X_S) = H(C) - H(C\mid X_S) = \sum_{\text{subsets}}\Delta I^{\,\mathrm{redundant}} + \sum_i \Delta I^{\,\mathrm{unique}}_i + \sum_{\text{subsets}}\Delta I^{\,\mathrm{synergistic}}"></div>
+      <p class="chk">Checked: the decomposition reproduces the three logic-gate cases of the SURD authors to 2e-6 bits, and its terms sum to the joint information to 3e-17.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="limits">
+  <h2>Limits to state with any result</h2>
+  <div class="panel tw"><table>
+    <thead><tr><th>Limit</th><th>What it means</th></tr></thead>
+    <tbody>
+      <tr><td>The outlet jet is not modelled</td><td>The solver assumes gradually varied flow from the outlet onward. The first stretch, where the discharge leaves the draft tubes, is where 1.3 m/s is most likely met and where this model is least valid. On the synthetic pool reach, 98 % of the draws that have a zone have one starting at the outlet itself; only 1 % have a zone solely beyond 500 m.</td></tr>
+      <tr><td>Width error is one number for the whole reach</td><td>A single multiplier scales every station, so width errors are fully correlated along the reach. Independent errors per station would average out more and are not represented.</td></tr>
+      <tr><td>"Half the time" comes from daily flow</td><td>The median flow is taken from daily discharge. Hourly operation, with starts, stops and peaking within the day, is not represented and can change the share of time above 1.3 m/s.</td></tr>
+      <tr><td>Net energy is a hypothesis</td><td>It is shown as a flag and never enters the class.</td></tr>
+    </tbody></table></div>
+</section>
+
+<section class="wrap" id="params" style="padding-bottom:60px">
+  <h2>What else could be parametrised</h2>
+  <p>Ordered by how likely each is to change a class. The first three can create or remove a zone; the rest refine it.</p>
+  <div class="panel tw"><table>
+    <thead><tr><th>Add</th><th>Now</th><th>Why it matters</th><th>What would inform it</th></tr></thead>
+    <tbody>
+      <tr><td>Pools and shallows along the bed</td><td>Straight slope</td><td>The criterion needs only one 20 m zone; a single pool can supply the 5 m depth</td><td>Echo-sounder long profile</td></tr>
+      <tr><td>Lateral mixing</td><td>None</td><td>Mixing flattens the velocity peak, so the model may overstate the fastest point</td><td>ADCP transect; Shiono and Knight</td></tr>
+      <tr><td>Whole flow duration curve and hourly operation</td><td>Two flows</td><td>Hydropeaking decides the share of time above 1.3 m/s; pool level moves with flow</td><td>Owner's operating log</td></tr>
+      <tr><td>Where the outlet really is</td><td>s = 0 at the plant point</td><td>Underground plants discharge through a tailrace tunnel away from the powerhouse</td><td>Map check per site</td></tr>
+      <tr><td>Zone orientation and turbine footprint</td><td>10 m across, 20 m along</td><td>Swapping the sides doubles the width needed</td><td>SeaPattern</td></tr>
+      <tr><td>Turbine coefficients and plant efficiency</td><td>Fixed 0.8, 0.35, 0.9</td><td>They scale the loss-to-gain ratio directly</td><td>SeaPattern</td></tr>
+      <tr><td>Off-centre deepest line</td><td>Symmetric section</td><td>Moves the zone toward a bank; rarely removes it</td><td>Echo-sounder transect</td></tr>
+      <tr><td>Winter ice</td><td>Not modelled</td><td>Open question: an ice cover adds resistance and may rule out floating units</td><td>SeaPattern, site records</td></tr>
+    </tbody></table></div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+/*__SOLVER__*/
+</script>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const PRESETS = {
+    pool: { reachS: [0, 200, 400, 600, 800, 1000], reachW: [140, 150, 175, 160, 185, 200], mc: "Monte Carlo over the priors: p = 0.57, uncertain",
+      p: { d_mean_m: 7, bed_slope: 2e-4, n_manning: 0.0325, shape_r: 0.45, w_scale: 1, Q50_m3s: 900, q95_ratio: 0.6, pool_offset_m: 0, pool_drop_low_m: 0.5, reservoir_control: 1 } },
+    rect: { reachS: [0, 1000], reachW: [100, 100], mc: "Monte Carlo over the priors: p = 0.49, uncertain",
+      p: { d_mean_m: 6, bed_slope: 1.9e-4, n_manning: 0.03, shape_r: 0, w_scale: 1, Q50_m3s: 900, q95_ratio: 0.775, pool_offset_m: 0, pool_drop_low_m: 0, reservoir_control: 0 } }
+  };
+  const FMT = {
+    Q50_m3s: (v) => v.toFixed(0) + " m³/s", q95_ratio: (v) => v.toFixed(3), d_mean_m: (v) => v.toFixed(1) + " m",
+    bed_slope: (v) => (v * 1e4).toFixed(2) + " ×10⁻⁴", shape_r: (v) => v.toFixed(2), w_scale: (v) => "× " + v.toFixed(2),
+    n_manning: (v) => v.toFixed(3), pool_drop_low_m: (v) => v.toFixed(2) + " m"
+  };
+  const SLIDERS = Object.keys(FMT);
+  let preset = PRESETS.pool, P = { ...preset.p }, E = null, sel = 25, raster = null, geom = null, parts = [];
+
+  const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+
+  function setControls() {
+    for (const k of SLIDERS) $(k).value = k === "bed_slope" ? Math.log10(P[k]) : P[k];
+    $("reservoir_control").value = String(P.reservoir_control);
+  }
+  function readControls() {
+    for (const k of SLIDERS) { const v = parseFloat($(k).value); P[k] = k === "bed_slope" ? Math.pow(10, v) : v; }
+    P.reservoir_control = parseInt($("reservoir_control").value, 10);
+  }
+
+  // ---------- readouts
+  function readouts() {
+    for (const k of SLIDERS) $("o_" + k).textContent = FMT[k](P[k]);
+    const dmax = Math.max(...E.hLow), umax = Math.max(...E.uThal), bmax = Math.max(...E.bZone);
+    const set = (id, txt, sid, ok, note) => { $(id).textContent = txt; $(sid).textContent = note; $(sid).className = ok ? "ok" : "no"; };
+    set("t_depth", dmax.toFixed(2) + " m", "s_depth", E.depthOk, E.depthOk ? "meets 5 m over a zone" : "needs 5 m over a zone");
+    set("t_vel", umax.toFixed(2) + " m/s", "s_vel", E.velOk, E.velOk ? "meets 1.3 m/s over a zone" : "needs 1.3 m/s over a zone");
+    set("t_band", bmax.toFixed(0) + " m", "s_band", E.zoneOk, E.zoneOk ? "at least 10 m for 20 m" : "needs 10 m for 20 m");
+    if (E.zoneOk) {
+      set("t_frac", (100 * E.frac).toFixed(0) + " %", "s_frac", true, "from " + E.zoneS.toFixed(0) + " m downstream");
+      set("t_ratio", E.ratio.toFixed(2), "s_ratio", E.netOk, E.netOk ? "net gain, a hypothesis" : "net loss, a hypothesis");
+    } else { set("t_frac", "n/a", "s_frac", false, "no zone to place turbines"); set("t_ratio", "n/a", "s_ratio", false, "no zone to place turbines"); }
+    const pill = $("pill");
+    pill.textContent = E.zoneOk ? "Zone qualifies" : "No qualifying zone";
+    pill.className = "pill " + (E.zoneOk ? "ok" : "no");
+    $("why").textContent = E.zoneOk
+      ? "For these values a 10 m by 20 m zone meets both criteria; the one farthest from the plant is " + (E.zoneS - 20).toFixed(0) + " to " + E.zoneS.toFixed(0) + " m downstream."
+      : (!E.depthOk && !E.velOk ? "Too shallow at low water and too slow at median flow."
+        : !E.depthOk ? "Fast enough, but nowhere is 5 m deep at low water over a full zone."
+        : !E.velOk ? "Deep enough, but nowhere exceeds 1.3 m/s at median flow over a full zone."
+        : "Deep enough in one place and fast enough in another, but never both in the same zone.");
+    $("mc").textContent = preset.mc;
+    $("o_station").textContent = (sel * 20) + " m";
+    $("secLabel").textContent = "at " + (sel * 20) + " m below the outlet";
+  }
+
+  // ---------- plan view (canvas)
+  const at = (arr, f) => { const i = Math.min(arr.length - 2, Math.max(0, Math.floor(f))), t = f - i; return arr[i] + (arr[i + 1] - arr[i]) * t; };
+  function buildPlan() {
+    const cv = $("plan"), cssW = cv.clientWidth || 800, dpr = Math.min(2, window.devicePixelRatio || 1);
+    const ml = 78, mr = 78, sx = (cssW - ml - mr) / 1000;
+    const Tmed = E.W.map((w, i) => TWIN.topW(E.hMed[i], w, E.hr[i], E.r)), Tlow = E.W.map((w, i) => TWIN.topW(E.hLow[i], w, E.hr[i], E.r));
+    const half = Math.max(...Tmed) / 2, cssH = Math.max(170, Math.round((2 * half + 70) * sx));
+    cv.width = Math.round(cssW * dpr); cv.height = Math.round(cssH * dpr); cv.style.height = cssH + "px";
+    const off = document.createElement("canvas"); off.width = cv.width; off.height = cv.height;
+    const c = off.getContext("2d"), img = c.createImageData(off.width, off.height), d = img.data;
+    const land = rgb(css("--land")), w1 = rgb(css("--water-1")), w2 = rgb(css("--water-2")), shore = mix(land, w1, 0.55);
+    const ink = css("--ink"), mark = css("--mark"), muted = css("--muted"), panel = css("--panel");
+    const tints = []; for (let k = 0; k <= 14; k++) tints.push(mix(w1, w2, Math.min(1, k / 11)));
+    const cy = off.height / 2;
+    for (let x = 0; x < off.width; x++) {
+      const s = (x / dpr - ml) / sx, inside = s >= 0 && s <= 1000, f = s / 20;
+      let hl = 0, hm = 0, W = 1, hr = 1, tl = 0, tm = 0;
+      if (inside) { hl = at(E.hLow, f); hm = at(E.hMed, f); W = at(E.W, f); hr = at(E.hr, f); tl = TWIN.topW(hl, W, hr, E.r) / 2; tm = TWIN.topW(hm, W, hr, E.r) / 2; }
+      const pool = s > 1000 && P.reservoir_control > 0.5, pw = Tmed[Tmed.length - 1] / 2 + (s - 1000) * 0.9;
+      for (let y = 0; y < off.height; y++) {
+        const ym = Math.abs((y - cy) / dpr / sx);
+        let col = land;
+        if (inside) { if (ym < tl) col = tints[Math.min(14, Math.floor(TWIN.localDepth(ym, hl, W, hr, E.r)))]; else if (ym < tm) col = shore; }
+        else if (pool && ym < pw) col = tints[Math.min(14, Math.floor(E.hLow[E.hLow.length - 1]))];
+        else if (s > 1000 && !pool && ym < Tmed[Tmed.length - 1] / 2) col = tints[Math.min(14, Math.floor(E.hLow[E.hLow.length - 1] * (1 - Math.pow(ym / (Tmed[Tmed.length - 1] / 2), E.r > 0 ? 1 / E.r : 50))))];
+        const o = 4 * (y * off.width + x); d[o] = col[0]; d[o + 1] = col[1]; d[o + 2] = col[2]; d[o + 3] = 255;
+      }
+    }
+    c.putImageData(img, 0, 0);
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const X = (s) => ml + s * sx, Y = (y) => cssH / 2 + y * sx;
+    const edge = (b, style, dash, lw) => {
+      c.strokeStyle = style; c.lineWidth = lw; c.setLineDash(dash);
+      for (const sg of [-1, 1]) { c.beginPath(); let pen = false; E.s.forEach((s, i) => { if (b[i] > 0) { pen ? c.lineTo(X(s), Y(sg * b[i] / 2)) : c.moveTo(X(s), Y(sg * b[i] / 2)); pen = true; } else pen = false; }); c.stroke(); }
+      c.setLineDash([]);
+    };
+    c.fillStyle = mark; c.globalAlpha = 0.28;
+    for (let i = 0; i < E.s.length - 1; i++) if (E.bZone[i] > 0 && E.bZone[i + 1] > 0) {
+      c.beginPath(); c.moveTo(X(E.s[i]), Y(-E.bZone[i] / 2)); c.lineTo(X(E.s[i + 1]), Y(-E.bZone[i + 1] / 2)); c.lineTo(X(E.s[i + 1]), Y(E.bZone[i + 1] / 2)); c.lineTo(X(E.s[i]), Y(E.bZone[i] / 2)); c.closePath(); c.fill();
+    }
+    c.globalAlpha = 1;
+    edge(E.bDepth, ink, [], 1.2); edge(E.bVel, mark, [5, 4], 1.4);
+    c.font = "italic 11px 'IBM Plex Sans', sans-serif"; c.fillStyle = ink; c.textAlign = "center";
+    for (let i = 5; i < E.s.length - 2; i += 5) c.fillText(TWIN.localDepth(Tlow[i] / 6, E.hLow[i], E.W[i], E.hr[i], E.r).toFixed(1), X(E.s[i]), Y(Tlow[i] / 6) + 4);
+    c.font = "500 11px 'IBM Plex Mono', monospace";
+    c.fillStyle = muted; c.fillRect(X(0) - 46, cssH / 2 - 34, 42, 68); c.fillStyle = panel; c.fillRect(X(0) - 4, cssH / 2 - 16, 4, 32);
+    c.fillStyle = ink; c.textAlign = "left"; c.fillText("PLANT", X(0) - 46, cssH / 2 - 40); c.fillText("outlet, s = 0", X(0) - 46, cssH / 2 + 48);
+    c.textAlign = "right"; c.fillText(P.reservoir_control > 0.5 ? "POOL" : "FREE OUTFALL", cssW - 6, 14);
+    c.textAlign = "left"; c.strokeStyle = ink; c.lineWidth = 1.5;
+    c.beginPath(); c.moveTo(X(0), cssH - 12); c.lineTo(X(100), cssH - 12); c.moveTo(X(0), cssH - 16); c.lineTo(X(0), cssH - 8); c.moveTo(X(100), cssH - 16); c.lineTo(X(100), cssH - 8); c.stroke();
+    c.fillText("100 m", X(100) + 6, cssH - 8);
+    c.beginPath(); c.moveTo(X(430), 12); c.lineTo(X(520), 12); c.lineTo(X(520) - 7, 8); c.moveTo(X(520), 12); c.lineTo(X(520) - 7, 16); c.stroke(); c.fillText("flow", X(530), 16);
+    if (E.zoneOk) {
+      c.strokeStyle = mark; c.lineWidth = 2; c.strokeRect(X(E.zoneS - 20), Y(-5), 20 * sx, 10 * sx);
+      c.fillStyle = mark; c.textAlign = "center"; c.fillText("turbine zone", X(E.zoneS - 10), Y(-5) - 6);
+    }
+    raster = off; geom = { ml, sx, cssW, cssH, dpr, Tmed, ink };
+  }
+  function drawPlan(t) {
+    if (!raster) return;
+    const cv = $("plan"), c = cv.getContext("2d"), g = geom;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(raster, 0, 0);
+    c.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
+    const X = (s) => g.ml + s * g.sx, Y = (y) => g.cssH / 2 + y * g.sx;
+    c.strokeStyle = g.ink; c.lineWidth = 1; c.setLineDash([2, 3]); c.beginPath(); c.moveTo(X(sel * 20), 20); c.lineTo(X(sel * 20), g.cssH - 22); c.stroke(); c.setLineDash([]);
+    c.strokeStyle = g.ink; c.lineWidth = 1.2; c.lineCap = "round";
+    for (const p of parts) {
+      const f = p.s / 20, hm = at(E.hMed, f), W = at(E.W, f), hr = at(E.hr, f), T = TWIN.topW(hm, W, hr, E.r), y = p.e * T / 2;
+      const u = TWIN.localVel(y, E.Q50, hm, W, hr, E.r, E.I);
+      c.globalAlpha = Math.min(0.8, 0.15 + u / 3.5);
+      c.beginPath(); c.moveTo(X(p.s), Y(y)); c.lineTo(X(p.s) - Math.max(1.5, u * 7), Y(y)); c.stroke();
+      if (t) { p.s += Math.max(0.02, u) * t * 45; if (p.s > 1000) { p.s = 0; p.e = (Math.random() * 2 - 1) * 0.96; } }
+    }
+    c.globalAlpha = 1;
+  }
+
+  // ---------- svg helpers
+  const esc = (v) => String(v);
+  function frame(w, h, m, x0, x1, y0, y1, xl, yl, yt) {
+    const X = (v) => m.l + (v - x0) / (x1 - x0) * (w - m.l - m.r), Y = (v) => h - m.b - (v - y0) / (y1 - y0) * (h - m.t - m.b);
+    let g = "";
+    for (const v of yt) g += `<line x1="${m.l}" x2="${w - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${esc(v)}</text>`;
+    g += `<text class="axis" x="${(m.l + w - m.r) / 2}" y="${h - 4}" text-anchor="middle">${xl}</text><text class="axis" x="${m.l}" y="11">${yl}</text>`;
+    return { X, Y, g };
+  }
+  const path = (pts) => pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join("");
+  const ticks = (a, b, step) => { const o = []; for (let v = Math.ceil(a / step) * step; v <= b + 1e-9; v += step) o.push(+v.toFixed(2)); return o; };
+  const xt = (F, vals, h, m, fmt = (v) => v) => vals.map((v) => `<text x="${F.X(v)}" y="${h - m.b + 14}" text-anchor="middle">${fmt(v)}</text>`).join("");
+
+  function drawLong() {
+    const w = 860, h = 230, m = { l: 46, r: 14, t: 26, b: 34 };
+    const zmin = Math.floor(Math.min(...E.zb) - 0.6), zmax = Math.ceil(Math.max(...E.stageMed) + 0.4);
+    const F = frame(w, h, m, 0, 1000, zmin, zmax, "Distance below the outlet (m)", "Level (m); 0 is the reference water level", ticks(zmin, zmax, 2));
+    const bed = E.s.map((s, i) => [F.X(s), F.Y(E.zb[i])]), sm = E.s.map((s, i) => [F.X(s), F.Y(E.stageMed[i])]), sl = E.s.map((s, i) => [F.X(s), F.Y(E.stageLow[i])]);
+    const lim = E.s.map((s, i) => [F.X(s), F.Y(E.stageLow[i] - 5)]);
+    let g = F.g + xt(F, [0, 200, 400, 600, 800, 1000], h, m);
+    g += `<path d="${path(sm)}L${path(bed.slice().reverse()).slice(1)}Z" fill="var(--water-1)"/>`;
+    g += `<path d="${path(bed)}L${F.X(1000)} ${F.Y(zmin)}L${F.X(0)} ${F.Y(zmin)}Z" fill="var(--bed)" opacity=".55"/>`;
+    g += `<path d="${path(bed)}" fill="none" stroke="var(--bed)" stroke-width="3"/>`;
+    g += `<path d="${path(lim)}" fill="none" stroke="var(--mark)" stroke-width="1.4" stroke-dasharray="5 4"/>`;
+    g += `<path d="${path(sl)}" fill="none" stroke="var(--water-2)" stroke-width="1.6" stroke-dasharray="6 4"/><path d="${path(sm)}" fill="none" stroke="var(--water-2)" stroke-width="2"/>`;
+    g += `<line x1="${F.X(sel * 20)}" x2="${F.X(sel * 20)}" y1="${m.t}" y2="${h - m.b}" stroke="var(--ink)" stroke-dasharray="2 3"/>`;
+    if (E.zoneOk) g += `<rect x="${F.X(E.zoneS - 20)}" y="${F.Y(E.stageMed[E.j])}" width="${F.X(20) - F.X(0)}" height="${F.Y(E.stageMed[E.j] - 5) - F.Y(E.stageMed[E.j])}" fill="none" stroke="var(--mark)" stroke-width="2"/>`;
+    $("long").innerHTML = g;
+    const ex = ((h - m.t - m.b) / (zmax - zmin)) / ((w - m.l - m.r) / 1000);
+    $("exag").textContent = "Vertical scale stretched " + ex.toFixed(0) + " times. Where the bed lies below the dashed threshold line, the deepest line has 5 m at low water.";
+
+    const h2 = 140, m2 = { l: 46, r: 14, t: 26, b: 34 }, umax = Math.max(2.4, Math.ceil(Math.max(...E.uThal) * 5 + 1) / 5);
+    const V = frame(w, h2, m2, 0, 1000, 0, umax, "Distance below the outlet (m)", "Velocity over the deepest line, median flow (m/s)", ticks(0, umax, 0.6));
+    let v = V.g + xt(V, [0, 200, 400, 600, 800, 1000], h2, m2);
+    v += `<line x1="${m2.l}" x2="${w - m2.r}" y1="${V.Y(1.3)}" y2="${V.Y(1.3)}" stroke="var(--mark)" stroke-width="1.4" stroke-dasharray="5 4"/><text x="${w - m2.r}" y="${V.Y(1.3) - 5}" text-anchor="end" style="fill:var(--mark)">1.3</text>`;
+    v += `<path d="${path(E.s.map((s, i) => [V.X(s), V.Y(E.uThal[i])]))}" fill="none" stroke="var(--water-2)" stroke-width="2"/>`;
+    v += `<line x1="${V.X(sel * 20)}" x2="${V.X(sel * 20)}" y1="${m2.t}" y2="${h2 - m2.b}" stroke="var(--ink)" stroke-dasharray="2 3"/><circle cx="${V.X(sel * 20)}" cy="${V.Y(E.uThal[sel])}" r="4.5" fill="var(--water-2)" stroke="var(--panel)" stroke-width="2"/>`;
+    $("vel").innerHTML = v;
+  }
+
+  function drawSection() {
+    const i = sel, W = E.W[i], hr = E.hr[i], r = E.r, zb = E.zb[i], hm = E.hMed[i], hl = E.hLow[i];
+    const Tm = TWIN.topW(hm, W, hr, r), Tl = TWIN.topW(hl, W, hr, r);
+    const hw = Math.max(...E.W.map((w, k) => TWIN.topW(E.hMed[k], w, E.hr[k], r))) / 2 * 1.12;
+    const w = 860, h = 220, m = { l: 46, r: 14, t: 26, b: 34 };
+    const zmin = Math.floor(zb - 0.6), zmax = Math.ceil(zb + hm + 0.6);
+    const F = frame(w, h, m, -hw, hw, zmin, zmax, "Distance from the deepest line (m)", "Level (m)", ticks(zmin, zmax, 2));
+    const bedZ = (y) => r > 0 ? zb + hr * Math.pow(Math.abs(2 * y / W), 1 / r) : (Math.abs(y) < W / 2 ? zb : zmax);
+    const N = 240, bed = [], water = [];
+    for (let k = 0; k <= N; k++) { const y = -hw + 2 * hw * k / N, z = Math.min(zmax, bedZ(y)); bed.push([F.X(y), F.Y(z)]); if (Math.abs(y) <= Tm / 2) water.push([F.X(y), F.Y(Math.min(z, zb + hm))]); }
+    const xtk = ticks(-Math.floor(hw / 20) * 20, hw, hw > 90 ? 40 : 20);
+    let g = F.g + xt(F, xtk, h, m);
+    g += `<path d="M${F.X(-Tm / 2)} ${F.Y(zb + hm)}L${F.X(Tm / 2)} ${F.Y(zb + hm)}L${path(water.slice().reverse()).slice(1)}Z" fill="var(--water-1)"/>`;
+    g += `<path d="${path(bed)}L${F.X(hw)} ${F.Y(zmin)}L${F.X(-hw)} ${F.Y(zmin)}Z" fill="var(--bed)" opacity=".55"/><path d="${path(bed)}" fill="none" stroke="var(--bed)" stroke-width="3"/>`;
+    g += `<line x1="${F.X(-Tm / 2)}" x2="${F.X(Tm / 2)}" y1="${F.Y(zb + hm)}" y2="${F.Y(zb + hm)}" stroke="var(--water-2)" stroke-width="2"/>`;
+    g += `<line x1="${F.X(-Tl / 2)}" x2="${F.X(Tl / 2)}" y1="${F.Y(zb + hl)}" y2="${F.Y(zb + hl)}" stroke="var(--water-2)" stroke-width="1.6" stroke-dasharray="6 4"/>`;
+    if (zb + hl - 5 > zmin) g += `<line x1="${m.l}" x2="${w - m.r}" y1="${F.Y(zb + hl - 5)}" y2="${F.Y(zb + hl - 5)}" stroke="var(--mark)" stroke-width="1.4" stroke-dasharray="5 4"/><text x="${w - m.r}" y="${F.Y(zb + hl - 5) - 5}" text-anchor="end" style="fill:var(--mark)">5 m below low water</text>`;
+    const bz = E.bZone[i];
+    if (bz > 0) g += `<rect x="${F.X(-bz / 2)}" y="${F.Y(zb + hm)}" width="${F.X(bz / 2) - F.X(-bz / 2)}" height="${F.Y(zb) - F.Y(zb + hm)}" fill="var(--mark)" opacity=".22"/>`;
+    $("xs").innerHTML = g;
+
+    const h2 = 140, umax = Math.max(2.4, Math.ceil(E.uThal[i] * 5 + 1) / 5);
+    const V = frame(w, h2, m, -hw, hw, 0, umax, "Distance from the deepest line (m)", "Depth-averaged velocity at median flow (m/s)", ticks(0, umax, 0.6));
+    const up = []; for (let k = 0; k <= N; k++) { const y = -Tm / 2 + Tm * k / N; up.push([V.X(y), V.Y(TWIN.localVel(y, E.Q50, hm, W, hr, r, E.I))]); }
+    let v = V.g + xt(V, xtk, h2, m);
+    v += `<line x1="${m.l}" x2="${w - m.r}" y1="${V.Y(1.3)}" y2="${V.Y(1.3)}" stroke="var(--mark)" stroke-width="1.4" stroke-dasharray="5 4"/><text x="${w - m.r}" y="${V.Y(1.3) - 5}" text-anchor="end" style="fill:var(--mark)">1.3</text>`;
+    v += `<path d="${path(up)}L${V.X(Tm / 2)} ${V.Y(0)}L${V.X(-Tm / 2)} ${V.Y(0)}Z" fill="var(--water-1)"/><path d="${path(up)}" fill="none" stroke="var(--water-2)" stroke-width="2"/>`;
+    $("uy").innerHTML = v;
+  }
+
+  function update(full) {
+    readControls();
+    E = TWIN.evaluate(P, preset.reachS, preset.reachW);
+    readouts();
+    if (full !== false) buildPlan();
+    drawPlan(0); drawLong(); drawSection();
+  }
+  function seed() { parts = []; for (let k = 0; k < 150; k++) parts.push({ s: Math.random() * 1000, e: (Math.random() * 2 - 1) * 0.96 }); }
+
+  let queued = false;
+  const request = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; update(); }); } };
+  for (const k of SLIDERS) $(k).addEventListener("input", request);
+  $("reservoir_control").addEventListener("change", request);
+  $("station").addEventListener("input", () => { sel = parseInt($("station").value, 10); readouts(); drawPlan(0); drawLong(); drawSection(); });
+  $("preset").addEventListener("change", () => { preset = PRESETS[$("preset").value]; P = { ...preset.p }; setControls(); update(); });
+  $("reset").addEventListener("click", () => { P = { ...preset.p }; setControls(); update(); });
+  window.addEventListener("resize", request);
+  new MutationObserver(request).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", request);
+
+  seed(); setControls(); update();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(request);
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let last = 0;
+  function tick(now) { const dt = Math.min(0.05, (now - last) / 1000 || 0); last = now; drawPlan(dt); requestAnimationFrame(tick); }
+  if (!still) requestAnimationFrame(tick);
+
+  if (window.katex) document.querySelectorAll(".eq").forEach((el) => {
+    try { katex.render(el.dataset.tex, el, { displayMode: true, throwOnError: false }); } catch (e) { el.textContent = el.dataset.tex; }
+  });
+})();
+</script>
+</body>
+</html>

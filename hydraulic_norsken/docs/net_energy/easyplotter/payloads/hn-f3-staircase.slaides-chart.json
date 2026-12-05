@@ -1,0 +1,115 @@
+{
+ "format": "easyplotter.slaides-chart",
+ "formatVersion": 1,
+ "createChartArguments": {
+  "slide": "current",
+  "chart": {
+   "kind": "bar",
+   "data": [
+    {
+     "Plant (screened sites)": "Stenkullafors",
+     "Tailwater minus next reservoir's maximum level": -0.5,
+     "Next reservoir's regulation range": 0.35
+    },
+    {
+     "Plant (screened sites)": "Hällby",
+     "Tailwater minus next reservoir's maximum level": -0.2,
+     "Next reservoir's regulation range": 1.25
+    },
+    {
+     "Plant (screened sites)": "Gulsele",
+     "Tailwater minus next reservoir's maximum level": 0,
+     "Next reservoir's regulation range": 1.25
+    },
+    {
+     "Plant (screened sites)": "Edensforsen",
+     "Tailwater minus next reservoir's maximum level": 0.5,
+     "Next reservoir's regulation range": 1
+    },
+    {
+     "Plant (screened sites)": "Långbjörn",
+     "Tailwater minus next reservoir's maximum level": -0.2,
+     "Next reservoir's regulation range": 1.5
+    },
+    {
+     "Plant (screened sites)": "Lasele",
+     "Tailwater minus next reservoir's maximum level": 0.2,
+     "Next reservoir's regulation range": 1
+    },
+    {
+     "Plant (screened sites)": "Moforsen",
+     "Tailwater minus next reservoir's maximum level": 0,
+     "Next reservoir's regulation range": 1.6
+    },
+    {
+     "Plant (screened sites)": "Forsmo",
+     "Tailwater minus next reservoir's maximum level": 0.15,
+     "Next reservoir's regulation range": 1.25
+    },
+    {
+     "Plant (screened sites)": "Stalon",
+     "Tailwater minus next reservoir's maximum level": -0.29,
+     "Next reservoir's regulation range": 6.5
+    }
+   ],
+   "xKey": "Plant (screened sites)",
+   "series": [
+    "Tailwater minus next reservoir's maximum level",
+    "Next reservoir's regulation range"
+   ],
+   "xAxis": {
+    "scale": "category",
+    "label": "Plant (screened sites)"
+   },
+   "yAxes": [
+    {
+     "id": "primary",
+     "side": "left",
+     "scale": "linear",
+     "label": "Metres"
+    }
+   ],
+   "seriesOptions": [
+    {
+     "key": "Tailwater minus next reservoir's maximum level",
+     "color": "#1f77b4"
+    },
+    {
+     "key": "Next reservoir's regulation range",
+     "color": "#d62728"
+    }
+   ],
+   "title": "Each plant's tailwater sits at the next reservoir's level",
+   "showLegend": true,
+   "showGrid": true
+  },
+  "bbox": {
+   "x": 160,
+   "y": 200,
+   "w": 1600,
+   "h": 760
+  }
+ },
+ "citation": {
+  "fileId": "easyplotter:recipe:4f80dfca",
+  "quote": "EasyPlotter figure export v1 (2 series, 9 rows)",
+  "contentHash": "fnv1a32:69ae61c8"
+ },
+ "provenance": {
+  "generator": "easyplotter",
+  "version": 1,
+  "recipeId": "recipe:4f80dfca",
+  "contentHash": "fnv1a32:69ae61c8",
+  "sceneId": "easyplotter-figure-hn-f3-staircase"
+ },
+ "alignment": "shared-x",
+ "decimation": {
+  "applied": false,
+  "method": "min-max-buckets",
+  "maxPoints": 2000,
+  "inputRows": 9,
+  "outputRows": 9
+ },
+ "droppedRows": 0,
+ "warnings": []
+}

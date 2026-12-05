@@ -1,0 +1,152 @@
+{
+  "atomic": true,
+  "commands": [
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f1_loss_over_gain.csv",
+        "reader": "auto",
+        "seriesId": 1
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 1,
+        "x": "distance_km",
+        "y": "ideal_rotor_1.58"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Ideal rotor (Tseng & Musa), C_T/C_P 1.58",
+        "plotType": "line",
+        "seriesId": 1
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "label": "Measured rotor (Gaurier 2020), 2.03"
+      },
+      "name": "plotty.series.create"
+    },
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f1_loss_over_gain.csv",
+        "reader": "auto",
+        "seriesId": 2
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 2,
+        "x": "distance_km",
+        "y": "measured_rotor_2.03"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Measured rotor (Gaurier 2020), 2.03",
+        "plotType": "line",
+        "seriesId": 2
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "label": "Team assumption, 0.8/0.35"
+      },
+      "name": "plotty.series.create"
+    },
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f1_loss_over_gain.csv",
+        "reader": "auto",
+        "seriesId": 3
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 3,
+        "x": "distance_km",
+        "y": "team_assumption_2.29"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Team assumption, 0.8/0.35",
+        "plotType": "line",
+        "seriesId": 3
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "axis": "x",
+        "type": "linear"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "axis": "y",
+        "type": "linear"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "title": "Plant loss over turbine gain, by distance from the outlet",
+        "x": "Distance of the turbine row below the outlet (km)",
+        "y": "Plant loss / turbine gain"
+      },
+      "name": "plotty.plot.set-labels"
+    },
+    {
+      "input": {
+        "orientation": "horizontal",
+        "positions": [
+          1
+        ]
+      },
+      "name": "plotty.plot.set-reference-lines"
+    },
+    {
+      "input": {
+        "reason": "Hydraulic_norsken hn-f1-loss-over-gain"
+      },
+      "name": "plotty.plot.generate"
+    },
+    {
+      "input": {
+        "delivery": "download",
+        "fallback": "figure"
+      },
+      "name": "plotty.export.slaides-chart"
+    }
+  ],
+  "description": "Uniform reach at SeaPattern thresholds (5 m, 1.3 m/s), n 0.030, decay length 8.1 km; net positive below the line. Source: docs/net_energy/verify_tseng_musa.py (E, I), verify_reach_and_rotor.py (B).",
+  "expectations": [],
+  "id": "recipe:e4eff427",
+  "metadata": {
+    "figure": "hn-f1-loss-over-gain",
+    "generator": "docs/net_energy/easyplotter/make_figures.py",
+    "project": "Hydraulic_norsken"
+  },
+  "mode": "plotty",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "fingerprint": "sha256:a03449566e6b17720465922f8cf4697ac796aa2f3a262d0c903e01441f542477",
+      "id": "data",
+      "reader": "csv",
+      "uri": "docs/net_energy/easyplotter/data/f1_loss_over_gain.csv"
+    }
+  ],
+  "title": "Plant loss over turbine gain, by distance from the outlet"
+}

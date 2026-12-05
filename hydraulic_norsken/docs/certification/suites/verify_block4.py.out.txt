@@ -1,0 +1,17 @@
+PASS  E01 duplicated input: redundant(1,2) = 1 bit: residual 9.441e-07 (tol 1e-03)
+PASS  E01 output = input 1: unique(1) = 1 bit: residual 1.126e-06 (tol 1e-03)
+PASS  E01 exclusive OR: synergy(1,2) = 1 bit: residual 1.978e-06 (tol 1e-03)
+SKIP  original surd.py not found; vendored copy not compared
+PASS  mutual_info_bits equals SURD's MI for every input subset: residual 2.036e-12 (tol 1e-09)
+PASS  SURD terms sum to the joint mutual information: residual 2.776e-17 (tol 1e-09)
+PASS  threshold label: Sobol index of the driver = 1, of the bystander = 0: residual 8.745e-04 (tol 5e-03)
+PASS  threshold label: P(resolve) = 1 for the driver, 0 for the bystander: residual 0.000e+00 (tol 5e-03)
+      XOR label: Sobol first-order sum 0.0000; single gains 0.0000, 0.0000 bits; pair gain 1.0000 bits; SURD synergy 1.0000 bits
+PASS  XOR label: first-order indices and single gains ~ 0, pair gain = 1 bit, all of it synergy: residual 1.136e-04 (tol 5e-03)
+PASS  synthetic_rect: no gain exceeds the label entropy (0.9997 bits); max gain 0.5827: residual 0.000e+00 (tol 0e+00)
+PASS  synthetic_rect: information left after shuffling the label (bias, bits): residual 4.600e-03 (tol 1e-02)
+PASS  synthetic_pool: no gain exceeds the label entropy (0.9864 bits); max gain 0.5879: residual 0.000e+00 (tol 0e+00)
+PASS  synthetic_pool: information left after shuffling the label (bias, bits): residual 4.500e-03 (tol 1e-02)
+PASS  campaign plan on a toy table: expected picks, within budget, one per site: residual 0.000e+00 (tol 0e+00)
+
+13 of 13 checks passed

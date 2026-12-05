@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "countries": [
   "SE"
  ],
  "min_mw": 10.0,
- "candidates_per_country": 40,
+ "candidates_per_country": 200,
  "q_min_m3s": 20.0,
  "snap_m": 500,
  "far_snap_m": 2000,
@@ -17,9 +17,8 @@
  "counts": {
   "SE": {
    "plants": 147,
-   "candidates": 40,
+   "candidates": 107,
    "dropped": {
-    "not in top 40 of country": 67,
     "no river found (tier 1 or 2)": 17,
     "Q_mean < 20 m3/s": 14,
     "P < 10 MW": 9

@@ -1,0 +1,182 @@
+{
+  "task_id": "H326-SOURCE-20261205",
+  "agent_id": "agent_a",
+  "run_id": "H326-SOURCE-20261205-agent_a-20261205T094109Z",
+  "model_or_tool": "Claude Code 2.1.319 (Claude Code); claude-haiku-5-5, claude-sonnet-5-5; WebSearch, WebFetch",
+  "claims": [
+    {
+      "id": "C1",
+      "topic": "river_location",
+      "claim": "Forsmo power plant is at Forsmoforsen on the Ångermanälven river, in Forsmo village, Sollefteå municipality, Sweden. The river in the baseline is confirmed.",
+      "status": "direct",
+      "confidence": 0.9,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Intro/infobox",
+        "supporting_paraphrase": "The plant lies in Forsmo village, Sollefteå municipality, and dams the Ångermanälven. Vattenfall owns it."
+      }
+    },
+    {
+      "id": "C2",
+      "topic": "river_location",
+      "claim": "Vattenfall's own page lists the plant at Forsmoforsen on Ångermanälven. Output is given as 152 MWe, head 34 m, flow 600 m³/s, Kaplan turbines. Vattenfall owns 100%. The first unit started in 1948 and the rest in 1958. The page does not state annual production.",
+      "status": "direct",
+      "confidence": 0.85,
+      "source": {
+        "url": "https://powerplants.vattenfall.com/sv/forsmo/",
+        "publisher": "Vattenfall",
+        "title": "Våra kraftverk: Forsmo",
+        "access_date": "2026-12-05",
+        "page_section": "Facts box",
+        "supporting_paraphrase": "152 MWe, 34 m head, 600 m³/s, owner Vattenfall 100%, in operation. The 'Ovan damm' and 'Under damm' values are images and could not be read."
+      }
+    },
+    {
+      "id": "C3",
+      "topic": "geometry_bathymetry",
+      "claim": "The baseline head_m is null, but several sources give a head of about 34 m. Vattenfall and Swedish Wikipedia both say 34 m, and vonklopp.se says 34 m. A search snippet attributed 33.1 m to a Naturskyddsföreningen report. I could not open that report, so that figure is unverified. Whether 34 m is gross or net head is not stated.",
+      "status": "direct",
+      "confidence": 0.8,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Technical data",
+        "supporting_paraphrase": "Head 34 m, 4 Kaplan turbines, underground station."
+      }
+    },
+    {
+      "id": "C4",
+      "topic": "flow_operations",
+      "claim": "The design flow (utbyggnadsvattenföring) is 600 m³/s and the mean flow is 320 m³/s, according to Swedish Wikipedia. Vattenfall also gives 600 m³/s. The provenance of the mean flow is not given.",
+      "status": "direct",
+      "confidence": 0.75,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Technical data",
+        "supporting_paraphrase": "Mean flow 320 m³/s, design flow 600 m³/s, annual production 730 GWh."
+      }
+    },
+    {
+      "id": "C5",
+      "topic": "flow_operations",
+      "claim": "Installed capacity and annual energy differ between sources. The baseline has 155 MW and 753 GWh. Vattenfall gives 152 MWe. Swedish Wikipedia gives 160 MW in the infobox, 155 MW after the 1955 expansion in its history text, and 730 GWh/yr. vonklopp.se gives 158 MW. The baseline 753 GWh was not found in any source I opened. 155 MW is supported only as a historical figure.",
+      "status": "direct",
+      "confidence": 0.7,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Infobox and history",
+        "supporting_paraphrase": "Infobox 160 MW and 730 GWh. On 28 Jan 1955 a water permit allowed two more units and capacity rose to 155 MW."
+      }
+    },
+    {
+      "id": "C6",
+      "topic": "tailrace_outlet",
+      "claim": "Swedish Wikipedia lists the plant coordinate as 63.271139 N, 17.200231 E. This differs from the baseline JRC point (63.266912, 17.204441), about 0.5 km away. The source does not say whether its coordinate is the dam, the powerhouse or the tailrace. Neither point can be treated as the tailrace outlet.",
+      "status": "inference",
+      "confidence": 0.5,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Coordinates",
+        "supporting_paraphrase": "Coordinates 63°16′16″N 17°12′01″E. No tailrace location is stated."
+      }
+    },
+    {
+      "id": "C7",
+      "topic": "tailrace_outlet",
+      "claim": "The plant sits in a canyon several hundred metres downstream of the 1912 railway bridge, with a dam-crest crane. The page is silent on the tailrace and tunnels.",
+      "status": "direct",
+      "confidence": 0.55,
+      "source": {
+        "url": "https://www.vonklopp.se/wordpress/?p=5581",
+        "publisher": "vonklopp.se (private blog)",
+        "title": "Forsmo i Ångermanälven",
+        "access_date": "2026-12-05",
+        "page_section": "Body text",
+        "supporting_paraphrase": "Station in a canyon a few hundred metres downstream of the 1912 railway bridge, 34 m head, 158 MW. Not an official source."
+      }
+    },
+    {
+      "id": "C8",
+      "topic": "flow_operations",
+      "claim": "The legal history is as follows. On 13 Oct 1945 Vattenfall received a partial judgment (deldom) allowing the damming of Forsmoforsen. Unit 1 went into service on 16 Feb 1948. On 28 Jan 1955 a water permit allowed two more units. The two last units were commissioned in 1958. These are historical permits, not the current operating conditions.",
+      "status": "direct",
+      "confidence": 0.75,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Historia",
+        "supporting_paraphrase": "Partial judgment 13 Oct 1945. Water permit 28 Jan 1955 for two more units. First unit in service 16 Feb 1948."
+      }
+    },
+    {
+      "id": "C9",
+      "topic": "downstream_control",
+      "claim": "Swedish Wikipedia's navbox lists Moforsen before Forsmo and Sollefteå after it on the Ångermanälven. The page does not say they are adjacent or give any downstream control level. Sollefteå as the downstream plant is therefore only weakly supported.",
+      "status": "inference",
+      "confidence": 0.35,
+      "source": {
+        "url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+        "publisher": "Swedish Wikipedia",
+        "title": "Forsmo kraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Navbox",
+        "supporting_paraphrase": "The navbox lists Moforsen upstream and Sollefteå downstream. Nothing is stated about adjacency or levels."
+      }
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "U1",
+      "topic": "tailrace_outlet",
+      "search_attempt": "Searched Vattenfall, Wikipedia and vonklopp pages for a tailrace/utlopp location and coordinates.",
+      "why_unresolved": "No opened source gives a tailrace or outlet coordinate. The baseline JRC point is explicitly not a tailrace point."
+    },
+    {
+      "id": "U2",
+      "topic": "water_levels",
+      "search_attempt": "Opened the Vattenfall powerplants and fiskevatten pages for 'Ovan damm' and 'Under damm'.",
+      "why_unresolved": "The level values are in images that the fetch tool could not read. Regulation levels from the permit were not found."
+    },
+    {
+      "id": "U3",
+      "topic": "downstream_control",
+      "search_attempt": "Searched for the downstream reservoir and control, including the Sollefteå plant, and tried the Naturskyddsföreningen and 2011 Ångermanälven PDFs.",
+      "why_unresolved": "The Naturskyddsföreningen PDF exceeded the fetch size limit. The 2011 report PDF was unreadable. The Sollefteå dammed level and its backwater at the Forsmo tailrace are unverified."
+    },
+    {
+      "id": "U4",
+      "topic": "geometry_bathymetry",
+      "search_attempt": "Searched for bathymetry, cross-sections and the tailrace channel or tunnel geometry.",
+      "why_unresolved": "No public bathymetry or cross-section source was found."
+    },
+    {
+      "id": "U5",
+      "topic": "flow_operations",
+      "search_attempt": "Searched for measured or modelled flow and level data, including SMHI, and for current permit conditions such as minimum flow and short-term regulation.",
+      "why_unresolved": "None of the pages I opened gave time-series data, operator data resolution or the current permit terms. I did not open SMHI or Mark- och miljödomstolen documents."
+    },
+    {
+      "id": "U6",
+      "topic": "flow_operations",
+      "search_attempt": "Looked for the source of the 753 GWh annual figure in the baseline.",
+      "why_unresolved": "Opened sources give 730 GWh (Wikipedia). 753 GWh was not found."
+    }
+  ],
+  "method_note": "I ran three web searches, in Swedish and English, and opened five pages: the Vattenfall powerplants page, the Vattenfall fiskevatten page, sv.wikipedia, vonklopp.se and vattenkraft.info. The Naturskyddsföreningen PDF failed on size. The 2011 report PDF came back as compressed binary that could not be read. The vattenkraft.info page returned no facts. Several details came from search snippets only (33.1 m head, 157.5 MW, 850 GWh), and I did not use these as direct claims. Official permit documents, SMHI and Lantmäteriet were not reached, so levels, tailrace, bathymetry and current legal conditions remain unknown."
+}

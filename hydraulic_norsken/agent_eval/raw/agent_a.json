@@ -1,0 +1,56 @@
+{
+  "site": "H737 / Edsele",
+  "claims": [
+    {
+      "claim": "Edsele kraftverk is identified in official records as being on Faxälven, in Sollefteå municipality; the local project's Ångermanälven label is broader than the site-specific river name.",
+      "status": "direct",
+      "source_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "evidence": "Court notice for case M 1666-25 calls it Edsele vattenkraftverk i Faxälven, Sollefteå kommun.",
+      "confidence": 0.99
+    },
+    {
+      "claim": "Edsele is a regulated/impounded site, but that does not establish the hydraulic boundary level immediately downstream of the turbine outlet.",
+      "status": "direct",
+      "source_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+      "evidence": "SMHI's Svenskt Vattenarkiv report states Faxälven is regulated and impounded at Edsele kraftverk.",
+      "confidence": 0.98
+    },
+    {
+      "claim": "A current official case notice contains useful operational constraints for Edsele and identifies a route to the underlying application and environmental assessment.",
+      "status": "direct",
+      "source_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "evidence": "Notice dated 2025-06-19: technical turbine flow 270 m³/s, then-current legal limit 240 m³/s during short-term regulation upstream of Ramsele; company applied for 50–270 m³/s in those periods. Case documents and MKB are available from court and Sollefteå municipality.",
+      "confidence": 0.99
+    },
+    {
+      "claim": "Official public sources provide measured and modelled river-flow data, but I have not established that a measured series at a suitable station is available for this exact outlet.",
+      "status": "direct",
+      "source_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing/waterdischargeDaily",
+      "evidence": "SMHI describes measured/modelled discharge and S-HYPE where stations are absent; station matching is still required.",
+      "confidence": 0.96
+    },
+    {
+      "claim": "SMHI stores some data supplied by hydropower stations, but its own documentation cautions that the origin/method is not always known.",
+      "status": "direct",
+      "source_url": "https://www.smhi.se/kunskapsbanken/hydrologi/matning-av-flode-och-vattenstand/insamling-av-hydrologisk-data-over-tid",
+      "evidence": "SMHI says it receives and stores substantial hydrological data from power plants, but does not always know how data were produced.",
+      "confidence": 0.97
+    },
+    {
+      "claim": "Lantmäteriet provides hydrography, terrain-height and orthophoto products that support reach mapping; the sources found do not provide the submerged bed survey needed to verify bathymetry.",
+      "status": "direct",
+      "source_url": "https://www.lantmateriet.se/sv/geodata/vara-produkter/?category=finfo",
+      "evidence": "Products include maps, aerial photos, height data and hydrography; no Edsele submerged survey found in this search.",
+      "confidence": 0.91
+    }
+  ],
+  "unknowns": [
+    "Exact tailrace outlet coordinates and discharge path.",
+    "Whether JRC point 63.356465, 16.597823 marks powerhouse, dam or outlet.",
+    "Operating levels, datum and boundary water-level series.",
+    "Bed elevations, submerged cross-sections, depth and roughness.",
+    "Whether measured/operator flow and level records match the Edsele reach and subid 14633.",
+    "Whether MKB exhibits contain plans, levels or cross-sections; exhibits not inspected."
+  ],
+  "method_note": "Official SMHI, Swedish Courts and Lantmäteriet sources only; no verified exact outlet geometry, downstream levels or bathymetry."
+}

@@ -1,0 +1,109 @@
+{
+  "task_ids": [
+    "H336-SOURCE-COMP-001",
+    "H716-SOURCE-COMP-001"
+  ],
+  "verifier_id": "round3_verifier",
+  "verifier_method": "Fresh independent agent opened each preregistered source directly after report submission.",
+  "benchmark_checks": [
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "agent_id": "h336_agent_a",
+      "benchmark_id": "RAMSELE_TUNNEL_RETURN",
+      "verdict": "found",
+      "note": "Updated after independent verifier reviewed fuller submitted report findings; agents covered lake outlet, downstream tunnel discharge, VISS routing/return, ~9 km natural reach, and seasonal minima."
+    },
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "agent_id": "h336_agent_a",
+      "benchmark_id": "RAMSELE_BYPASS_RULES",
+      "verdict": "found",
+      "note": "Updated after independent verifier reviewed fuller submitted report findings; agents covered lake outlet, downstream tunnel discharge, VISS routing/return, ~9 km natural reach, and seasonal minima."
+    },
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "agent_id": "h336_agent_b",
+      "benchmark_id": "RAMSELE_TUNNEL_RETURN",
+      "verdict": "found",
+      "note": "Updated after independent verifier reviewed fuller submitted report findings; agents covered lake outlet, downstream tunnel discharge, VISS routing/return, ~9 km natural reach, and seasonal minima."
+    },
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "agent_id": "h336_agent_b",
+      "benchmark_id": "RAMSELE_BYPASS_RULES",
+      "verdict": "found",
+      "note": "Updated after independent verifier reviewed fuller submitted report findings; agents covered lake outlet, downstream tunnel discharge, VISS routing/return, ~9 km natural reach, and seasonal minima."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_DOWNSTREAM_REACH",
+      "verdict": "partly_found",
+      "note": "Report states the reach extends to sea but omits the preregistered approximately 35 km length."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_MINIMUM_FLOWS",
+      "verdict": "found",
+      "note": "Report gives 95 m3/s summer and 75 m3/s winter, explicitly attributing them to the county plan's summary of the current permit."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_OBSERVED_HIGH_FLOWS",
+      "verdict": "missed",
+      "note": "Report does not include the SMHI July 2000 and August 1993 comparison."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "/root/h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_DOWNSTREAM_REACH",
+      "verdict": "missed",
+      "note": "Report does not state the preregistered last-plant/natural downstream reach finding."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "/root/h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_MINIMUM_FLOWS",
+      "verdict": "missed",
+      "note": "Report does not state the preregistered seasonal permit minima."
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "agent_id": "/root/h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_OBSERVED_HIGH_FLOWS",
+      "verdict": "missed",
+      "note": "Report does not include the SMHI July 2000 and August 1993 comparison."
+    }
+  ],
+  "opened_sources": [
+    {
+      "url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+      "opened": true,
+      "locator": "PDF p. 231, note 134; Ramsele tunnel discharges into Faxälven downstream of Vagnforsdammen."
+    },
+    {
+      "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=12",
+      "opened": true,
+      "locator": "PDF p. 12, lines 387–392; Ramsele tunnel return, ~9 km natural channel, and 50/200 L/s seasonal minima."
+    },
+    {
+      "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "opened": true,
+      "locator": "PDF p. 11, lines 321–325; Sollefteå is last main-stem plant before sea, natural downstream reach ~35 km, and current permit minimums 95/75 m3/s."
+    },
+    {
+      "url": "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-oversvamningar/2000---oversvamningarna-i-sodra-norrland-i-juli",
+      "opened": true,
+      "locator": "Ångermanälven section, lines 77–79; 1,665 m3/s on 25 July 2000 vs 2,628 m3/s in August 1993."
+    }
+  ],
+  "preregistration_notes": [
+    "Independent verifier found no substantive mismatch in any preregistered source locator.",
+    "H336 verdicts were revised from partial to found after the fuller report findings were supplied to the verifier; the first summary had omitted those details."
+  ],
+  "clarification": {
+    "H336_revision": "Initial partial verdicts were based on incomplete normalized summaries. The full report statements and corrected summary cover all preregistered components. Independent verifier directly confirmed SMHI p.231 note 134 and VISS p.12 lines 387–392."
+  }
+}

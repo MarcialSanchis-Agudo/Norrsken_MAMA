@@ -1,0 +1,6 @@
+{
+  "task_ids": [],
+  "metric": "registered composite: claim support, topic coverage, unknown handling, benchmark recall, and confidence calibration",
+  "ranking_is_pilot_only": true,
+  "scorecards_by_task": []
+}

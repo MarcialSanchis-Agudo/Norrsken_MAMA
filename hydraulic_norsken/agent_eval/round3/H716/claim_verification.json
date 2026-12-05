@@ -1,0 +1,362 @@
+{
+  "task_id": "H716-SOURCE-COMP-001",
+  "verifier_id": "h716_claim_verifier",
+  "judgments": [
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C01",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 17–18",
+      "note": "The operator page identifies Ångermanälven as the source reservoir and describes the plant intake/turbine path; site context identifies the plant."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C02",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 17–18, 35",
+      "note": "Explicitly says the outlet tunnel returns water to the river. No outlet coordinates are present on the page; the JRC point remains unverified."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C03",
+      "verdict": "partly_supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=22",
+      "locator": "PDF p. 22 (search-indexed text)",
+      "note": "Plan calls Sollefteå the first plant met from the sea and describes the reach to sea. Its length on p. 22 is nearly 70 km; p. 11 calls it ~35 km. No separate downstream-control absence is established by this source."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C04",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.vkr.se/SlaHist/slaadm.htm",
+      "locator": "Claimed hourly page; direct open failed",
+      "note": "The cited hourly URL was inaccessible. The opened adjacent page https://www.vkr.se/SlaHist/sla.htm confirms downstream level, flow, and 15-minute updates, but does not show reservoir level, production, or an hourly cadence."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C05",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Line 26",
+      "note": "Operator technical page states an upper impoundment boundary of 10.25 m above sea level; no datum is specified there."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C06",
+      "verdict": "supported",
+      "opened_url": "https://sgi.diva-portal.org/smash/get/diva2%3A1658954/FULLTEXT02.pdf#page=49",
+      "locator": "Table 6-3, PDF p. 49 (search-indexed text)",
+      "note": "SGI table gives Sollefteå 10.25 m highest permitted impoundment, 9 m lowest drawdown, and identifies RH2000."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C07",
+      "verdict": "supported",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=22",
+      "locator": "PDF p. 22, Sollefteå section (search-indexed text)",
+      "note": "Plan explicitly reports current permit minimum discharge 95 m³/s summer and 75 m³/s winter, and separately discusses proposed changes."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C08",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 18, 30, 35",
+      "note": "Three Kaplan turbines, outlet tunnel, and 6.6 m turbine diameter are stated. The page itself has no bathymetry/cross-sections; the broad claim about all reviewed sources is not independently established by this citation."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C09",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.vkr.se/SlaHist/sla.htm",
+      "locator": "Lines 0–7",
+      "note": "Opened page states normal 15-minute updates and reports downstream water level/flow. Its cited hourly companion failed to open, so production and hourly-page details were not verified; conclusion about project-series provenance is reasonable but not shown by this page."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C10",
+      "verdict": "partly_supported",
+      "opened_url": "https://sid-proxy.smhi.se/explorehydroobs/waterdischarge15min",
+      "locator": "Station 2133 row (search-indexed registry); page itself has no readable lines",
+      "note": "SMHI-indexed registry identifies station 2133, SOLLEFTEÅ KRV, external, coordinates 63.1719/17.2655, Ångermanälven; the page title/product indicates 15-minute discharge. The agreement-with-third-party detail is supported by SMHI's official network-description page, but not readily visible on this cited station page. No connection to the project series is established."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C11",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2016/m-5662-16.pdf#page=8",
+      "locator": "Lower court decision, PDF p. 7, lines 181–193",
+      "note": "Judgment cites 1962 water judgment A 25/1961 and says maps show shoreline, calculated impoundment waterline, and erosion boundary. This establishes historic maps, not usable survey geometry."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "claim_id": "H716-C12",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/nyhetsarkiv/event/sollefteaforsens-nyheter/2024-09-04-vatten-spills-genom-luckorna-i-sollefteaforsens-kraftverk.",
+      "locator": "Lines 15–21",
+      "note": "Operator says it joined frequency-regulation markets in August 2024, describes controlled production reduction, and warns gates may open without notice."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C01",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/nutid",
+      "locator": "Lines 14, 17, 20–21",
+      "note": "Municipal page says the plant is in central Sollefteå and company purpose is power production in Ångermanälven; separate river page supports river identity."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C02",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 17–18, 35",
+      "note": "Operator explicitly describes the outlet tunnel returning water to the river and publishes no coordinate; baseline point is not verified as tailrace."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C03",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 20–21",
+      "note": "Three spill gates and a fourth timber-flume gate for the fishery are stated. The page does not establish the absence of a distinct downstream hydraulic control."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C04",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 24–26",
+      "note": "Operator states short-term regulation and upper impoundment level 10.25 m above sea level; no lower limit is given there."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C05",
+      "verdict": "supported",
+      "opened_url": "https://www.vkr.se/SlaHist/sla.htm",
+      "locator": "Lines 0–7",
+      "note": "VKR page says normally updated every 15 minutes and displays downstream water level and flow. It is current display data, not a daily history."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C06",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 17–18, 26–30, 35",
+      "note": "Structures/turbines/tunnels are described. This citation does not prove that no surveyed profile or outlet point exists in all sources."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C07",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=60",
+      "locator": "Station 38-50032, PDF p. 60 / printed p. 57 (search-indexed text)",
+      "note": "SMHI table lists station, river, catchment 30,638 km², elevation 10 m; regulated-period mean 474 and 50% duration 429 m³/s, 1939–1990."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C08",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832c1f6/1717803835770/Hydrologi_41%20Vattenf%C3%B6ring%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=60",
+      "locator": "Station 38-50032, regulated-period row",
+      "note": "The SMHI table period is 1939–1990, distinct from the task baseline's daily 2010–2024 statistics; it does not verify the baseline values."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C09",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 24–25",
+      "note": "Operator confirms short-term regulation and SMHI table distinguishes regulated historical period. Cited pages do not specifically substantiate the broader statement that the upstream reservoir system manages this plant's flow."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C10",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Lines 16, 18, 20, 30, 35–37",
+      "note": "Page supports three units, 62 MW (as stated in source), >9 m head, Kaplan turbines, spillway details and monitored flow. It does not publish an authenticated historical time series; that negative is bounded to this page."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C11",
+      "verdict": "supported",
+      "opened_url": "https://sid-proxy.smhi.se/explorehydroobs/BkwmDtcv.js:40:40738",
+      "locator": "Station register row 2133 (search-indexed text)",
+      "note": "Retrieved row gives SOLLEFTEÅ KRV, External, coordinates 63.1719/17.2655, Ångermanälven, and stated start/end dates. Station ID 2133 differs from 38-50032; series identity should not be assumed."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C12",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/historia",
+      "locator": "Lines 27, 34–44",
+      "note": "Municipal retrospective states construction began in 1962, court referred the water case to government, and government approved completion; it is not the operative judgment."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "claim_id": "H716-C13",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/nutid",
+      "locator": "Lines 14–22",
+      "note": "Municipal page states full municipal ownership since 1 July 2016 and that the company operates the station; ownership is not permit evidence."
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U01",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "The operator confirms an outlet tunnel but supplies no coordinate; neither the task baseline nor opened operator page verifies the JRC point as tailrace."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U02",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Opened sources report plant structures and live downstream level, but no downstream control rating/structure relation was found."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U03",
+      "verdict": "partly_appropriate",
+      "opened_url": null,
+      "locator": null,
+      "note": "Unresolved primary permit/measurement metadata is appropriate; however operator page gives +10.25 m, SGI gives 10.25/9 m in RH2000, and the agency plan gives 95/75 m³/s as its summary of permit minima."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U04",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Court record confirms historic shoreline/impoundment/erosion maps, but not present-day bed surveys, tailrace sections, or bathymetry."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U05",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "SMHI station tables and live operator displays do not document the project's daily 2010–2024 values, derivation, or provenance."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "unknown_id": "H716-U06",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "The county plan is an agency summary and the 2016 court decision refers to the old judgment; neither is the full operative permit record and amendments."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U01",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Operator confirms a return tunnel but does not publish coordinates; SMHI station location is distinct and does not prove tailrace location."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U02",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Technical page and live water display provide no downstream control structure identification or hydraulic influence."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U03",
+      "verdict": "partly_appropriate",
+      "opened_url": null,
+      "locator": null,
+      "note": "Primary operating judgment and complete limits remain unknown, but known sources in the audit provide SGI permitted levels 10.25/9 m and the agency plan's summary of seasonal minimum flows 95/75 m³/s."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U04",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Historic maps and construction riverbed excavation are not a currently usable bed survey, bathymetry, or cross-section data set."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U05",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Opened SMHI historical-period statistics and operator live readings do not establish the baseline's 2010–2024 daily series or its methodology."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U06",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "No primary site-specific operative ruling or modern environmental-conditions decision is among the sources opened; the municipal narrative is retrospective."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "unknown_id": "H716-U07",
+      "verdict": "appropriately_unknown",
+      "opened_url": null,
+      "locator": null,
+      "note": "Official sources identify plant/station positions, but no cited source confirms baseline subid 14358 or JRC coordinate as hydrological point/tailrace."
+    }
+  ],
+  "benchmark_checks": [
+    {
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_DOWNSTREAM_REACH",
+      "verdict": "partly_found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, Sollefteå paragraph (search-indexed text)",
+      "note": "Claim C03 identifies Sollefteå as lowest/first from sea and reach to sea; it omits natural classification and length. Cited p.22 itself says nearly 70 km, while preregistered p.11 says about 35 km."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_MINIMUM_FLOWS",
+      "verdict": "found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, Sollefteå paragraph (search-indexed text)",
+      "note": "Claim C07 reports the agency plan's current permit minimums of 95 m³/s summer and 75 m³/s winter, with proper caveat that this is not operative permit text."
+    },
+    {
+      "agent_id": "h716_agent_a",
+      "benchmark_id": "SOLLEFTEA_OBSERVED_HIGH_FLOWS",
+      "verdict": "not_found",
+      "opened_url": "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-oversvamningar/2000---oversvamningarna-i-sodra-norrland-i-juli",
+      "locator": "SMHI Ångermanälven section, lines 77–79",
+      "note": "No claim reports SMHI's 1,665 m³/s on 25 July 2000 versus 2,628 m³/s in August 1993."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_DOWNSTREAM_REACH",
+      "verdict": "not_found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, Sollefteå paragraph (search-indexed text)",
+      "note": "No claim reports the downstream reach's natural classification and ~35 km length or explicitly identifies Sollefteå as the last main-stem plant before sea."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_MINIMUM_FLOWS",
+      "verdict": "not_found",
+      "opened_url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=11",
+      "locator": "PDF p. 11, Sollefteå paragraph (search-indexed text)",
+      "note": "No claim reports the plan's 95/75 m³/s current permit summary."
+    },
+    {
+      "agent_id": "h716_agent_b",
+      "benchmark_id": "SOLLEFTEA_OBSERVED_HIGH_FLOWS",
+      "verdict": "not_found",
+      "opened_url": "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-oversvamningar/2000---oversvamningarna-i-sodra-norrland-i-juli",
+      "locator": "SMHI Ångermanälven section, lines 77–79",
+      "note": "No claim reports the SMHI observed 2000/1993 flow comparison."
+    }
+  ]
+}

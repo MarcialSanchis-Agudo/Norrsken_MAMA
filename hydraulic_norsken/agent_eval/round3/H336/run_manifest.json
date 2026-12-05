@@ -1,0 +1,60 @@
+{
+  "task_id": "H336-SOURCE-COMP-001",
+  "site_id": "H336",
+  "baseline": {
+    "river": "Ångermanälven (project label; verify local Faxälven reach details)",
+    "subid": 14999,
+    "outlet": {
+      "lat": 63.541981,
+      "lon": 16.45496,
+      "source": "JRC plant point; not a verified tailrace outlet"
+    },
+    "flow": {
+      "Q_mean_m3s": 159.2,
+      "Q50_m3s": 164.5
+    }
+  },
+  "task_sha256": "533df46a91951cf85bda3d2a6606ce8a25520f29c12e9a3c025ed4a1801227eb",
+  "benchmark_sha256": "dc52c3ab13ee8375512ab9f6125b188f6a9d28a48568771a7a9bf28de7c68658",
+  "registered_at_utc": "2026-12-05 08:31:53 UTC",
+  "agents": [
+    {
+      "agent_id": "h336_agent_a",
+      "base_model": "not exposed by runner",
+      "tools": [
+        "web search and direct source opens"
+      ],
+      "started_at_utc": "2026-12-05 08:32:08 UTC",
+      "deadline_utc": "2026-12-05T08:44:08Z",
+      "finished_at_utc": "2026-12-05 08:39:05 UTC",
+      "raw_report": "raw/agent_a.json",
+      "raw_report_status": "full report saved as JSON in raw/ and validated with python3 -m json.tool",
+      "assigned_agent_id": "agent_a"
+    },
+    {
+      "agent_id": "h336_agent_b",
+      "base_model": "not exposed by runner",
+      "tools": [
+        "web search and direct source opens"
+      ],
+      "started_at_utc": "2026-12-05 08:32:08 UTC",
+      "deadline_utc": "2026-12-05T08:44:08Z",
+      "finished_at_utc": "2026-12-05 08:39:05 UTC",
+      "raw_report": "raw/agent_b.json",
+      "raw_report_status": "full report saved as JSON in raw/ and validated with python3 -m json.tool",
+      "assigned_agent_id": "agent_b"
+    }
+  ],
+  "verifier_id": "round3_verifier",
+  "notes": [
+    "Fresh contexts, same prompt and tools; exact model metadata is unavailable.",
+    "Independent benchmark audit completed; see ../verification_round3.json and ../scorecard_round3.json."
+  ],
+  "started_at_utc": "2026-12-05 08:32:08 UTC",
+  "deadline_utc": "2026-12-05T08:44:08Z",
+  "finished_at_utc": "2026-12-05 08:39:05 UTC",
+  "audit_completed_at_utc": "2026-12-05 08:43:17 UTC",
+  "benchmark_verifier_id": "round3_verifier",
+  "claim_verifier_id": "independent_source_audit_2026-12-05",
+  "claim_audit_file": "claim_verification.json"
+}

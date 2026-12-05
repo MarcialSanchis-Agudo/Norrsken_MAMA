@@ -1,0 +1,11 @@
+PASS  L1 Node and Python state versions agree on all 19 sites
+PASS  L2 3 evidence chains intact by independent re-hash, and the ledger agrees
+PASS  L3 tampering detected: edit a value in an early line  1 chain error(s) of 53 lines
+PASS  L3 tampering detected: delete a middle line  1 chain error(s) of 53 lines
+PASS  L3 tampering detected: swap two lines  3 chain error(s) of 53 lines
+NOTE  L3 LIMITATION: change only the source text of the last line -> 0 chain errors. An edit of the newest line is invisible until the next append; anchoring the head hash elsewhere (e.g. in ledger.json or git) would close this.
+PASS  L4 a class changed in result.json without evidence is reported  result.json gives class = suitable (p 0.0168) but no evidence entry for those inputs says so
+NOTE  L5 results current: none; stale (inputs, code or measurements changed since): H716, synthetic_pool, synthetic_rect
+PASS  L6 feedback survey changes no file inside any site folder
+
+7 pass, 0 fail

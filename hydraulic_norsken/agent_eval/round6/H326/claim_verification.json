@@ -1,0 +1,251 @@
+{
+  "task_id": "H326-SOURCE-R6",
+  "verifier_id": "independent_verifier",
+  "judgments": [
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C1",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "fact box",
+      "note": "All matches; page has no coordinates.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C2",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "fact box Head",
+      "note": "34 m.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C3",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "fact box",
+      "note": "600 m3/s and 152 MWe seen; labeled design flow is a mild interpretation.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C4",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "infobox and history",
+      "note": "320, 600, 34, 160 MW infobox, 155 MW history all seen; 730 GWh seen.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C5",
+      "verdict": "supported",
+      "opened_url": "https://vattenkraft.info/?what=%C3%85ngerman%C3%A4lven",
+      "locator": "plant table",
+      "note": "Forsmo nr 2, 157.5 MW, 34 m; Moforsen nr 3 160 MW 28.1 m; 490 m3/s. Sollefteå is nr 1, so numbering supports sea-first order.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C6",
+      "verdict": "supported",
+      "opened_url": "https://en.wikipedia.org/wiki/Moforsen_Hydroelectric_Power_Station",
+      "locator": "intro",
+      "note": "15 km downstream of Moforsen is Forsmo; list order ambiguous; honestly labeled inference. The vattenkraft.info list also puts Sollefteå as nr 1.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C7",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "dam text",
+      "note": "10.25 m above sea level, head just over 9 m, short-term regulation seen.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C8",
+      "verdict": "partly_supported",
+      "opened_url": "http://shop.skogsstyrelsen.se/shop/9098/art95/10527395-397675-1835.pdf",
+      "locator": "Sollefteå section",
+      "note": "PDF unreadable to me. A search I ran supports 25 Jan 1966, A25/1961, 9.50-10.25, 1.25 m, but the lower limit is +9.50 at high flow, so the derived +9.00 is likely wrong; agent flagged as unverified.",
+      "numbers_seen": false
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C9",
+      "verdict": "partly_supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "head 34 m",
+      "note": "Head 34 m seen; +43.4 only via search; reservoir inference unsupported by any source, honestly labeled.",
+      "numbers_seen": false
+    },
+    {
+      "agent_id": "agent_a",
+      "claim_id": "C10",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/historia",
+      "locator": "head description",
+      "note": "Historia gives 9.6 m head; 1000 m3/s per gate is on the Teknik page (seen), not Historia; the claim attributes it correctly in its paraphrase.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C1",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "fact box",
+      "note": "Matches.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C2",
+      "verdict": "supported",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "fact box",
+      "note": "34 m, 600, 152 MWe seen.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C3",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "infobox",
+      "note": "All values seen.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C4",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "water permits",
+      "note": "13 Oct 1945 and 28 Jan 1955 seen.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C5",
+      "verdict": "supported",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "infobox coordinates",
+      "note": "63°16′16″N 17°12′01″E seen; not labeled as outlet.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C6",
+      "verdict": "supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Teknik",
+      "note": "10.25 m, 62 MW, 298 GWh, head just over 9 m seen; next-downstream hedged honestly.",
+      "numbers_seen": true
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C7",
+      "verdict": "partly_supported",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+      "locator": "Table 3",
+      "note": "Fetch failed (>10MB). My search result shows A25/1961 25/1 1966, 9.50-10.25, 1.25, M 7-99 16/11 2000 43.40, 1.60, so content corroborated; labeled unverified. Sänkningsgräns 'not stated' not confirmed.",
+      "numbers_seen": false
+    },
+    {
+      "agent_id": "agent_b",
+      "claim_id": "C8",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "Teknik",
+      "note": "10.25 seen; reservoir link is own arithmetic, flagged as inference.",
+      "numbers_seen": true
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U1",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "infobox",
+      "note": "Only plant coordinates exist."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U2",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "search result summary",
+      "note": "Search summaries give +9.50 as lower limit at high flow, 1.25 m amplitude; partly findable."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U3",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+      "locator": "Table 3 via search",
+      "note": "43.40 and 1.60 appear in search extract; Skogsstyrelsen mentions 160 cm."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U4",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "No bathymetry found."
+    },
+    {
+      "agent_id": "agent_a",
+      "unknown_id": "U5",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://powerplants.vattenfall.com/sv/forsmo/",
+      "locator": "n/a",
+      "note": "No series on pages."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U1",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "infobox",
+      "note": "Same."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U2",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://www.solleftea.se/sollefteaforsen/sollefteaforsen/teknik",
+      "locator": "search summary",
+      "note": "Lower limit +9.50 at flows >1960 reported in summary; findable partly."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U3",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "No time series found."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U4",
+      "verdict": "appropriately_unknown",
+      "opened_url": "https://sv.wikipedia.org/wiki/Forsmo_kraftverk",
+      "locator": "n/a",
+      "note": "None found."
+    },
+    {
+      "agent_id": "agent_b",
+      "unknown_id": "U5",
+      "verdict": "partly_appropriate",
+      "opened_url": "https://vattenkraft.info/?what=%C3%85ngerman%C3%A4lven",
+      "locator": "plant table",
+      "note": "vattenkraft.info numbers Sollefteå 1, Forsmo 2, supporting downstream order; backwater extent still unknown."
+    }
+  ],
+  "benchmark_checks": []
+}

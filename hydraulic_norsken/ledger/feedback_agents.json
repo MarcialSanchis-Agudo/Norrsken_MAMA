@@ -1,0 +1,29 @@
+{
+  "_note": "Agents that refine Block 1 and 2 inputs when Block 3/4 say an assumed input weighs on the class. Several agents may propose a value for the same input; ledger/feedback.mjs runs every runnable one and a fixed rule (judge, below) decides. 'directness': direct = the agent reads the quantity itself (a level, a width); proxy = it infers it from something else (a model flag). 'requires': what the agent needs that this machine may lack; agents with unmet requirements are listed as work for people, never run.",
+  "judge": {
+    "_note": "Fixed rule, not tuned. Grade = (kind, directness). Agreement needs at least two agents; a single proposal gets the contested weight, never a fixed value. Highest-grade proposals decide; if they disagree nothing is accepted and the measurement that resolves the input is escalated. contested_weight is the probability kept on the winning value when a lower-grade proposal disagrees (a setting, recorded on every decision).",
+    "kind_rank": {"observation": 3, "model": 2, "assumption": 1},
+    "directness_rank": {"direct": 2, "proxy": 1},
+    "contested_weight": 0.9,
+    "agreed_sd": 0.05,
+    "_write_back": "An accepted value is logged as measure.agents.<input> {value, sd}; priors.json is never edited. agreed_sd 0.05 makes the other value of a binary input carry a likelihood of exp(-200): in effect fixed. Contested or single source: sd chosen so the likelihood ratio is contested_weight/(1-contested_weight) = 9, i.e. 0.9 from a 50/50 prior.",
+    "min_information_bits": 0.001
+  },
+  "agents": [
+    {"id": "nap_levels", "kind": "deterministic", "directness": "direct",
+     "proposes": ["reservoir_control"],
+     "command": ["python3", "ledger/agents/nap_levels.py", "--site", "{site}"],
+     "what": "Länsstyrelsen NAP plant appendix: own regulated maximum level minus head, against the next reservoir's level"},
+    {"id": "shype_topology", "kind": "deterministic", "directness": "proxy",
+     "proposes": ["reservoir_control"],
+     "command": ["python3", "ledger/agents/shype_topology.py", "--site", "{site}"],
+     "what": "SMHI S-HYPE: does a subcatchment just downstream of the plant hold a lake"},
+    {"id": "reach_from_osm", "kind": "deterministic", "directness": "direct",
+     "proposes": ["w_scale"], "requires": ["network:openstreetmap"],
+     "command": ["python3", "reach_from_osm.py", "--site", "{site}"],
+     "what": "Block 1 width script; writes reach.csv itself (run on the Mac)"},
+    {"id": "block1_sites_geometry", "kind": "human", "proposes": ["reservoir_control", "pool_offset_m", "pool_drop_low_m", "w_scale"]},
+    {"id": "block2_flow_regime", "kind": "human", "proposes": ["Q50_m3s", "q95_ratio"]},
+    {"id": "field_team", "kind": "human", "proposes": ["d_mean_m", "bed_slope", "shape_r", "n_manning", "pool_drop_low_m"]}
+  ]
+}

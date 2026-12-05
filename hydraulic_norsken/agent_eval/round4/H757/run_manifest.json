@@ -1,0 +1,62 @@
+{
+  "task_id": "H757-SOURCE-COMP-001",
+  "site_id": "H757",
+  "baseline": {
+    "river": "Ångermanälven",
+    "subid": 15508,
+    "outlet": {
+      "lat": 63.690491,
+      "lon": 16.872475,
+      "source": "JRC plant point; not a verified tailrace outlet"
+    },
+    "flow": {
+      "Q_mean_m3s": 184.97150453874795,
+      "Q50_m3s": 180.24933,
+      "resolution": "daily; model/S-HYPE; 2010-01-01 to 2024-12-31",
+      "n_days": 5479
+    }
+  },
+  "task_sha256": "9362e9b3ca009a62b3e33324141a649de90e097f35003696504871b62d6f02df",
+  "benchmark_sha256": "38de743f8191b89131a315a024fa89aa38436b73faf972cd30b1f2a878da32d2",
+  "registered_at_utc": "2026-12-05 09:07:55 UTC",
+  "registered_before_agent_start": true,
+  "agents": [
+    {
+      "agent_id": "agent_a",
+      "base_model": "not exposed by runner",
+      "tools": [
+        "public web search and direct source opens"
+      ],
+      "started_at_utc": "2026-12-05 09:08:12 UTC",
+      "deadline_utc": "2026-12-05T09:22:55Z",
+      "raw_report": "raw/agent_a.json",
+      "assigned_agent_id": "h757_agent_a",
+      "finished_at_utc": "2026-12-05 09:11:06 UTC",
+      "raw_report_status": "full JSON report saved in raw/ and validated"
+    },
+    {
+      "agent_id": "agent_b",
+      "base_model": "not exposed by runner",
+      "tools": [
+        "public web search and direct source opens"
+      ],
+      "started_at_utc": "2026-12-05 09:08:12 UTC",
+      "deadline_utc": "2026-12-05T09:22:55Z",
+      "raw_report": "raw/agent_b.json",
+      "assigned_agent_id": "h757_agent_b",
+      "finished_at_utc": "2026-12-05 09:11:06 UTC",
+      "raw_report_status": "full JSON report saved in raw/ and validated"
+    }
+  ],
+  "benchmark_verifier_id": null,
+  "claim_verifier_id": "independent_verifier",
+  "notes": [
+    "Fresh contexts, same task and tools; exact model metadata is unavailable.",
+    "Preregistered benchmark source and locator were opened before agent launch.",
+    "All 22 direct/inference claims, 13 unknowns, and six benchmark outcomes were audited; see H757/claim_verification.json and H757/scorecard_full_round4.json."
+  ],
+  "started_at_utc": "2026-12-05 09:08:12 UTC",
+  "finished_at_utc": "2026-12-05 09:11:06 UTC",
+  "claim_verification_file": "claim_verification.json",
+  "audit_completed_at_utc": "2026-12-05 09:16:37 UTC"
+}

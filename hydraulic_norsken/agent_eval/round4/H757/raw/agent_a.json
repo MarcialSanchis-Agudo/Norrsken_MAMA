@@ -1,0 +1,233 @@
+{
+  "task_id": "H757-SOURCE-COMP-001",
+  "agent_id": "agent_a",
+  "run_id": "H757-SOURCE-COMP-001-agent-a-20261205",
+  "model_or_tool": "Codex GPT-6; web.run",
+  "claims": [
+    {
+      "id": "H757-C001",
+      "topic": "river_location",
+      "claim": "The Länsstyrelsen basin action plan identifies Edensforsen as the seventh hydropower plant on the Ångermanälven main stem; its plant table lists 71 MW and 322 GWh/year.",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf",
+        "publisher": "Länsstyrelsen (County Administrative Board), hosted by VISS",
+        "title": "Åtgärdsplan för Ångermanälvens avrinningsområde, del 5",
+        "access_date": "2026-12-05",
+        "page_section": "Printed pp. 16 and 23; table 2 and section ‘Edensforsen’",
+        "supporting_paraphrase": "The plant table lists Edensforsen on ‘Huvudfåran’ (main channel), 71 MW and 322 GWh. The site section calls it the seventh main-stem plant."
+      }
+    },
+    {
+      "id": "H757-C002",
+      "topic": "river_location",
+      "claim": "The 2010 appellate case concerns the Edensforsen power plant in the Ångermanälven in Sollefteå municipality; the reproduced lower-court record gives SWEREF 99 N 7063325, E 599325 for the plant case location.",
+      "status": "direct",
+      "confidence": 0.92,
+      "source": {
+        "url": "https://lagen.nu/dom/mod/2010:52",
+        "publisher": "Lagen.nu (public transcription of the court record; original decision by Miljööverdomstolen)",
+        "title": "MÖD 2010:52 — Tillstånd till upprustning och effektivisering av vattenkraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Lines 127–138, case heading, location and lower-court disposition",
+        "supporting_paraphrase": "The heading names the Edensforsen plant in Ångermanälven, Sollefteå municipality; the attached lower-court judgment gives the SWEREF coordinates above. These are case/plant coordinates, not identified as a tailrace point."
+      }
+    },
+    {
+      "id": "H757-C003",
+      "topic": "tailrace_outlet",
+      "claim": "A 2021 field-report account describes water leaving the Edensforsen plant through a tunnel and outlet channel that discharges to Ångermanälven 2.2 km below the regulating dam; the report also maps the plant, channel, dry natural channel and ‘Uman’ feature.",
+      "status": "direct",
+      "confidence": 0.88,
+      "source": {
+        "url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "publisher": "Naturskyddsföreningen (Swedish Society for Nature Conservation), secondary field report",
+        "title": "Ångermanälvens huvudfåra",
+        "access_date": "2026-12-05",
+        "page_section": "Printed p. 165, Edensforsen subsection; map immediately following the description",
+        "supporting_paraphrase": "The report says the tunnel and outlet channel meet the river 2.2 km downstream of the dam and labels the outlet on a site map. It provides no surveyed outlet coordinates."
+      }
+    },
+    {
+      "id": "H757-C004",
+      "topic": "downstream_control",
+      "claim": "The Länsstyrelsen action plan states that the natural channel below Edensforsen is about two kilometres long, lacks a minimum release condition, and has no fishway; this is a basin-plan description, not a measured downstream stage or control rating.",
+      "status": "direct",
+      "confidence": 0.98,
+      "source": {
+        "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf",
+        "publisher": "Länsstyrelsen, hosted by VISS",
+        "title": "Åtgärdsplan för Ångermanälvens avrinningsområde, del 5",
+        "access_date": "2026-12-05",
+        "page_section": "Printed p. 23, section ‘Edensforsen’",
+        "supporting_paraphrase": "The plan says the natural channel is approximately two kilometres and has neither minimum flow nor a fish passage."
+      }
+    },
+    {
+      "id": "H757-C005",
+      "topic": "water_levels",
+      "claim": "In the 2010 turbine-upgrade case, the judgment record says the upstream raising and lowering limits (dämnings- and sänkningsgränser) would not change. It does not publish numerical elevations for those limits in the cited passage.",
+      "status": "direct",
+      "confidence": 0.91,
+      "source": {
+        "url": "https://lagen.nu/dom/mod/2010:52",
+        "publisher": "Lagen.nu (public transcription of the court record; original decision by Miljööverdomstolen)",
+        "title": "MÖD 2010:52 — Tillstånd till upprustning och effektivisering av vattenkraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Attached lower-court judgment, ‘Tillåtlighet’, lines 192–193",
+        "supporting_paraphrase": "The record says the upgrade would increase turbine water use while upstream raising/lowering limits remained unchanged."
+      }
+    },
+    {
+      "id": "H757-C006",
+      "topic": "geometry_bathymetry",
+      "claim": "The field report describes the natural channel immediately below the plant as mostly exposed rock, with some near-bank deposits of gravel, stone and boulders; its lower part had shallow still pools. This is a qualitative habitat inventory, not surveyed bathymetry or cross-section data.",
+      "status": "direct",
+      "confidence": 0.87,
+      "source": {
+        "url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "publisher": "Naturskyddsföreningen, secondary field report",
+        "title": "Ångermanälvens huvudfåra",
+        "access_date": "2026-12-05",
+        "page_section": "Printed pp. 165–166, Edensforsen subsection; biotope and near-environment inventory",
+        "supporting_paraphrase": "The inventory characterizes bed material as bedrock near the plant, with gravel/stone/boulders near banks and in the lower channel; pools were shallow and stagnant at the visit."
+      }
+    },
+    {
+      "id": "H757-C007",
+      "topic": "geometry_bathymetry",
+      "claim": "The county action plan says seasonal minimum releases in both the plant and natural channel, environmentally adapted flow regulation and a fish passage were assessed as needed measures at Edensforsen. These are proposed measures in an action plan, not an operative permit condition or court order.",
+      "status": "direct",
+      "confidence": 0.98,
+      "source": {
+        "url": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lv%C3%A4ns%20avrinningsomr%C3%A5de.pdf",
+        "publisher": "Länsstyrelsen, hosted by VISS",
+        "title": "Åtgärdsplan för Ångermanälvens avrinningsområde, del 5",
+        "access_date": "2026-12-05",
+        "page_section": "Printed p. 23, Edensforsen proposed measures",
+        "supporting_paraphrase": "The agency plan says it sees a need for seasonally adapted minimum flows in the plant and natural channel, adapted regulation and a functional fish passage."
+      }
+    },
+    {
+      "id": "H757-C008",
+      "topic": "flow_operations",
+      "claim": "MÖD 2010:52 affirmed permission to refurbish and improve aggregate 1 and divert through the plant the amount the turbines could take, stated nominally as 340 m³/s. This is a historical ruling on the upgrade application; it is not evidence that 340 m³/s was being passed in ordinary operation or that it describes every current permit condition.",
+      "status": "direct",
+      "confidence": 0.95,
+      "source": {
+        "url": "https://lagen.nu/dom/mod/2010:52",
+        "publisher": "Lagen.nu (public transcription of the court record; original decision by Miljööverdomstolen)",
+        "title": "MÖD 2010:52 — Tillstånd till upprustning och effektivisering av vattenkraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Lines 135–145, lower-court disposition; lines 84–90, appellate reasoning",
+        "supporting_paraphrase": "The lower court permitted the turbine upgrade and diversion at the turbines’ nominal swallowing capacity of 340 m³/s; the appellate court affirmed the disposition. The ruling separately recounts that, pending the case, the operator reported operation at up to 240 m³/s."
+      }
+    },
+    {
+      "id": "H757-C009",
+      "topic": "flow_operations",
+      "claim": "The SMHI Vattenweb documentation says area-model outputs include daily water-flow calculations and can be retrieved as daily, monthly or annual mean values; values can be presented with or without replacement by observations at gauged points. S-HYPE is a model, so a value sourced from it must not be labelled an operator measurement.",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://vattenwebb.smhi.se/modelarea/",
+        "publisher": "SMHI / Vattenwebb (service operated for Havs- och vattenmyndigheten)",
+        "title": "Modelldata per område",
+        "access_date": "2026-12-05",
+        "page_section": "Service description, lines 19–23",
+        "supporting_paraphrase": "SMHI describes S-HYPE as a catchment model with daily calculations and says flow values can be downloaded as daily, monthly or annual means, with or without observed-value updates at measurement points."
+      }
+    },
+    {
+      "id": "H757-C010",
+      "topic": "flow_operations",
+      "claim": "SMHI describes its S-HYPE historical analysis data as model-derived daily values by subcatchment, driven by geographic and land information and daily precipitation and temperature series. The source warns generally that modelled output and measured flow are different products.",
+      "status": "direct",
+      "confidence": 0.99,
+      "source": {
+        "url": "https://www.smhi.se/data/sok-oppna-data-i-utforskaren/hydrologisk-modell-s-hype-historiska-analysdata",
+        "publisher": "SMHI",
+        "title": "Hydrologisk modell S-HYPE: Historiska analysdata",
+        "access_date": "2026-12-05",
+        "page_section": "Dataset description and use section",
+        "supporting_paraphrase": "The data description says S-HYPE computes hydrological data for each subcatchment per day, with inputs including hydrology/topography/land information and daily precipitation and temperature."
+      }
+    },
+    {
+      "id": "H757-C011",
+      "topic": "flow_operations",
+      "claim": "A non-governmental river report attributes stations-corrected daily flows for 2004–2019 to SMHI and says zero release from Edensforsen occurred. This is the report’s account of the flow series, not independently verified plant telemetry.",
+      "status": "direct",
+      "confidence": 0.79,
+      "source": {
+        "url": "https://cdn.naturskyddsforeningen.se/uploads/2025/01/angermanalvens_huvudfara_lagupplost.pdf",
+        "publisher": "Naturskyddsföreningen, secondary field report",
+        "title": "Ångermanälvens huvudfåra",
+        "access_date": "2026-12-05",
+        "page_section": "Printed p. 165, Edensforsen subsection",
+        "supporting_paraphrase": "The report states that stations-corrected SMHI daily flows for 2004–2019 show zero tapping, and that there is no minimum-flow condition in the water judgment."
+      }
+    },
+    {
+      "id": "H757-C012",
+      "topic": "flow_operations",
+      "claim": "The official 2010 judgment says the upstream water-level raising and lowering limits would remain unchanged in the upgrade, while the outlet/natural channel would experience less spill flow as more water went through the upgraded turbine. No plant-specific operator stage or discharge time series is published in that judgment.",
+      "status": "direct",
+      "confidence": 0.9,
+      "source": {
+        "url": "https://lagen.nu/dom/mod/2010:52",
+        "publisher": "Lagen.nu (public transcription of the court record; original decision by Miljööverdomstolen)",
+        "title": "MÖD 2010:52 — Tillstånd till upprustning och effektivisering av vattenkraftverk",
+        "access_date": "2026-12-05",
+        "page_section": "Attached lower-court judgment, ‘Tillåtlighet’, lines 192–194; appellate reasoning lines 92–94",
+        "supporting_paraphrase": "The applicant forecast greater turbine diversion and reduced spill days in the natural channel; the text does not provide daily operator records or water-level readings."
+      }
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "H757-U001",
+      "topic": "tailrace_outlet",
+      "search_attempt": "Reviewed the Länsstyrelsen basin action plan, the 2010 MÖD case transcription and the Naturskyddsföreningen Edensforsen site map and description.",
+      "why_unresolved": "The public material identifies a channel mouth about 2.2 km below the dam but does not publish a surveyed coordinate for the tailrace outlet. The task baseline’s JRC plant point is not independently shown by a source to be the outlet."
+    },
+    {
+      "id": "H757-U002",
+      "topic": "water_levels",
+      "search_attempt": "Reviewed the 2010 turbine-upgrade judgment and official basin-plan sections for Edensforsen; searched public SMHI/Vattenweb documentation for water-level data.",
+      "why_unresolved": "No directly applicable numerical upstream operating elevations, downstream control level, gauge datum, rating curve or current plant-specific water-level series was located. The judgment only states that the upstream raising/lowering limits were unchanged by the upgrade."
+    },
+    {
+      "id": "H757-U003",
+      "topic": "geometry_bathymetry",
+      "search_attempt": "Reviewed the county action plan and the Naturskyddsföreningen report’s Edensforsen biotope inventory and map.",
+      "why_unresolved": "Qualitative bed materials and approximate channel lengths are available, but no surveyed bathymetry, cross-sections, bed elevations, channel control section or current design drawings were located."
+    },
+    {
+      "id": "H757-U004",
+      "topic": "flow_operations",
+      "search_attempt": "Reviewed official SMHI descriptions of S-HYPE and Vattenweb area-data downloads and the field report’s reference to SMHI station-corrected daily flow data for 2004–2019.",
+      "why_unresolved": "I could not retrieve a point-specific public series for subid 15508 and independently reproduce the task baseline’s Q_mean 184.97 m³/s and Q50 180.25 m³/s, or validate its exact 2010-01-01 to 2024-12-31 date span. The task-provided figures therefore remain unverified; they should be treated as model outputs only if the underlying file confirms that provenance."
+    },
+    {
+      "id": "H757-U005",
+      "topic": "flow_operations",
+      "search_attempt": "Searched for an official Uniper/Sydkraft plant telemetry page and reviewed the public judgment record and SMHI data descriptions.",
+      "why_unresolved": "No public operator-supplied plant inflow, turbine release, spill, generation, or stage time series with sampling resolution and provenance was found. The court’s 340 m³/s figure is a nominal permitted capacity from a historical upgrade decision, not a measured operating series."
+    },
+    {
+      "id": "H757-U006",
+      "topic": "flow_operations",
+      "search_attempt": "Reviewed the county action plan, the 2010 appellate ruling and a public NGO report, and searched for later Edensforsen modern-environmental-conditions decisions or current permit documents.",
+      "why_unresolved": "Public sources found document historical permits and agency recommendations, but not a consolidated current permit or a later operative ruling confirming present-day flow, level and fish-passage conditions. The county plan’s proposed measures are recommendations, not proof of an operative condition."
+    },
+    {
+      "id": "H757-U007",
+      "topic": "river_location",
+      "search_attempt": "Compared the task baseline’s JRC plant coordinate with the Länsstyrelsen action plan, court record and site map/report.",
+      "why_unresolved": "No inspected source states that the JRC plant coordinate is the tailrace outlet. It cannot be reused as an outlet coordinate absent a source that explicitly validates that relationship."
+    }
+  ],
+  "method_note": "Read the task instructions and task-stated baseline only; independently researched public sources and directly opened the sources listed in claims. Prioritized official Länsstyrelsen, SMHI and court materials, with the Naturskyddsföreningen field report clearly identified as secondary evidence. Distinguished the 2010 applicant’s upgrade request, the court’s ruling, and the county plan’s recommendations. Did not infer that a plant point is a tailrace coordinate, did not calculate hydraulics, and did not verify the numerical flow baseline against a downloaded subid-specific SMHI series. Access date for all sources: 2026-12-05."
+}

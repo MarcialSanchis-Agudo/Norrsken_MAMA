@@ -1,0 +1,44 @@
+{
+ "id": "H976",
+ "type": "reservoir",
+ "level_m": null,
+ "source": "auto: next hydro plant downstream: Lottefors (OpenStreetMap) 7.21 km along the river (HydroRIVERS NEXT_DOWN chain, local UTM EPSG:32633)",
+ "level_note": "DEM water level: task 4. Legal dämningsgräns/sänkningsgräns: not scriptable; 05_agent_enrich.py",
+ "next_plants_downstream": [
+  {
+   "id": "osm:way/281273089",
+   "name": "Lottefors",
+   "source": "OpenStreetMap",
+   "dist_km": 7.21
+  },
+  {
+   "id": "H1646",
+   "name": "Lottefors",
+   "source": "JRC H1646, 13.76 MW",
+   "dist_km": 9.29
+  },
+  {
+   "id": "osm:way/219119558",
+   "name": "Dönje",
+   "source": "OpenStreetMap",
+   "dist_km": 11.22
+  },
+  {
+   "id": "H977",
+   "name": "Dönje",
+   "source": "JRC H977, 40 MW",
+   "dist_km": 12.23
+  }
+ ],
+ "reservoir_fraction": 0.0,
+ "lake_fraction": 0.0,
+ "osm_hydro_features_near_line": 3,
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam); downstream_control is reservoir",
+ "outlet_source": "auto: snapped plant point (HydroRIVERS)",
+ "flags": [
+  "backwater of the next plant at the outlet not confirmed (needs its dämningsgräns and the DEM level)",
+  "OSM features named like this plant ignored as 'next plant': ['Norränge']",
+  "outlet not verified (snapped plant point)"
+ ]
+}

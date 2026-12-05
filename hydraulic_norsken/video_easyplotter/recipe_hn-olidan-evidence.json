@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "id": "recipe:hn-olidan-evidence",
+ "mode": "plotty",
+ "atomic": true,
+ "title": "Olidan: what the evidence changed",
+ "description": "Probability of a qualifying zone at Olidan (H517): open data, + documented water levels, + planned fairway scenario.",
+ "sources": [
+  {
+   "id": "d1",
+   "reader": "csv",
+   "uri": "video_easyplotter/olidan_before_after.csv",
+   "fingerprint": "sha256:630784796ffb3170459851b615a5d956d7093a86395e6b2632f844b312ba9122"
+  }
+ ],
+ "expectations": [],
+ "metadata": {
+  "project": "Hydraulic_norsken",
+  "generator": "video_easyplotter/make_recipes.py"
+ },
+ "commands": [
+  {
+   "name": "plotty.dataset.load",
+   "input": {
+    "path": "video_easyplotter/olidan_before_after.csv",
+    "reader": "auto",
+    "seriesId": 1
+   }
+  },
+  {
+   "name": "plotty.series.set-data",
+   "input": {
+    "seriesId": 1,
+    "x": "step",
+    "y": "p_suitable"
+   }
+  },
+  {
+   "name": "plotty.series.set-style",
+   "input": {
+    "seriesId": 1,
+    "label": "P(suitable)",
+    "plotType": "bar",
+    "color": "#EF9F27"
+   }
+  },
+  {
+   "name": "plotty.plot.set-labels",
+   "input": {
+    "title": "Olidan: one public document moves the decision",
+    "x": "",
+    "y": "Probability a qualifying zone exists"
+   }
+  }
+ ]
+}

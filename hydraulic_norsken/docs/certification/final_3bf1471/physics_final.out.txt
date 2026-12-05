@@ -1,0 +1,24 @@
+PASS  P1 area vs quadrature (relative): 1.714e-11 (tol 1e-06)
+PASS  P1 conveyance vs quadrature of h(y)^(5/3) (relative): 8.094e-10 (tol 1e-05)
+PASS  P1 critical depth vs root of Q^2 T = g A^3 (relative): 1.350e-11 (tol 1e-06)
+PASS  P1 normal depth vs root of K sqrt(S0) = Q (relative): 3.539e-10 (tol 1e-06)
+PASS  P1 depth band vs brute force, 0.5 mm grid (m): 4.919e-04 (tol 2e-03)
+PASS  P1 velocity band vs brute force, 0.5 mm grid (m): 4.955e-04 (tol 2e-03)
+PASS  P2 hk standard step (ds 20 m) vs independent GVF ODE, 8 non-prismatic reaches (max |dh|, m): 7.009e-05 (tol 5e-03)
+PASS  P3 hk tangent-linear transmission vs finite difference of the independent ODE (absolute): 4.176e-04 (tol 5e-03)
+PASS  P4 hk.evaluate vs brute force: criteria that disagree with a band margin >= 5 cm (123 of 160 draws, 3 criteria): 0.000e+00 (tol 0e+00)  all disagreements: 0; draws within 5 cm of the 10 m threshold: 2; excluded near-critical: 37
+      checked draws by brute-force outcome (False/True): depth_ok 52/71, velocity_ok 17/106, zone_ok 71/52
+PASS  P4 every criterion was tested on both outcomes, at least 10 draws each (0 = yes): 0.000e+00 (tol 0e+00)
+PASS  P5 reweighting posterior mean vs conjugate normal (m): 1.399e-03 (tol 5e-03)
+PASS  P5 reweighting posterior sd vs conjugate normal (m): 3.403e-04 (tol 5e-03)
+PASS  P5 posterior sampling mean vs conjugate normal (m): 2.122e-05 (tol 5e-03)
+PASS  P5 posterior sampling sd vs conjugate normal (m): 4.219e-04 (tol 5e-03)
+PASS  P5 effective sample size of weights (1,1,0,0) = 2: 0.000e+00 (tol 1e-12)
+PASS  P6 D1 point prior 6 m, measurement 9.0 +- 0.2 m: |posterior mean - 9.0| (m): 1.014e-03 (tol 2e-02)
+PASS  P6 D1 same: |posterior sd - 0.2| (m): 4.907e-04 (tol 2e-02)
+PASS  P6 D2 q95_ratio obs 0.500 with Q95_m3s prior: |posterior-sampling mean - reweighting mean|: 1.065e-04 (tol 5e-03)
+PASS  P6 D2 same: |posterior-sampling mean - 0.500|: 7.207e-04 (tol 1e-02)
+NOTE  P7 H716: share of weighted zone draws whose transmission was set to 0 without a critical section: 0.0000 (11660 zone draws). Such draws count as net gain in the flag.
+
+19 pass, 0 fail, 1 findings
+exit 0

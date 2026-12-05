@@ -1,0 +1,41 @@
+id,name,lon,lat,x_km,y_km,MW,state,state_code,p_suitable,next_measurement,drop_reason
+H1009,Granfors,20.3833,64.1833,236.3,196.25,40.0,dropped,0,,,no river found (tier 1 or 2)
+H1057,Letten,12.6675,60.7122,-154.04,-195.47,36.0,dropped,0,,,no river found (tier 1 or 2)
+H1200,Klippen,13.116,56.1237,-147.74,-706.46,27.0,dropped,0,,,Q_mean < 20 m3/s
+H125,Juktan,17.22,65.29,79.94,311.32,26.0,dropped,0,,,no river found (tier 1 or 2)
+H1256,Juktans Storjuktan- Damm,17.2233,65.293,80.09,311.66,26.0,dropped,0,,,no river found (tier 1 or 2)
+H137,Ritsem Ritsem G1 - Ritse,17.4849,67.7298,83.63,582.87,304.0,dropped,0,,,Q_mean < 20 m3/s
+H1467,Turinge,17.45,59.2,111.02,-365.32,18.0,dropped,0,,,no river found (tier 1 or 2)
+H1484,Flasjön,13.9833,60.0833,-84.11,-267.76,17.3866100123223,dropped,0,,,no river found (tier 1 or 2)
+H1548,Skymnäs,15.0167,62.9167,-24.47,46.42,15.6,dropped,0,,,no river found (tier 1 or 2)
+H1605,Gideabacka,19.1267,63.3311,180.93,97.54,14.0,dropped,0,,,Q_mean < 20 m3/s
+H162,Kilforsen Kilforsen,16.7129,63.5494,60.07,117.26,275.0,dropped,0,,,no river found (tier 1 or 2)
+H1744,Noppikoski,14.7095,61.4899,-41.95,-112.07,10.0,dropped,0,,,Q_mean < 20 m3/s
+H1824,Leringsforsen,16.4066,62.5909,46.4,10.43,9.0,dropped,0,,,P < 10 MW
+H1840,Vässinkoski,14.7127,61.4905,-41.79,-112.0,8.69330500616118,dropped,0,,,P < 10 MW
+H1862,Bassalt,13.2833,56.75,-135.13,-637.19,8.0,dropped,0,,,no river found (tier 1 or 2)
+H1873,Storavan bergnäs krv,18.1667,65.6833,122.07,356.56,8.0,dropped,0,,,P < 10 MW
+H1967,Balforsens krv,18.4856,64.6552,142.07,242.99,7.30237620517539,dropped,0,,,P < 10 MW
+H2027,Langed,12.3076,58.9243,-183.19,-393.23,5.45,dropped,0,,,P < 10 MW
+H2031,Svartafors,15.4919,58.45,-0.47,-450.34,4.62483826327775,dropped,0,,,P < 10 MW
+H2103,Abelvattnet,14.9819,65.5452,-23.85,338.71,4.6,dropped,0,,,P < 10 MW
+H2121,Kinna,12.6838,57.5093,-168.18,-551.45,3.12958980221802,dropped,0,,,P < 10 MW
+H2489,Prästforsens krv,17.0769,60.6686,85.89,-202.61,3.0,dropped,0,,,P < 10 MW
+H2490,Långå,13.0809,62.4637,-124.34,-1.71,156.0,dropped,0,,,no river found (tier 1 or 2)
+H281,Hjälta,17.8665,62.9834,119.51,55.95,180.0,dropped,0,,,Q_mean < 20 m3/s
+H334,Hackren,13.5087,63.1979,-99.83,79.15,152.0,dropped,0,,,Q_mean < 20 m3/s
+H456,Olden,13.5404,63.7499,-96.37,140.46,116.0,dropped,0,,,Q_mean < 20 m3/s
+H482,Krokströmmen Krokstromme,17.2946,63.5322,88.93,116.02,113.0,dropped,0,,,Q_mean < 20 m3/s
+H489,Nämforsen Namforsen,17.6922,64.0449,106.67,173.62,113.0,dropped,0,,,Q_mean < 20 m3/s
+H520,Järnvägsforsen,17.3167,62.3833,93.63,-11.66,100.0,dropped,0,,,Q_mean < 20 m3/s
+H531,Bastusel Bastusel G1 - B,18.6732,65.4036,146.81,326.56,100.0,dropped,0,,,no river found (tier 1 or 2)
+H576,Stora Stensjon,17.4658,59.049,112.41,-382.08,99.0,dropped,0,,,no river found (tier 1 or 2)
+H578,Grundsjoarna,13.0921,62.5321,-123.48,5.87,88.0,dropped,0,,,Q_mean < 20 m3/s
+H590,Randi,19.5165,66.7064,176.51,473.42,86.0,dropped,0,,,no river found (tier 1 or 2)
+H629,Bjurfors nedre krv,15.9237,60.065,23.51,-270.68,78.0,dropped,0,,,Q_mean < 20 m3/s
+H715,Rebnisjaure rebnis krv,17.1072,66.499,71.26,445.59,64.0,dropped,0,,,no river found (tier 1 or 2)
+H724,Lossen,22.5704,65.7953,321.8,384.56,62.0,dropped,0,,,no river found (tier 1 or 2)
+H733,Selsfors,20.2712,64.2212,230.56,200.04,61.0,dropped,0,,,no river found (tier 1 or 2)
+H772,Blasjön,14.3549,59.5938,-64.44,-322.6,57.0,dropped,0,,,no river found (tier 1 or 2)
+H773,Kymmen,12.7573,59.9743,-152.58,-277.68,56.0,dropped,0,,,Q_mean < 20 m3/s
+H939,Bjurfors övre krv,15.9237,60.065,23.51,-270.68,42.0,dropped,0,,,Q_mean < 20 m3/s

@@ -1,0 +1,113 @@
+{
+  "atomic": true,
+  "commands": [
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f3_staircase.csv",
+        "reader": "auto",
+        "seriesId": 1
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 1,
+        "x": "plant",
+        "y": "tailwater_minus_next_level_m"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Tailwater minus next reservoir's maximum level",
+        "plotType": "bar",
+        "seriesId": 1
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "label": "Next reservoir's regulation range"
+      },
+      "name": "plotty.series.create"
+    },
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f3_staircase.csv",
+        "reader": "auto",
+        "seriesId": 2
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 2,
+        "x": "plant",
+        "y": "next_reservoir_amplitude_m"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Next reservoir's regulation range",
+        "plotType": "bar",
+        "seriesId": 2
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "axis": "x",
+        "type": "categorical"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "axis": "y",
+        "type": "linear"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "title": "Each plant's tailwater sits at the next reservoir's level",
+        "x": "Plant (screened sites)",
+        "y": "Metres"
+      },
+      "name": "plotty.plot.set-labels"
+    },
+    {
+      "input": {
+        "reason": "Hydraulic_norsken hn-f3-staircase"
+      },
+      "name": "plotty.plot.generate"
+    },
+    {
+      "input": {
+        "delivery": "download",
+        "fallback": "figure"
+      },
+      "name": "plotty.export.slaides-chart"
+    }
+  ],
+  "description": "Tailwater = own maximum regulated level minus head; Länsstyrelsen Västernorrland, Bilaga 1 (2024). Source: docs/net_energy/verify_reach_and_rotor.py (A).",
+  "expectations": [],
+  "id": "recipe:4f80dfca",
+  "metadata": {
+    "figure": "hn-f3-staircase",
+    "generator": "docs/net_energy/easyplotter/make_figures.py",
+    "project": "Hydraulic_norsken"
+  },
+  "mode": "plotty",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "fingerprint": "sha256:c4be6a4b7e2fbce4dfdd0da0893e6283fb716a03b0d62a059410ba1b2d556ae7",
+      "id": "data",
+      "reader": "csv",
+      "uri": "docs/net_energy/easyplotter/data/f3_staircase.csv"
+    }
+  ],
+  "title": "Each plant's tailwater sits at the next reservoir's level"
+}

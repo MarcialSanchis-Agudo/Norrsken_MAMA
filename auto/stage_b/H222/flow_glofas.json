@@ -1,0 +1,68 @@
+{
+ "id": "H222",
+ "snap_lat": 66.97618881218851,
+ "snap_lon": 18.56964574220726,
+ "target_Q_mean_hr_m3s": 41.809,
+ "match_period": "2019",
+ "n_cells": 25,
+ "alternatives": [
+  {
+   "lat": 66.925,
+   "lon": 18.475,
+   "ring": 2,
+   "mean": 50.064,
+   "ratio": 1.197
+  },
+  {
+   "lat": 67.025,
+   "lon": 18.525,
+   "ring": 1,
+   "mean": 57.534,
+   "ratio": 1.376
+  },
+  {
+   "lat": 66.975,
+   "lon": 18.525,
+   "ring": 1,
+   "mean": 57.71,
+   "ratio": 1.38
+  },
+  {
+   "lat": 67.025,
+   "lon": 18.475,
+   "ring": 2,
+   "mean": 57.389,
+   "ratio": 1.373
+  },
+  {
+   "lat": 67.075,
+   "lon": 18.475,
+   "ring": 2,
+   "mean": 25.909,
+   "ratio": 0.62
+  },
+  {
+   "lat": 67.075,
+   "lon": 18.525,
+   "ring": 2,
+   "mean": 25.716,
+   "ratio": 0.615
+  }
+ ],
+ "cell_lat": 66.925,
+ "cell_lon": 18.475006,
+ "ring": 2,
+ "ratio_match": 1.197,
+ "Q_mean_m3s": 48.81,
+ "Q50_m3s": 28.79,
+ "Q95_m3s": 17.66,
+ "Q05_m3s": 146.23,
+ "n_days": 5479,
+ "coverage": 1.0,
+ "ratio_full_mean_hr": 1.168,
+ "flags": [],
+ "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (66.925, 18.475) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 42 m3/s (ratio 1.20, 2019); 2010-2024",
+ "Q95_convention": "flow exceeded 95% of days (5th percentile)",
+ "regulated_low_flow": true,
+ "regulated_reason": "JRC type HDAM (storage dam)"
+}

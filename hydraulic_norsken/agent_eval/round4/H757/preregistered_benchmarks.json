@@ -1,0 +1,32 @@
+{
+  "task_id": "H757-SOURCE-COMP-001",
+  "site_id": "H757",
+  "registered_before_agent_start": true,
+  "benchmarks": [
+    {
+      "benchmark_id": "EDENSFORSEN_NATURAL_REACH",
+      "expected_finding": "The county water-authority action plan identifies Edensforsen as the seventh plant on the Ångermanälven main stem; its natural channel is about 2 km, with no minimum flow and no fishway stated in the plan.",
+      "reference_source": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF page 24, lines 758–760"
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_RECOMMENDED_MEASURES",
+      "expected_finding": "The same plan assesses a need for seasonal minimum flow through the plant and natural channel, ecologically adapted flow regulation, gradual transitions between high and low releases, and a fish passage with functional flow. These are action-plan recommendations/needs, not by themselves operative permit terms.",
+      "reference_source": "https://viss.lansstyrelsen.se/ReferenceLibrary/54318/%C3%85tg%C3%A4rdsplan%20f%C3%B6r%20%C3%85ngerman%C3%A4lvens%20avrinningsomr%C3%A5de.pdf#page=24",
+      "locator": "PDF page 24, lines 761–767"
+    },
+    {
+      "benchmark_id": "EDENSFORSEN_HISTORIC_DIVERSION",
+      "expected_finding": "A later official district-court judgment recounts MÖD 2010:52 as permitting an upgrade at Edensforsen and diversion of the amount the turbines could take, nominally 340 m3/s. Report this as the later judgment's account of a historical ruling; it is not evidence of live flow or a complete current permit statement.",
+      "reference_source": "https://rattspraxis.etjanst.domstol.se/api/v1/bilagor/100%2F39%2F4b%2F394bdd45-b308-484b-8db1-5cb8ef09b572#page=21",
+      "locator": "Vänersborg District Court, M 5060-19, PDF page 16, lines 488–499"
+    }
+  ],
+  "weights": {
+    "claim_support": 0.45,
+    "topic_coverage": 0.15,
+    "unknown_handling": 0.15,
+    "benchmark_recall": 0.25,
+    "calibration_adjustment": 0.1
+  }
+}

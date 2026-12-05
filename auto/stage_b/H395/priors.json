@@ -1,0 +1,16 @@
+{
+ "Q50_m3s": {
+  "dist": "lognormal",
+  "median": 27.9,
+  "gsd": 1.245,
+  "kind": "model",
+  "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (64.475, 15.525) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 30 m3/s (ratio 0.93, 2019); 2010-2024; band from GloFAS/measured Q50 at SMHI Sollefteå KRV 2133, Lasele KRV 1736, Stornorrfors KRV 1734 (2010-2024), ratios [0.803, 0.861, 0.985], gsd covers them; median = GloFAS / 0.883 (mean ratio): GloFAS underestimated Q50 at all 3 stations; correction comes from 3 regulated Swedish stations, applied Europe-wide"
+ },
+ "Q95_m3s": {
+  "dist": "lognormal",
+  "median": 13.19,
+  "gsd": 2.304,
+  "kind": "model",
+  "source": "auto: GloFAS v4 via Open-Meteo Flood API, cell (64.475, 15.525) chosen from 5x5 by mean-flow match to HydroRIVERS DIS_AV_CMS 30 m3/s (ratio 0.93, 2019); 2010-2024; band from GloFAS/measured Q95 at SMHI Sollefteå KRV 2133, Lasele KRV 1736, Stornorrfors KRV 1734 (2010-2024), ratios [1.458, 2.304, 0.846], gsd covers them; no median correction; Q95 = flow exceeded 95% of days (5th percentile)"
+ }
+}

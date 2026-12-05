@@ -1,0 +1,148 @@
+id,name,lon,lat,x_km,y_km,MW,state,state_code,p_suitable,next_measurement,drop_reason
+H1009,Granfors,20.3833,64.1833,236.3,196.25,40.0,dropped,0,,,no river found (tier 1 or 2)
+H1033,Sikfors,21.1832,65.5258,261.52,348.27,40.0,candidate_not_run,1,,,
+H1034,Skedvi,15.8087,60.3982,16.95,-233.67,38.0,unsuitable,2,0.0005,operating_log,
+H1048,Lovons Krv,15.6421,63.8296,6.97,147.85,37.0,candidate_not_run,1,,,
+H1049,Grytfors,19.1135,65.2955,167.86,315.65,37.0,candidate_not_run,1,,,
+H1057,Letten,12.6675,60.7122,-154.04,-195.47,36.0,dropped,0,,,no river found (tier 1 or 2)
+H1058,Rengard,20.0465,64.9335,214.04,278.29,36.0,candidate_not_run,1,,,
+H1063,Sveg Sveg,14.2453,62.0181,-65.46,-52.95,35.5414012738853,candidate_not_run,1,,,
+H1064,Vargön,12.3744,58.3556,-182.3,-456.61,35.3,uncertain,3,0.3089,echo_sounder,
+H1103,Spjutmo,14.3181,61.0839,-63.54,-156.88,35.0,candidate_not_run,1,,,
+H1116,Laforsen,15.5219,61.9374,1.15,-62.56,32.0,candidate_not_run,1,,,
+H1122,Karsefors,13.1136,56.5017,-146.44,-664.43,31.4,candidate_not_run,1,,,
+H1133,Sädvajaur sädva,16.5495,66.467,46.59,441.5,31.0,candidate_not_run,1,,,
+H1198,Parteboda,15.6913,62.5175,9.82,1.96,30.0,candidate_not_run,1,,,
+H1200,Klippen,13.116,56.1237,-147.74,-706.46,27.0,dropped,0,,,Q_mean < 20 m3/s
+H1217,Öjeforsen,16.068,62.4867,29.17,-1.35,27.0,candidate_not_run,1,,,
+H1218,Asele,17.3065,64.0984,87.74,178.97,27.0,candidate_not_run,1,,,
+H1240,Dabbsjö,15.4658,64.6077,-1.63,234.37,26.0,candidate_not_run,1,,,
+H125,Juktan,17.22,65.29,79.94,311.32,26.0,dropped,0,,,no river found (tier 1 or 2)
+H1256,Juktans Storjuktan- Damm,17.2233,65.293,80.09,311.66,26.0,dropped,0,,,no river found (tier 1 or 2)
+H126,Trängslet Trangslet G1 -,13.7314,61.3816,-94.19,-123.08,330.0,candidate_not_run,1,,,
+H127,Vietas Vietas G1 - Vieta,18.3535,67.4934,121.42,558.04,330.0,unsuitable,2,0.0,,
+H1287,Vittjärv Vittjarv,21.5538,65.846,275.11,385.34,25.1411047743267,unsuitable,2,0.1321,echo_sounder,
+H1338,Halvfari,13.5311,62.4166,-101.36,-7.73,24.0,candidate_not_run,1,,,
+H1351,Hällforsens,18.6923,64.5834,152.3,235.49,22.0,unsuitable,2,0.0,,
+H1355,Näs Nas,16.4763,60.1749,53.99,-258.14,21.3471337579617,unsuitable,2,0.0001,operating_log,
+H137,Ritsem Ritsem G1 - Ritse,17.4849,67.7298,83.63,582.87,304.0,dropped,0,,,Q_mean < 20 m3/s
+H1382,Matfors,17.382,62.2919,97.29,-21.72,21.0,candidate_not_run,1,,,
+H1383,Volgsjöfors,15.7126,64.3076,10.25,201.02,20.0,candidate_not_run,1,,,
+H1389,Alfta,16.0068,61.3411,27.03,-128.76,20.0,candidate_not_run,1,,,
+H1436,Parki,18.9747,66.8309,151.95,485.81,20.0,candidate_not_run,1,,,
+H1445,Yngeredsfors,12.7782,57.0531,-164.58,-602.39,18.8,candidate_not_run,1,,,
+H1467,Turinge,17.45,59.2,111.02,-365.32,18.0,dropped,0,,,no river found (tier 1 or 2)
+H1484,Flasjön,13.9833,60.0833,-84.11,-267.76,17.3866100123223,dropped,0,,,no river found (tier 1 or 2)
+H1526,Bullerforsen,15.4369,60.5089,-3.45,-221.4,16.6911456118294,unsuitable,2,0.1838,echo_sounder,
+H1548,Skymnäs,15.0167,62.9167,-24.47,46.42,15.6,dropped,0,,,no river found (tier 1 or 2)
+H1568,Blybergs kraftverk,14.1461,61.1469,-72.64,-149.7,15.0,candidate_not_run,1,,,
+H1572,Traryd,13.7561,56.5843,-106.78,-656.44,14.4,candidate_not_run,1,,,
+H1578,Landafors,16.6333,61.25,60.61,-138.47,14.0831541099811,candidate_not_run,1,,,
+H1596,Motala,15.0824,58.5605,-24.22,-437.98,14.0,candidate_not_run,1,,,
+H1605,Gideabacka,19.1267,63.3311,180.93,97.54,14.0,dropped,0,,,Q_mean < 20 m3/s
+H162,Kilforsen Kilforsen,16.7129,63.5494,60.07,117.26,275.0,dropped,0,,,no river found (tier 1 or 2)
+H1646,Lottefors,16.4,61.4167,47.88,-120.13,13.76,candidate_not_run,1,,,
+H1665,Skogaby,13.1833,56.5306,-142.05,-661.38,12.5,candidate_not_run,1,,,
+H1669,Sils,14.5812,63.3265,-45.86,92.23,12.0,unsuitable,2,0.0012,operating_log,
+H1670,Mockfjärd,14.9643,60.5015,-29.33,-222.1,12.0,candidate_not_run,1,,,
+H1699,Hermansboda,15.8434,62.5418,17.61,4.69,12.0,candidate_not_run,1,,,
+H1741,Nissaström,13.0086,56.8419,-151.5,-626.4,11.2,candidate_not_run,1,,,
+H1744,Noppikoski,14.7095,61.4899,-41.95,-112.07,10.0,dropped,0,,,Q_mean < 20 m3/s
+H175,Porsi Porsi G3 - Porsi,20.6538,66.429,228.95,446.33,274.0,candidate_not_run,1,,,
+H1798,Viforsens,17.1729,62.3111,86.43,-19.89,10.0,candidate_not_run,1,,,
+H1824,Leringsforsen,16.4066,62.5909,46.4,10.43,9.0,dropped,0,,,P < 10 MW
+H1840,Vässinkoski,14.7127,61.4905,-41.79,-112.0,8.69330500616118,dropped,0,,,P < 10 MW
+H1862,Bassalt,13.2833,56.75,-135.13,-637.19,8.0,dropped,0,,,no river found (tier 1 or 2)
+H1873,Storavan bergnäs krv,18.1667,65.6833,122.07,356.56,8.0,dropped,0,,,P < 10 MW
+H1967,Balforsens krv,18.4856,64.6552,142.07,242.99,7.30237620517539,dropped,0,,,P < 10 MW
+H202,Krångede Krangede,16.0706,63.1462,28.66,71.98,250.0,uncertain,3,0.6141,echo_sounder,
+H2027,Langed,12.3076,58.9243,-183.19,-393.23,5.45,dropped,0,,,P < 10 MW
+H2031,Svartafors,15.4919,58.45,-0.47,-450.34,4.62483826327775,dropped,0,,,P < 10 MW
+H2103,Abelvattnet,14.9819,65.5452,-23.85,338.71,4.6,dropped,0,,,P < 10 MW
+H2121,Kinna,12.6838,57.5093,-168.18,-551.45,3.12958980221802,dropped,0,,,P < 10 MW
+H222,Seitevare Seitevare G1 -,18.5737,66.9768,133.63,501.1,225.0,candidate_not_run,1,,,
+H227,Gallejaur Gallejaur G1 -,19.4674,65.1273,185.45,297.97,214.0,candidate_not_run,1,,,
+H234,Harrsele,19.5667,64.0003,198.12,173.15,210.0,unsuitable,2,0.0001,operating_log,
+H2489,Prästforsens krv,17.0769,60.6686,85.89,-202.61,3.0,dropped,0,,,P < 10 MW
+H2490,Långå,13.0809,62.4637,-124.34,-1.71,156.0,dropped,0,,,no river found (tier 1 or 2)
+H27,Harsprånget Harspranget ,19.8184,66.8853,188.38,494.16,871.0,candidate_not_run,1,,,
+H275,Laxede Laxede,20.826,66.2682,238.11,429.15,207.0,candidate_not_run,1,,,
+H281,Hjälta,17.8665,62.9834,119.51,55.95,180.0,dropped,0,,,Q_mean < 20 m3/s
+H285,Ligga Ligga G3 - Ligga,19.8963,66.8094,192.37,485.97,175.0,uncertain,3,0.3617,echo_sounder,
+H305,Hojum Hojum,12.2785,58.2802,-188.29,-464.72,172.0,uncertain,3,0.287,operating_log,
+H307,Bergeforsen Bergeforsen,17.3851,62.5194,96.72,3.56,160.0,unsuitable,2,0.0289,echo_sounder,
+H319,Sällsjö,20.9528,64.7507,258.38,261.4,160.0,candidate_not_run,1,,,
+H320,Midskog Vermunt,15.2339,63.2412,-13.32,82.44,155.0,candidate_not_run,1,,,
+H326,Forsmo Forsmo,17.2044,63.2669,85.25,86.41,155.0,uncertain,3,0.2578,echo_sounder,
+H3287,Faxälven,17.0968,63.1837,80.1,77.02,178.0,candidate_not_run,1,,,
+H334,Hackren,13.5087,63.1979,-99.83,79.15,152.0,dropped,0,,,Q_mean < 20 m3/s
+H336,Ramsele,16.455,63.542,47.31,116.22,150.0,candidate_not_run,1,,,
+H359,Akkats Akkats,19.8198,66.6314,190.4,465.98,149.044585987261,candidate_not_run,1,,,
+H360,Hölleforsen,16.6678,62.9508,59.05,50.67,140.0,candidate_not_run,1,,,
+H361,Lasele,16.8403,63.5554,66.37,118.05,140.0,unsuitable,2,0.0029,operating_log,
+H378,Kvistforsen,20.8634,64.7449,254.21,260.39,140.0,candidate_not_run,1,,,
+H385,Moforsen,16.9876,63.3683,74.14,97.41,135.0,candidate_not_run,1,,,
+H388,Stadsforsen,16.6547,62.9901,58.31,55.02,132.0,unsuitable,2,0.0001,operating_log,
+H392,Vargfors Vargfors,19.6829,65.0222,196.29,286.96,131.0,candidate_not_run,1,,,
+H395,Korsselbränna,15.5326,64.4674,1.56,218.77,130.0,candidate_not_run,1,,,
+H402,Stalon Stalon G1 - Stalo,15.8275,64.9458,15.42,272.0,130.0,candidate_not_run,1,,,
+H409,Höljes Holjes,12.5452,60.951,-159.5,-168.65,128.0,candidate_not_run,1,,,
+H450,Älvkarleby Alvkarleby,17.442,60.5637,106.12,-213.74,125.0,candidate_not_run,1,,,
+H456,Olden,13.5404,63.7499,-96.37,140.46,116.0,dropped,0,,,Q_mean < 20 m3/s
+H465,Järpströmmen,13.4603,63.3445,-101.74,95.52,114.0,candidate_not_run,1,,,
+H48,Stornorrfors Stornorrfor,20.0513,63.852,222.88,158.29,575.0,unsuitable,2,0.0205,echo_sounder,
+H482,Krokströmmen Krokstromme,17.2946,63.5322,88.93,116.02,113.0,dropped,0,,,Q_mean < 20 m3/s
+H489,Nämforsen Namforsen,17.6922,64.0449,106.67,173.62,113.0,dropped,0,,,Q_mean < 20 m3/s
+H497,Torpshammar,16.3253,62.4728,42.41,-2.75,110.0,candidate_not_run,1,,,
+H502,Tuggen,18.8781,64.4794,161.77,224.41,105.0,unsuitable,2,0.0029,operating_log,
+H517,Olidan Olidan,12.2726,58.275,-188.67,-465.28,104.0,uncertain,3,0.3718,echo_sounder,
+H519,Umluspen,17.1017,65.095,74.99,289.5,100.0,candidate_not_run,1,,,
+H520,Järnvägsforsen,17.3167,62.3833,93.63,-11.66,100.0,dropped,0,,,Q_mean < 20 m3/s
+H530,Grundfors,17.5442,64.9687,96.16,276.06,100.0,unsuitable,2,0.0,,
+H531,Bastusel Bastusel G1 - B,18.6732,65.4036,146.81,326.56,100.0,dropped,0,,,no river found (tier 1 or 2)
+H533,Langbjörn Langbjorn,16.7869,63.6366,63.54,127.03,99.3630573248407,candidate_not_run,1,,,
+H576,Stora Stensjon,17.4658,59.049,112.41,-382.08,99.0,dropped,0,,,no river found (tier 1 or 2)
+H577,Järkvissle,16.6377,62.8018,57.82,34.07,96.5,unsuitable,2,0.0,,
+H578,Grundsjoarna,13.0921,62.5321,-123.48,5.87,88.0,dropped,0,,,Q_mean < 20 m3/s
+H584,Mittan,13.1977,62.456,-118.37,-2.79,88.0,candidate_not_run,1,,,
+H590,Randi,19.5165,66.7064,176.51,473.42,86.0,dropped,0,,,no river found (tier 1 or 2)
+H594,Hammarforsens,16.3546,63.1129,42.97,68.44,85.0,candidate_not_run,1,,,
+H617,Hällby,17.2199,63.8792,84.19,154.49,84.0,candidate_not_run,1,,,
+H628,Svarthalsforsens,16.5694,63.0289,53.93,59.26,80.0,unsuitable,2,0.0413,echo_sounder,
+H629,Bjurfors nedre krv,15.9237,60.065,23.51,-270.68,78.0,dropped,0,,,Q_mean < 20 m3/s
+H641,Gammelänge,16.1611,63.1419,33.21,71.55,78.0,unsuitable,2,0.0336,echo_sounder,
+H651,Ajaure,15.6256,65.5092,5.79,334.61,75.0,candidate_not_run,1,,,
+H654,Trangfors,16.2,59.6333,39.35,-318.55,73.0,candidate_not_run,1,,,
+H676,Storfinfors Storfinnfors,16.1206,63.5979,30.68,122.23,112.0,candidate_not_run,1,,,
+H68,Porjus Porjus G11 - Porj,19.7961,66.9543,186.88,501.75,455.0,uncertain,3,0.4675,echo_sounder,
+H697,Hallby Gulsele,17.145,63.8212,80.69,147.95,68.0,candidate_not_run,1,,,
+H706,Boden Boden,21.683,65.8174,281.28,382.74,65.3668724132495,candidate_not_run,1,,,
+H707,Näverede,15.3209,63.2236,-8.97,80.47,64.0,candidate_not_run,1,,,
+H71,Messaure Messaure G1 - M,20.3453,66.6912,213.01,474.32,450.0,uncertain,3,0.3614,operating_log,
+H715,Rebnisjaure rebnis krv,17.1072,66.499,71.26,445.59,64.0,dropped,0,,,no river found (tier 1 or 2)
+H716,Solleftea,17.2771,63.1679,89.18,75.5,62.0,unsuitable,2,0.1166,echo_sounder,
+H724,Lossen,22.5704,65.7953,321.8,384.56,62.0,dropped,0,,,no river found (tier 1 or 2)
+H733,Selsfors,20.2712,64.2212,230.56,200.04,61.0,dropped,0,,,no river found (tier 1 or 2)
+H736,Gardiken gardikfors,15.8565,65.477,16.45,331.07,60.0,candidate_not_run,1,,,
+H737,Edsele,16.5978,63.3565,54.74,95.7,60.0,candidate_not_run,1,,,
+H757,Edensforsen,16.8725,63.6905,67.64,133.1,60.0,candidate_not_run,1,,,
+H766,Stenkullafors,17.2469,64.2943,84.24,200.68,58.0,candidate_not_run,1,,,
+H772,Blasjön,14.3549,59.5938,-64.44,-322.6,57.0,dropped,0,,,no river found (tier 1 or 2)
+H773,Kymmen,12.7573,59.9743,-152.58,-277.68,56.0,dropped,0,,,Q_mean < 20 m3/s
+H78,Letsi Letsi G1 - Letsi,20.3802,66.5032,216.18,453.59,435.0,candidate_not_run,1,,,
+H805,Kattstrupeforsen,14.5799,63.3264,-45.93,92.23,56.0,unsuitable,2,0.0012,operating_log,
+H831,Krangfors,20.4667,64.75,235.39,259.42,53.8984910381993,candidate_not_run,1,,,
+H839,Pengfors krv,19.6676,63.9214,203.61,164.71,51.0,unsuitable,2,0.0,,
+H882,Stensele,17.232,65.0544,81.22,285.15,50.0,candidate_not_run,1,,,
+H888,Frykfors Fryken,13.2996,59.5438,-124.01,-326.67,47.0,candidate_not_run,1,,,
+H895,Skallböle,16.9622,62.3641,75.41,-14.26,46.0,candidate_not_run,1,,,
+H901,Kvarnsveden,15.4371,60.4858,-3.44,-223.97,45.6398512823462,unsuitable,2,0.0093,echo_sounder,
+H938,Rusfors,18.2422,64.7176,130.2,249.4,45.0,unsuitable,2,0.0,,
+H939,Bjurfors övre krv,15.9237,60.065,23.51,-270.68,42.0,dropped,0,,,Q_mean < 20 m3/s
+H940,Untra,17.4392,60.5642,105.96,-213.69,42.0,candidate_not_run,1,,,
+H972,Batfors,20.2237,64.8326,223.21,267.7,42.0,candidate_not_run,1,,,
+H973,Tasan,13.5697,59.3864,-109.29,-344.64,40.0,candidate_not_run,1,,,
+H974,Skagern – gullspang,14.1067,58.9863,-79.82,-389.87,40.0,candidate_not_run,1,,,
+H975,Langströmmen,14.9959,62.1061,-26.22,-43.69,40.0,candidate_not_run,1,,,
+H976,Norrange,16.382,61.4895,46.81,-112.05,40.0,candidate_not_run,1,,,
+H977,Dönje,16.3886,61.3898,47.31,-123.13,40.0,candidate_not_run,1,,,

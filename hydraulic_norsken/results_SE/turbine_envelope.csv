@@ -1,0 +1,31 @@
+site,name,seapattern_class,p_5m_1.3ms,class_5m_1.3ms,p_4m_1.3ms,class_4m_1.3ms,p_3m_1.3ms,class_3m_1.3ms,p_5m_1.0ms,class_5m_1.0ms,p_4m_1.0ms,class_4m_1.0ms,p_3m_1.0ms,class_3m_1.0ms,zone_start_median_m_relaxed_3m_1.0ms
+H202,Krångede Krangede Hydroelectric Power Plant Sweden - Krangede Hydroelectric Power Plant Sweden,uncertain,0.6126,uncertain,0.7875,uncertain,0.8997,suitable,0.6582,uncertain,0.8246,suitable,0.9305,suitable,140
+H68,Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden,uncertain,0.4719,uncertain,0.672,uncertain,0.8377,suitable,0.6452,uncertain,0.8024,suitable,0.9123,suitable,380
+H285,Ligga Ligga G3 - Ligga Hydroelectric Power Station Sweden,uncertain,0.3633,uncertain,0.5745,uncertain,0.7974,uncertain,0.4219,uncertain,0.6307,uncertain,0.8477,suitable,200
+H71,Messaure Messaure G1 - Messaure Hydroelectric Power Station Sweden,uncertain,0.3657,uncertain,0.6125,uncertain,0.8311,suitable,0.3956,uncertain,0.6421,uncertain,0.8545,suitable,100
+H1064,Vargön,uncertain,0.3079,uncertain,0.4206,uncertain,0.5579,uncertain,0.3684,uncertain,0.4832,uncertain,0.625,uncertain,0
+H305,Hojum Hojum Hydroelectric Power Plant Sweden - Hojum Hydroelectric Power Plant Sweden,uncertain,0.2822,uncertain,0.4953,uncertain,0.7364,uncertain,0.2827,uncertain,0.4959,uncertain,0.7366,uncertain,0
+H326,Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power Plant Sweden,uncertain,0.2647,uncertain,0.4339,uncertain,0.6103,uncertain,0.5009,uncertain,0.6423,uncertain,0.7584,uncertain,420
+H1526,Bullerforsen,unsuitable,0.1845,unsuitable,0.2967,uncertain,0.4459,uncertain,0.2775,uncertain,0.3952,uncertain,0.5444,uncertain,0
+H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,unsuitable,0.1282,unsuitable,0.2437,uncertain,0.4269,uncertain,0.2382,uncertain,0.3695,uncertain,0.5635,uncertain,0
+H716,Solleftea,unsuitable,0.1157,unsuitable,0.2563,uncertain,0.4555,uncertain,0.1766,unsuitable,0.3478,uncertain,0.5782,uncertain,260
+H517,Olidan Olidan Hydroelectric Power Plant Sweden - Olidan Hydroelectric Power Plant Sweden,unsuitable,0.0833,unsuitable,0.2334,uncertain,0.5084,uncertain,0.0834,unsuitable,0.2338,uncertain,0.5087,uncertain,0
+H628,Svarthalsforsens,unsuitable,0.0452,unsuitable,0.1206,unsuitable,0.2859,uncertain,0.1211,unsuitable,0.2367,uncertain,0.4272,uncertain,180
+H641,Gammelänge,unsuitable,0.0366,unsuitable,0.1034,unsuitable,0.26,uncertain,0.1042,unsuitable,0.2152,uncertain,0.3972,uncertain,0
+H307,Bergeforsen Bergeforsen Hydroelectric Power Station Sweden - Bergeforsen Hydroelectric Power Station Sweden,unsuitable,0.0289,unsuitable,0.1245,unsuitable,0.4192,uncertain,0.0334,unsuitable,0.1408,unsuitable,0.4495,uncertain,120
+H48,Stornorrfors Stornorrfors G1 - Stornorrfors Hydroelectric Power Station Sweden,unsuitable,0.0211,unsuitable,0.0838,unsuitable,0.2798,uncertain,0.0211,unsuitable,0.0838,unsuitable,0.2799,uncertain,0
+H901,Kvarnsveden,unsuitable,0.0087,unsuitable,0.0461,unsuitable,0.2163,uncertain,0.0134,unsuitable,0.0558,unsuitable,0.2397,uncertain,0
+H361,Lasele,unsuitable,0.0034,unsuitable,0.0224,unsuitable,0.1477,unsuitable,0.0058,unsuitable,0.0338,unsuitable,0.1841,unsuitable,320
+H502,Tuggen,unsuitable,0.0035,unsuitable,0.0131,unsuitable,0.0534,unsuitable,0.0096,unsuitable,0.038,unsuitable,0.1285,unsuitable,180
+H1669,Sils,unsuitable,0.0007,unsuitable,0.0098,unsuitable,0.0753,unsuitable,0.0014,unsuitable,0.0124,unsuitable,0.0843,unsuitable,0
+H805,Kattstrupeforsen,unsuitable,0.0007,unsuitable,0.0098,unsuitable,0.0753,unsuitable,0.0014,unsuitable,0.0124,unsuitable,0.0843,unsuitable,0
+H1034,Skedvi,unsuitable,0.0004,unsuitable,0.0037,unsuitable,0.029,unsuitable,0.0079,unsuitable,0.0299,unsuitable,0.1041,unsuitable,0
+H1355,Näs Nas Hydroelectric Power Plant Sweden - Nas Hydroelectric Power Plant Sweden,unsuitable,0.0,unsuitable,0.0008,unsuitable,0.0191,unsuitable,0.0,unsuitable,0.0008,unsuitable,0.0192,unsuitable,0
+H234,Harrsele,unsuitable,0.0002,unsuitable,0.0009,unsuitable,0.0114,unsuitable,0.0037,unsuitable,0.0146,unsuitable,0.0595,unsuitable,0
+H388,Stadsforsen,unsuitable,0.0004,unsuitable,0.0021,unsuitable,0.02,unsuitable,0.0032,unsuitable,0.0226,unsuitable,0.0896,unsuitable,620
+H127,Vietas Vietas G1 - Vietas Hydroelectric Power Station Sweden,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0003,unsuitable,20
+H1351,Hällforsens,unsuitable,0.0,unsuitable,0.0005,unsuitable,0.0031,unsuitable,0.0005,unsuitable,0.0026,unsuitable,0.0143,unsuitable,980
+H530,Grundfors,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,
+H577,Järkvissle,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0008,unsuitable,970
+H839,Pengfors krv,unsuitable,0.0,unsuitable,0.0004,unsuitable,0.0036,unsuitable,0.0005,unsuitable,0.0033,unsuitable,0.0147,unsuitable,700
+H938,Rusfors,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,0.0,unsuitable,

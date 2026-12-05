@@ -1,0 +1,143 @@
+{
+  "atomic": true,
+  "commands": [
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f4_detectability.csv",
+        "reader": "auto",
+        "seriesId": 1
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 1,
+        "x": "blockage_pct",
+        "y": "noise_1mm"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "Gauge noise 1 mm",
+        "plotType": "line",
+        "seriesId": 1
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "label": "3 mm"
+      },
+      "name": "plotty.series.create"
+    },
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f4_detectability.csv",
+        "reader": "auto",
+        "seriesId": 2
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 2,
+        "x": "blockage_pct",
+        "y": "noise_3mm"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "3 mm",
+        "plotType": "line",
+        "seriesId": 2
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "label": "10 mm"
+      },
+      "name": "plotty.series.create"
+    },
+    {
+      "input": {
+        "path": "docs/net_energy/easyplotter/data/f4_detectability.csv",
+        "reader": "auto",
+        "seriesId": 3
+      },
+      "name": "plotty.dataset.load"
+    },
+    {
+      "input": {
+        "seriesId": 3,
+        "x": "blockage_pct",
+        "y": "noise_10mm"
+      },
+      "name": "plotty.series.set-data"
+    },
+    {
+      "input": {
+        "label": "10 mm",
+        "plotType": "line",
+        "seriesId": 3
+      },
+      "name": "plotty.series.set-style"
+    },
+    {
+      "input": {
+        "axis": "x",
+        "type": "linear"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "axis": "y",
+        "type": "log"
+      },
+      "name": "plotty.plot.set-axis"
+    },
+    {
+      "input": {
+        "title": "On/off pairs needed to see the rise on the plant's tailwater gauge",
+        "x": "Turbine blockage of the cross-section (%)",
+        "y": "On/off pairs (5 % test, 80 % power)"
+      },
+      "name": "plotty.plot.set-labels"
+    },
+    {
+      "input": {
+        "reason": "Hydraulic_norsken hn-f4-detectability"
+      },
+      "name": "plotty.plot.generate"
+    },
+    {
+      "input": {
+        "delivery": "download",
+        "fallback": "figure"
+      },
+      "name": "plotty.export.slaides-chart"
+    }
+  ],
+  "description": "C_T 0.9, transmission 0.95; gauge noise per averaging window is assumed. Source: docs/net_energy/verify_detectability.py.",
+  "expectations": [],
+  "id": "recipe:05e6b7f7",
+  "metadata": {
+    "figure": "hn-f4-detectability",
+    "generator": "docs/net_energy/easyplotter/make_figures.py",
+    "project": "Hydraulic_norsken"
+  },
+  "mode": "plotty",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "fingerprint": "sha256:19380d98e08dde44a4ea8f485c8f1b1335154c8646ae0ee3ef0885dad2dd92d2",
+      "id": "data",
+      "reader": "csv",
+      "uri": "docs/net_energy/easyplotter/data/f4_detectability.csv"
+    }
+  ],
+  "title": "On/off pairs needed to see the rise on the plant's tailwater gauge"
+}

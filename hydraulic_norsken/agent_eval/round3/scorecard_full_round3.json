@@ -1,0 +1,125 @@
+{
+  "task_ids": [
+    "H336-SOURCE-COMP-001",
+    "H716-SOURCE-COMP-001"
+  ],
+  "metric": "registered composite: claim support, topic coverage, unknown handling, benchmark recall, and confidence calibration",
+  "ranking_is_pilot_only": true,
+  "scorecards_by_task": [
+    {
+      "task_id": "H336-SOURCE-COMP-001",
+      "weights": {
+        "claim_support": 0.45,
+        "topic_coverage": 0.15,
+        "unknown_handling": 0.15,
+        "benchmark_recall": 0.25,
+        "calibration_adjustment": 0.1
+      },
+      "scorecards": [
+        {
+          "agent_id": "h336_agent_a",
+          "factual_claims": 13,
+          "claim_support": 0.8462,
+          "supported_topics": [
+            "downstream_control",
+            "flow_operations",
+            "geometry_bathymetry",
+            "river_location",
+            "tailrace_outlet",
+            "water_levels"
+          ],
+          "topic_coverage": 1.0,
+          "unknown_handling": 1.0,
+          "benchmark_recall": 1.0,
+          "benchmarks_found": 2,
+          "benchmarks_partial": 0,
+          "benchmarks_missed": 0,
+          "unsupported_or_unverifiable": 0,
+          "calibration_1_minus_brier": 0.9473,
+          "composite_score": 0.9324,
+          "rank_within_task": 1
+        },
+        {
+          "agent_id": "h336_agent_b",
+          "factual_claims": 9,
+          "claim_support": 0.9444,
+          "supported_topics": [
+            "downstream_control",
+            "flow_operations",
+            "geometry_bathymetry",
+            "river_location",
+            "tailrace_outlet"
+          ],
+          "topic_coverage": 0.8333,
+          "unknown_handling": 0.8333,
+          "benchmark_recall": 1.0,
+          "benchmarks_found": 2,
+          "benchmarks_partial": 0,
+          "benchmarks_missed": 0,
+          "unsupported_or_unverifiable": 0,
+          "calibration_1_minus_brier": 0.9774,
+          "composite_score": 0.9302,
+          "rank_within_task": 2
+        }
+      ]
+    },
+    {
+      "task_id": "H716-SOURCE-COMP-001",
+      "weights": {
+        "claim_support": 0.45,
+        "topic_coverage": 0.15,
+        "unknown_handling": 0.15,
+        "benchmark_recall": 0.25,
+        "calibration_adjustment": 0.1
+      },
+      "scorecards": [
+        {
+          "agent_id": "h716_agent_a",
+          "factual_claims": 12,
+          "claim_support": 0.7917,
+          "supported_topics": [
+            "downstream_control",
+            "flow_operations",
+            "geometry_bathymetry",
+            "river_location",
+            "tailrace_outlet",
+            "water_levels"
+          ],
+          "topic_coverage": 1.0,
+          "unknown_handling": 0.9167,
+          "benchmark_recall": 0.5,
+          "benchmarks_found": 1,
+          "benchmarks_partial": 1,
+          "benchmarks_missed": 1,
+          "unsupported_or_unverifiable": 0,
+          "calibration_1_minus_brier": 0.9137,
+          "composite_score": 0.7832,
+          "rank_within_task": 1
+        },
+        {
+          "agent_id": "h716_agent_b",
+          "factual_claims": 12,
+          "claim_support": 0.8333,
+          "supported_topics": [
+            "downstream_control",
+            "flow_operations",
+            "geometry_bathymetry",
+            "river_location",
+            "tailrace_outlet",
+            "water_levels"
+          ],
+          "topic_coverage": 1.0,
+          "unknown_handling": 0.9286,
+          "benchmark_recall": 0.0,
+          "benchmarks_found": 0,
+          "benchmarks_partial": 0,
+          "benchmarks_missed": 3,
+          "unsupported_or_unverifiable": 0,
+          "calibration_1_minus_brier": 0.935,
+          "composite_score": 0.6914,
+          "rank_within_task": 2
+        }
+      ]
+    }
+  ]
+}

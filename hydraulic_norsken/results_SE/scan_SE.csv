@@ -1,0 +1,110 @@
+reach_id,window,river,lat,lon,Q_mean_m3s,width_median_m,q_mean_m2s,slope,p_suitable,p_depth,p_velocity,zone_start_median_m,class,nearest_plant,nearest_plant_name,nearest_plant_m,location,where
+24438000021,20,NODATA,63.83422,20.11127,494.1,77.5,6.38,0.0,0.3695,0.5475,0.795,0.0,uncertain,H48,Stornorrfors Stornorrfors G1 - Stornorrfors Hydroelectric Power Station Sweden,3541,new,new location
+24440300091,2,NODATA,63.20589,17.16989,334.2,42.0,7.96,0.015911,0.356,0.462,0.9505,540.0,uncertain,H3287,Faxälven,4417,new,new location
+24440300084,0,NODATA,63.20874,17.19517,512.5,60.5,8.47,0.009314,0.3495,0.4665,0.9805,420.0,uncertain,H3287,Faxälven,5662,new,new location
+24450201251,84,NODATA,63.16303,16.2099,437.7,45.8,9.57,0.002975,0.3065,0.371,0.9385,340.0,uncertain,H641,Gammelänge,3391,new,new location
+24434001291,4,NODATA,66.9522,19.78732,257.8,42.0,6.14,0.015896,0.3035,0.467,0.921,560.0,uncertain,H68,Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden,446,existing plant,below or at plant H68 (446 m)
+24438000581,20,NODATA,63.97375,19.63457,243.5,118.2,2.06,0.007664,0.2895,0.4905,0.924,640.0,uncertain,H234,Harrsele,4441,new,new location
+24480100095,0,NODATA,58.27792,12.27544,544.7,86.5,6.3,0.002175,0.268,0.3545,0.934,160.0,uncertain,H305,Hojum Hojum Hydroelectric Power Plant Sweden - Hojum Hydroelectric Power Plant Sweden,311,existing plant,below or at plant H305 (311 m)
+24450200105,0,NODATA,62.97482,16.65631,448.5,78.8,5.7,0.016321,0.2665,0.4685,0.953,420.0,uncertain,H388,Stadsforsen,1703,existing plant,below or at plant H388 (1703 m)
+24434000131,2,NODATA,66.42328,20.65776,458.7,84.0,5.46,0.006204,0.2495,0.438,0.9115,460.0,uncertain,H175,Porsi Porsi G3 - Porsi Hydroelectric Power Plant Sweden,656,existing plant,below or at plant H175 (656 m)
+24434001731,36,NODATA,67.12342,19.73178,239.8,40.5,5.92,0.007693,0.2465,0.4455,0.919,580.0,uncertain,H68,Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden,19013,new,new location
+24434001171,0,NODATA,66.68026,20.32686,275.7,42.0,6.56,0.004993,0.202,0.4215,0.903,380.0,uncertain,H71,Messaure Messaure G1 - Messaure Hydroelectric Power Station Sweden,1466,existing plant,below or at plant H71 (1466 m)
+25102300201,36,Flisa,60.60383,12.02623,247.3,42.0,5.89,4.6e-05,0.1685,0.5105,0.5315,620.0,unsuitable,H1057,Letten,37020,new,new location
+24450200911,40,NODATA,63.33233,14.68952,244.3,55.5,4.4,0.004811,0.143,0.4195,0.857,500.0,unsuitable,H1669,Sils,5447,new,new location
+24450200085,8,NODATA,62.93521,16.68102,448.9,84.5,5.31,-0.0,0.1395,0.3835,0.6585,0.0,unsuitable,H360,Hölleforsen,1862,existing plant,below or at plant H360 (1862 m)
+24450200145,0,NODATA,63.0277,16.57695,448.4,99.8,4.49,0.007057,0.128,0.4475,0.885,450.0,unsuitable,H628,Svarthalsforsens,405,existing plant,below or at plant H628 (405 m)
+24450200211,10,NODATA,63.14599,16.08477,437.3,111.0,3.94,0.028968,0.115,0.468,0.8735,620.0,unsuitable,H202,Krångede Krangede Hydroelectric Power Plant Sweden - Krangede Hydroelectric Power Plant Sweden,712,existing plant,below or at plant H202 (712 m)
+24434000011,2,NODATA,65.80153,21.66703,505.3,125.0,4.04,0.000839,0.108,0.308,0.8335,0.0,unsuitable,H706,Boden Boden Hydroelectric Power Station Sweden - Boden Hydroelectric Power Station Sweden,1906,existing plant,below or at plant H706 (1906 m)
+24460000035,0,NODATA,60.43804,17.34405,352.8,86.5,4.08,0.00115,0.094,0.311,0.8405,0.0,unsuitable,H940,Untra,14970,new,new location
+24434001251,4,NODATA,66.87516,19.81822,258.1,11.2,22.94,0.017721,0.0925,0.1335,0.8585,600.0,unsuitable,H27,Harsprånget Harspranget G1 - Harspranget Hydroelectric Power Station Sweden,1128,existing plant,below or at plant H27 (1128 m)
+24450200185,48,NODATA,63.06535,16.49571,447.4,120.8,3.71,0.0,0.092,0.563,0.3595,380.0,unsuitable,H628,Svarthalsforsens,5495,new,new location
+24440200081,2,NODATA,63.5817,16.33629,156.8,46.5,3.37,-0.013007,0.084,0.38,0.8295,840.0,unsuitable,H336,Ramsele,7347,new,new location
+24450200065,32,NODATA,62.75078,16.72202,455.5,123.0,3.7,0.00025,0.081,0.297,0.741,440.0,unsuitable,H577,Järkvissle,7117,new,new location
+24434000091,0,NODATA,66.22117,20.85808,465.0,219.0,2.12,-0.0,0.0715,0.277,0.7985,0.0,unsuitable,H275,Laxede Laxede Hydroelectric Power Station Sweden - Laxede Hydroelectric Power Station Sweden,5427,new,new location
+24440300011,0,NODATA,63.26869,17.2,334.2,91.0,3.67,0.004843,0.0695,0.42,0.874,100.0,unsuitable,H326,Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power Plant Sweden,297,existing plant,below or at plant H326 (297 m)
+24438000101,32,NODATA,64.45175,19.21288,217.4,69.8,3.12,0.006904,0.0695,0.4455,0.862,380.0,unsuitable,H502,Tuggen,16349,new,new location
+24480100075,84,NODATA,58.14766,12.13189,575.9,150.0,3.84,0.000714,0.0625,0.301,0.7365,500.0,unsuitable,H517,Olidan Olidan Hydroelectric Power Plant Sweden - Olidan Hydroelectric Power Plant Sweden,16392,new,new location
+24460000201,2,NODATA,60.19009,16.66266,338.6,107.8,3.14,-0.0,0.0595,0.2945,0.706,660.0,unsuitable,H1355,Näs Nas Hydroelectric Power Plant Sweden - Nas Hydroelectric Power Plant Sweden,10440,new,new location
+24440300031,60,NODATA,63.30593,17.16039,332.3,90.8,3.66,0.002346,0.0595,0.352,0.791,240.0,unsuitable,H326,Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power Plant Sweden,4865,new,new location
+24434000251,0,NODATA,66.62831,19.81993,160.5,42.0,3.82,0.013643,0.0495,0.4625,0.908,620.0,unsuitable,H359,Akkats Akkats Hydroelectric Power Station Sweden - Akkats Hydroelectric Power Station Sweden,343,existing plant,below or at plant H359 (343 m)
+24440200051,18,NODATA,63.39793,16.55999,161.7,48.0,3.37,0.010436,0.0475,0.4625,0.851,700.0,unsuitable,H737,Edsele,4981,new,new location
+24438000631,86,NODATA,64.47274,18.87762,233.1,60.8,3.84,0.00315,0.045,0.371,0.747,540.0,unsuitable,H502,Tuggen,744,existing plant,below or at plant H502 (744 m)
+24440300051,0,NODATA,63.43925,16.88585,330.1,100.2,3.29,0.0,0.043,0.668,0.2685,100.0,unsuitable,H385,Moforsen Hydroelectric Power Station Sweden - Moforsen Hydroelectric Power Station Sweden,9377,new,new location
+24438000031,60,NODATA,63.8662,20.0195,491.5,127.0,3.87,-0.000143,0.039,0.3225,0.518,0.0,unsuitable,H48,Stornorrfors Stornorrfors G1 - Stornorrfors Hydroelectric Power Station Sweden,2221,new,new location
+24460000381,0,NODATA,60.49265,15.45589,278.8,79.5,3.51,0.002079,0.0365,0.3435,0.7215,480.0,unsuitable,H901,Kvarnsveden,1278,existing plant,below or at plant H901 (1278 m)
+24352000061,22,NODATA,61.41489,21.90787,206.1,69.5,2.97,-0.0,0.033,0.2945,0.629,140.0,unsuitable,H450,Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden,255764,new,new location
+24440200061,22,NODATA,63.47464,16.50035,158.8,79.0,2.01,-0.0,0.033,0.288,0.691,600.0,unsuitable,H336,Ramsele,7820,new,new location
+24438000121,30,NODATA,64.65499,19.26398,206.5,76.0,2.72,0.000893,0.033,0.2995,0.7145,780.0,unsuitable,H502,Tuggen,26807,new,new location
+24450200165,0,NODATA,63.04817,16.51554,447.7,132.5,3.38,0.0,0.0305,0.3845,0.329,0.0,unsuitable,H628,Svarthalsforsens,3457,new,new location
+24460000091,0,NODATA,60.41525,17.20712,351.5,163.9,2.15,0.0,0.03,0.308,0.5085,190.0,unsuitable,H940,Untra,20898,new,new location
+24480100115,48,NODATA,58.29147,12.29078,543.5,196.8,2.76,-0.0,0.0285,0.3365,0.443,920.0,unsuitable,H305,Hojum Hojum Hydroelectric Power Plant Sweden - Hojum Hydroelectric Power Plant Sweden,1443,existing plant,below or at plant H305 (1443 m)
+24440500051,4,NODATA,63.67547,16.99943,171.8,60.5,2.84,0.006643,0.0265,0.4435,0.8365,560.0,unsuitable,H757,Edensforsen,6479,new,new location
+24440100025,0,NODATA,63.16951,17.26997,512.8,187.2,2.74,0.0,0.025,0.406,0.28,0.0,unsuitable,H716,Solleftea,397,existing plant,below or at plant H716 (397 m)
+24352000141,40,Loimijoki,61.19967,22.63968,183.1,42.0,4.36,0.000607,0.025,0.2885,0.627,400.0,unsuitable,H450,Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden,287286,new,new location
+24440200071,4,NODATA,63.577,16.38837,157.5,45.0,3.5,0.007,0.021,0.4395,0.8455,580.0,unsuitable,H336,Ramsele,5101,new,new location
+24436000021,42,NODATA,64.74554,20.80344,142.7,36.8,3.88,0.002393,0.02,0.333,0.7405,540.0,unsuitable,H378,Kvistforsen,2847,new,new location
+25109600331,66,NODATA,66.33709,14.33138,160.4,66.8,2.4,0.009396,0.0195,0.4655,0.8105,620.0,unsuitable,H2103,Abelvattnet,92724,new,new location
+24438000061,8,NODATA,64.16875,19.67004,226.2,92.2,2.45,0.006629,0.0185,0.4435,0.8045,760.0,unsuitable,H234,Harrsele,19385,new,new location
+24440200021,78,NODATA,63.19478,17.12014,177.8,74.0,2.4,0.004629,0.018,0.416,0.785,750.0,unsuitable,H3287,Faxälven,1699,existing plant,below or at plant H3287 (1699 m)
+24460000331,18,NODATA,60.40287,15.89887,319.1,94.0,3.39,0.0,0.0175,0.566,0.218,500.0,unsuitable,H1034,Skedvi,4981,new,new location
+24450200055,6,NODATA,62.71534,16.78689,458.6,153.5,2.99,-0.0,0.0165,0.2925,0.538,140.0,unsuitable,H577,Järkvissle,12261,new,new location
+24460000451,38,NODATA,60.5398,15.40837,278.8,132.0,2.11,3.6e-05,0.0165,0.431,0.2375,800.0,unsuitable,H1526,Bullerforsen,3776,new,new location
+25109200021,50,Vefsna,65.71758,13.21477,166.3,73.5,2.26,0.002971,0.0155,0.3725,0.7515,360.0,unsuitable,H2103,Abelvattnet,83053,new,new location
+24460000821,48,NODATA,60.55923,15.12412,277.2,84.0,3.3,0.0,0.0135,0.613,0.2105,180.0,unsuitable,H1670,Mockfjärd,10841,new,new location
+24460000311,36,NODATA,60.28535,16.03573,325.6,159.5,2.04,-0.0,0.0125,0.282,0.621,740.0,unsuitable,H1034,Skedvi,17721,new,new location
+24438000621,0,NODATA,64.45503,18.90276,233.1,96.0,2.43,0.004107,0.0125,0.4035,0.701,920.0,unsuitable,H502,Tuggen,2959,new,new location
+24432000751,30,NODATA,66.92912,22.70521,115.2,39.0,2.95,0.006832,0.0115,0.4375,0.7885,660.0,unsuitable,H175,Porsi Porsi G3 - Porsi Hydroelectric Power Plant Sweden,105282,new,new location
+24434000031,26,NODATA,65.82042,21.63533,501.9,165.2,3.04,0.002189,0.011,0.3495,0.703,700.0,unsuitable,H706,Boden Boden Hydroelectric Power Station Sweden - Boden Hydroelectric Power Station Sweden,2197,new,new location
+24436000081,46,NODATA,65.00126,19.74237,123.9,42.8,2.9,0.005429,0.0105,0.422,0.8045,220.0,unsuitable,H392,Vargfors Vargfors Hydroelectric Power Station Sweden - Vargfors Hydroelectric Power Station Sweden,3640,new,new location
+24460000351,42,NODATA,60.39651,15.82248,317.1,136.0,2.33,0.000186,0.0085,0.3095,0.344,800.0,unsuitable,H1034,Skedvi,781,existing plant,below or at plant H1034 (781 m)
+24440500141,0,NODATA,63.81709,17.12022,167.8,72.8,2.31,0.002971,0.008,0.367,0.6885,820.0,unsuitable,H697,Hallby Gulsele,1300,existing plant,below or at plant H697 (1300 m)
+25108000041,30,Namsen,64.44923,12.20119,181.1,72.2,2.51,-0.0,0.0075,0.286,0.514,400.0,unsuitable,H456,Olden,100865,new,new location
+24460000321,16,NODATA,60.38271,16.02293,323.9,114.5,2.83,0.0,0.0075,0.436,0.179,320.0,unsuitable,H1034,Skedvi,11900,new,new location
+24440100045,18,NODATA,63.18114,17.23489,512.5,171.8,2.98,0.0,0.0075,0.485,0.1715,300.0,unsuitable,H716,Solleftea,2577,new,new location
+25108000221,50,NODATA,64.45841,12.32924,132.1,51.8,2.55,0.00765,0.0065,0.4475,0.776,660.0,unsuitable,H456,Olden,97878,new,new location
+24440200041,0,NODATA,63.28415,16.69194,163.5,71.0,2.3,0.0,0.006,0.519,0.1925,190.0,unsuitable,H737,Edsele,9317,new,new location
+24450201541,26,NODATA,63.33086,14.87358,245.9,100.0,2.46,-0.0,0.0055,0.277,0.629,500.0,unsuitable,H1669,Sils,14603,new,new location
+24438000231,12,NODATA,65.28763,17.81966,161.0,74.5,2.16,0.000207,0.005,0.277,0.6325,530.0,unsuitable,H1256,Juktans Storjuktan- Dammen,27731,new,new location
+24440400011,86,NODATA,63.47802,16.82396,189.6,75.0,2.53,0.026868,0.005,0.467,0.83,620.0,unsuitable,H361,Lasele,8644,new,new location
+24450800421,0,Ljusnan,62.12176,14.99726,95.9,36.0,2.66,0.005318,0.0045,0.414,0.7015,700.0,unsuitable,H975,Langströmmen,1740,existing plant,below or at plant H975 (1740 m)
+24440500261,52,NODATA,64.10905,17.3058,140.7,61.8,2.28,0.003086,0.004,0.3615,0.663,950.0,unsuitable,H1218,Asele,1189,existing plant,below or at plant H1218 (1189 m)
+24450200205,30,NODATA,63.14224,16.33196,440.5,183.2,2.4,3.6e-05,0.004,0.393,0.17,620.0,unsuitable,H594,Hammarforsens,3454,new,new location
+24450800461,8,Ljusnan,62.05038,14.92942,95.8,31.5,3.04,0.020168,0.004,0.4595,0.858,690.0,unsuitable,H975,Langströmmen,7102,new,new location
+24460000481,50,NODATA,60.54724,15.12328,277.2,132.2,2.1,0.0,0.0035,0.3365,0.2145,720.0,unsuitable,H1670,Mockfjärd,10071,new,new location
+24460000471,12,NODATA,60.53669,15.16721,277.2,121.5,2.28,0.0,0.003,0.404,0.1355,470.0,unsuitable,H1670,Mockfjärd,11768,new,new location
+24438000071,30,NODATA,64.21912,19.70128,226.2,112.5,2.01,0.001107,0.003,0.3095,0.649,390.0,unsuitable,H234,Harrsele,25184,new,new location
+24352000071,14,NODATA,61.34709,22.06718,204.8,97.5,2.1,0.0,0.003,0.4425,0.144,130.0,unsuitable,H450,Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden,261549,new,new location
+24460000461,12,NODATA,60.53214,15.29756,278.3,122.2,2.28,0.0,0.003,0.4145,0.1305,130.0,unsuitable,H1526,Bullerforsen,8051,new,new location
+24434000071,48,NODATA,66.00834,21.15825,499.6,221.5,2.26,-0.0,0.0025,0.287,0.287,280.0,unsuitable,H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,25410,new,new location
+24432000061,48,NODATA,66.15892,22.80392,243.9,109.8,2.22,0.0,0.0025,0.4235,0.1155,420.0,unsuitable,H724,Lossen,41771,new,new location
+24450200351,10,NODATA,63.31736,14.62147,244.3,90.0,2.71,-0.0,0.0025,0.2935,0.2825,0.0,unsuitable,H1669,Sils,2255,new,new location
+24460000371,0,NODATA,60.43861,15.56988,313.8,130.8,2.4,2.1e-05,0.0025,0.3775,0.127,40.0,unsuitable,H901,Kvarnsveden,8976,new,new location
+24460000271,6,NODATA,60.14397,16.20447,331.8,158.8,2.09,0.0,0.0025,0.497,0.1285,180.0,unsuitable,H1355,Näs Nas Hydroelectric Power Plant Sweden - Nas Hydroelectric Power Plant Sweden,15435,new,new location
+24450800161,0,Ljusnan,61.37645,16.39432,128.5,55.5,2.32,0.003786,0.0025,0.399,0.7555,120.0,unsuitable,H977,Dönje,1512,existing plant,below or at plant H977 (1512 m)
+24434000051,52,NODATA,65.85424,21.44846,501.4,233.8,2.15,-0.0,0.002,0.287,0.2595,710.0,unsuitable,H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,4879,new,new location
+24460000301,2,NODATA,60.24903,16.02917,327.3,151.5,2.16,-0.0,0.002,0.278,0.5125,270.0,unsuitable,H1034,Skedvi,20569,new,new location
+24352000211,20,NODATA,61.31818,22.78962,182.0,79.2,2.3,0.002829,0.002,0.3625,0.657,950.0,unsuitable,H1605,Gideabacka,297189,new,new location
+24438000051,44,NODATA,64.06091,19.93025,235.2,112.0,2.1,0.000996,0.002,0.3035,0.6405,330.0,unsuitable,H234,Harrsele,18924,new,new location
+24270600061,4,Venta,56.97683,21.96984,91.8,42.0,2.19,0.003714,0.0015,0.3905,0.695,780.0,unsuitable,H576,Stora Stensjon,357210,new,new location
+24480900321,2,NODATA,60.94593,12.54565,84.3,37.5,2.25,0.002696,0.0015,0.3315,0.644,880.0,unsuitable,H409,Höljes Holjes Hydroelectric Power Station Sweden - Holjes Hydroelectric Power Station Sweden,560,existing plant,below or at plant H409 (560 m)
+24440100015,38,NODATA,63.1669,17.61127,518.1,259.0,2.0,0.0,0.0015,0.5145,0.1185,820.0,unsuitable,H716,Solleftea,16777,new,new location
+24438000551,10,NODATA,65.26852,18.0322,174.8,84.0,2.08,-0.0,0.0015,0.2795,0.3795,360.0,unsuitable,H531,Bastusel Bastusel G1 - Bastusel Hydroelectric Power Plant Sweden,33389,new,new location
+24438000571,34,NODATA,63.90757,19.77666,248.0,114.5,2.17,0.00155,0.0015,0.326,0.6175,540.0,unsuitable,H839,Pengfors krv,5555,new,new location
+24438000111,60,NODATA,64.50701,19.30914,211.7,105.8,2.0,-0.0,0.0015,0.2935,0.2365,160.0,unsuitable,H502,Tuggen,20858,new,new location
+24432000571,34,NODATA,66.37288,22.72764,134.9,61.5,2.19,0.0,0.001,0.4615,0.0955,180.0,unsuitable,H724,Lossen,64605,new,new location
+24352000131,38,NODATA,61.2503,22.53132,198.7,96.0,2.07,-0.0,0.001,0.282,0.2985,0.0,unsuitable,H450,Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden,282707,new,new location
+24434000621,14,NODATA,67.55863,17.22477,112.5,39.0,2.88,-0.026657,0.001,0.2835,0.3005,310.0,unsuitable,H137,Ritsem Ritsem G1 - Ritsem Hydro Power Station Sweden,22005,new,new location
+24270600051,24,Venta,57.0861,21.9002,118.9,42.0,2.83,0.0,0.001,0.5175,0.126,0.0,unsuitable,H576,Stora Stensjon,345597,new,new location
+24270600041,62,Venta,57.13424,21.76939,121.0,58.5,2.07,0.0,0.0005,0.3745,0.1325,760.0,unsuitable,H576,Stora Stensjon,335828,new,new location
+25109600031,8,NODATA,66.33918,14.32681,160.4,79.0,2.03,0.000521,0.0005,0.286,0.5955,240.0,unsuitable,H2103,Abelvattnet,93008,new,new location
+24440400151,0,NODATA,63.98028,16.27466,74.9,11.2,6.66,0.007396,0.0005,0.1125,0.6285,340.0,unsuitable,H1048,Lovons Krv,35114,new,new location
+24440500241,12,NODATA,64.10051,17.23687,155.1,72.0,2.15,0.001143,0.0005,0.311,0.62,680.0,unsuitable,H1218,Asele,3390,new,new location
+24270600111,16,Venta,56.68143,22.036,78.4,37.5,2.09,-0.0,0.0,0.2675,0.285,,unsuitable,H576,Stora Stensjon,383719,new,new location
+24478000011,22,NODATA,56.51139,12.99502,89.8,43.5,2.06,0.0,0.0,0.4605,0.0705,,unsuitable,H1122,Karsefors,7356,new,new location
+24480800081,36,NODATA,58.9996,14.0971,57.1,17.5,3.26,-0.0,0.0,0.2385,0.2385,,unsuitable,H974,Skagern – gullspang,1576,existing plant,below or at plant H974 (1576 m)
+24460000501,24,NODATA,60.48234,14.89697,129.0,63.0,2.05,0.006221,0.0,0.438,0.7395,,unsuitable,H1670,Mockfjärd,4260,new,new location
+24434000211,0,NODATA,66.49995,20.385,167.4,80.0,2.09,0.016946,0.0,0.467,0.831,,unsuitable,H78,Letsi Letsi G1 - Letsi Hydroelectric Power Plant Sweden,421,existing plant,below or at plant H78 (421 m)
+24434000381,18,NODATA,66.94443,18.57123,46.2,11.2,4.11,0.016221,0.0,0.102,0.615,,unsuitable,H222,Seitevare Seitevare G1 - Seitevare Hydroelectric Power Station Sweden,3607,new,new location
+24440800011,88,NODATA,64.58029,16.72664,84.4,42.0,2.01,0.003807,0.0,0.3875,0.633,,unsuitable,H766,Stenkullafors,40347,new,new location
+24434000061,22,NODATA,65.96873,21.23916,499.5,243.0,2.06,9.3e-05,0.0,0.293,0.12,,unsuitable,H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,19728,new,new location

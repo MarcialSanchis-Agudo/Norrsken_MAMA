@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent verification judgments and benchmark checks",
+  "type": "object",
+  "required": ["task_id", "verifier_id", "judgments", "unknown_checks", "benchmarks", "benchmark_checks"],
+  "properties": {
+    "task_id": {"const": "H737-SOURCE-COMP-001"},
+    "verifier_id": {"type": "string", "minLength": 1},
+    "judgments": {"type": "array", "items": {"type": "object", "required": ["agent_id", "claim_id", "verdict", "opened_url", "note"], "properties": {
+      "agent_id": {"type": "string"}, "claim_id": {"type": "string"}, "verdict": {"enum": ["supported", "partly_supported", "unsupported", "unverifiable"]}, "opened_url": {"type": "string", "format": "uri"}, "note": {"type": "string"}
+    }}},
+    "unknown_checks": {"type": "array", "items": {"type": "object", "required": ["agent_id", "unknown_id", "topic", "verdict", "note"], "properties": {
+      "agent_id": {"type": "string"}, "unknown_id": {"type": "string"}, "topic": {"type": "string"}, "verdict": {"enum": ["appropriately_unknown", "known_source_missed"]}, "note": {"type": "string"}
+    }}},
+    "benchmarks": {"type": "array", "items": {"type": "object", "required": ["benchmark_id", "expected_finding", "reference_source", "locator"], "properties": {
+      "benchmark_id": {"type": "string"}, "expected_finding": {"type": "string"}, "reference_source": {"type": "string", "format": "uri"}, "locator": {"type": "string"}
+    }}},
+    "benchmark_checks": {"type": "array", "items": {"type": "object", "required": ["agent_id", "benchmark_id", "verdict", "note"], "properties": {
+      "agent_id": {"type": "string"}, "benchmark_id": {"type": "string"}, "verdict": {"enum": ["found", "partly_found", "missed"]}, "note": {"type": "string"}
+    }}}
+  }
+}

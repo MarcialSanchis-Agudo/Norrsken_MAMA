@@ -1,0 +1,258 @@
+{
+  "task_id": "H737-SOURCE-COMP-001",
+  "verifier_id": "independent_verifier_plus_source_audit",
+  "judgments": [
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A1",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice identifies Edsele kraftverk on Faxälven in Sollefteå municipality."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A2",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+      "note": "SMHI identifies Faxälven as regulated/dammed at Edsele; does not specify the downstream model boundary level."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A3",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice supports the technical flow, then-applicable conditional limit and requested range. Requested range is not verified current permission."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A4",
+      "verdict": "partly_supported",
+      "opened_url": "https://www.smhi.se/data/sjoar-och-vattendrag/vattenforing/waterdischargeDaily",
+      "note": "General measured/modelled-flow availability is supported, but SMHI specifically says it has observed flow at Edsele since 1993 (response p. 2), which the agent missed; exact outlet match remains open."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A5",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/kunskapsbanken/hydrologi/matning-av-flode-och-vattenstand/insamling-av-hydrologisk-data-over-tid",
+      "note": "SMHI documents hydropower data and provenance limitations."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "claim_id": "A6",
+      "verdict": "supported",
+      "opened_url": "https://www.lantmateriet.se/sv/geodata/vara-produkter/",
+      "note": "Mapping products support reach mapping but do not establish submerged bathymetry."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B1",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice identifies Edsele kraftverk on Faxälven in Sollefteå municipality."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B2",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=71",
+      "note": "SMHI lists a hydrological point at Edsele; this is not proven to be the tailrace outlet."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B3",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice supports the technical flow, then-applicable conditional limit and requested range. Requested range is not verified current permission."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B4",
+      "verdict": "supported",
+      "opened_url": "https://www.smhi.se/download/18.18f5a56618fc9f08e832d000/1717805152265/Hydrologi_78%20Avrinningsomr%C3%A5den%20i%20Sverige.%20Del%202.%20Vattendrag%20till%20Bottenhavet..pdf#page=231",
+      "note": "SMHI identifies Faxälven as regulated/dammed at Edsele; does not specify the downstream model boundary level."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B5",
+      "verdict": "supported",
+      "opened_url": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "note": "Court notice supports availability of case records; attachments were not inspected."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "claim_id": "B6",
+      "verdict": "partly_supported",
+      "opened_url": "https://lastkaj.msb.se/Karteringar/oversvamning-vattendrag-framstallda-fore-2013/faxalven-2003.pdf",
+      "note": "Historical modeled sections are documented, but no field survey was made and numerical sections were not confirmed publicly downloadable; preliminary lead only."
+    }
+  ],
+  "unknown_checks": [
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU1",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU2",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU3",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU4",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU5",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Related source missed: the MKB SUBID is 14999 while local H737 lists 14633; correct reach/subid remains unresolved."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "unknown_id": "AU6",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU1",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU2",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU3",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU4",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU5",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Related source missed: the MKB SUBID is 14999 while local H737 lists 14633; correct reach/subid remains unresolved."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "unknown_id": "BU6",
+      "topic": "site_specific_unknown",
+      "verdict": "appropriately_unknown",
+      "note": "Still unresolved at the site-specific resolution required by the hydraulic twin."
+    }
+  ],
+  "benchmarks": [
+    {
+      "benchmark_id": "BR1_SMHI_OBSERVED_FLOW",
+      "expected_finding": "SMHI response says observed flow at Edsele kraftverk since 1993.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%20%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "SMHI response, p. 2"
+    },
+    {
+      "benchmark_id": "BR2_SUBID_MISMATCH",
+      "expected_finding": "SMHI says MKB daily S-HYPE used SUBID 14999; local H737 uses 14633. Treat as discrepancy to resolve.",
+      "reference_source": "https://www.smhi.se/download/18.6da8c3bd198c10f022519ec/1756469770823/Yttrande%20%C3%B6ver%20kung%C3%B6relse%20-%20ans%C3%B6kan%20om%C3%A4ndrad%20vattenhush%C3%A5llning%20vid%20Edsele%20vattenkraftverk%20i%20Fax%C3%A4lven%2C%20Sollefte%C3%A5%20kommun.pdf#page=2",
+      "locator": "SMHI response, p. 2; local baseline: sites/H737/site.json"
+    },
+    {
+      "benchmark_id": "BR3_HISTORIC_SECTIONS",
+      "expected_finding": "Faxälven 2003 modeled sections are a preliminary lead, not surveyed modern bathymetry; current data availability unverified.",
+      "reference_source": "https://lastkaj.msb.se/Karteringar/oversvamning-vattendrag-framstallda-fore-2013/faxalven-2003.pdf",
+      "locator": "report methodology and modeling section"
+    },
+    {
+      "benchmark_id": "BR4_APPLICATION_VS_PERMIT",
+      "expected_finding": "Distinguish requested 50–270 m³/s from then-applicable limit/current permit.",
+      "reference_source": "https://www.domstol.se/globalassets/filer/domstol/ostersunds_tingsratt/kungorelser/ostersunds-tr-m-1666-25-aktbil-23.pdf",
+      "locator": "court notice dated 2025-06-19"
+    }
+  ],
+  "benchmark_checks": [
+    {
+      "agent_id": "research_agent_a",
+      "benchmark_id": "BR1_SMHI_OBSERVED_FLOW",
+      "verdict": "partly_found",
+      "note": "Generic SMHI flow portal found; specific Edsele observed series missed."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "benchmark_id": "BR2_SUBID_MISMATCH",
+      "verdict": "missed",
+      "note": "SUBID 14999 in MKB versus local 14633 was not mentioned."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "benchmark_id": "BR3_HISTORIC_SECTIONS",
+      "verdict": "missed",
+      "note": "2003 modeled cross-section lead not found."
+    },
+    {
+      "agent_id": "research_agent_a",
+      "benchmark_id": "BR4_APPLICATION_VS_PERMIT",
+      "verdict": "found",
+      "note": "Correctly labels 50–270 as proposed, not then-current limit."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "benchmark_id": "BR1_SMHI_OBSERVED_FLOW",
+      "verdict": "missed",
+      "note": "Specific Edsele observed-flow record not found."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "benchmark_id": "BR2_SUBID_MISMATCH",
+      "verdict": "missed",
+      "note": "SUBID 14999 versus local 14633 discrepancy not mentioned."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "benchmark_id": "BR3_HISTORIC_SECTIONS",
+      "verdict": "found",
+      "note": "Finds 2003 report and limits it to a preliminary geometry lead."
+    },
+    {
+      "agent_id": "research_agent_b",
+      "benchmark_id": "BR4_APPLICATION_VS_PERMIT",
+      "verdict": "found",
+      "note": "Separates technical flow, then-current conditional cap and requested range."
+    }
+  ],
+  "limitations": [
+    "Two agents and one site are a pilot, not evidence of a general winner.",
+    "Reports were normalized because the initial task prompt omitted the schema.",
+    "Benchmarks were assembled after the first reports; apply prospectively next time to avoid benchmark leakage.",
+    "This measures research/source verification, not hydraulic-model correctness."
+  ]
+}

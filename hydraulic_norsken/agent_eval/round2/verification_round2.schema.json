@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "H737 round two independent verification",
+  "type": "object",
+  "required": [
+    "task_id",
+    "verifier_id",
+    "judgments",
+    "unknown_checks",
+    "benchmarks",
+    "benchmark_checks"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "H737-SOURCE-COMP-002"
+    },
+    "verifier_id": {
+      "type": "string"
+    },
+    "judgments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "agent_id",
+          "claim_id",
+          "verdict",
+          "opened_url",
+          "note"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "claim_id": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "supported",
+              "partly_supported",
+              "unsupported",
+              "unverifiable"
+            ]
+          },
+          "opened_url": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unknown_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "agent_id",
+          "unknown_id",
+          "topic",
+          "verdict",
+          "note"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "unknown_id": {
+            "type": "string"
+          },
+          "topic": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "appropriately_unknown",
+              "partly_appropriate",
+              "known_source_missed"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "benchmarks": {
+      "type": "array"
+    },
+    "benchmark_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "agent_id",
+          "benchmark_id",
+          "verdict",
+          "note"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "benchmark_id": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "found",
+              "partly_found",
+              "missed"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

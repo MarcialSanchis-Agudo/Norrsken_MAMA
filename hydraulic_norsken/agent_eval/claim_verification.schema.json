@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent verification of research-agent reports (round 4 format); verdict words are the ones score_round4.py accepts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "verifier_id",
+    "judgments",
+    "unknown_checks",
+    "benchmark_checks"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "verifier_id": {
+      "type": "string"
+    },
+    "judgments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent_id",
+          "claim_id",
+          "verdict",
+          "opened_url",
+          "locator",
+          "note",
+          "numbers_seen"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "claim_id": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "supported",
+              "partly_supported",
+              "unsupported",
+              "unverifiable"
+            ]
+          },
+          "opened_url": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "numbers_seen": {
+            "type": "boolean",
+            "description": "true only if every number in the claim's values list appears in the page you opened"
+          }
+        }
+      }
+    },
+    "unknown_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "agent_id",
+          "unknown_id",
+          "verdict",
+          "opened_url",
+          "locator",
+          "note"
+        ],
+        "properties": {
+          "agent_id": {
+            "type": "string"
+          },
+          "unknown_id": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "appropriately_unknown",
+              "partly_appropriate",
+              "known_source_missed"
+            ]
+          },
+          "opened_url": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "benchmark_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "benchmark_id",
+          "agent_id",
+          "verdict",
+          "opened_url",
+          "locator",
+          "note"
+        ],
+        "properties": {
+          "benchmark_id": {
+            "type": "string"
+          },
+          "agent_id": {
+            "type": "string"
+          },
+          "verdict": {
+            "enum": [
+              "found",
+              "partly_found",
+              "missed"
+            ]
+          },
+          "opened_url": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hydraulic_norsken round 2 research-agent report",
+  "type": "object",
+  "required": [
+    "task_id",
+    "agent_id",
+    "run_id",
+    "claims",
+    "unknowns"
+  ],
+  "properties": {
+    "task_id": {
+      "const": "H737-SOURCE-COMP-002"
+    },
+    "agent_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_or_tool": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "topic",
+          "claim",
+          "status",
+          "confidence",
+          "evidence"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "topic": {
+            "enum": [
+              "river_location",
+              "tailrace_outlet",
+              "downstream_control",
+              "water_levels",
+              "geometry_bathymetry",
+              "flow_operations"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "direct",
+              "inference",
+              "unknown"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "url",
+                "publisher",
+                "title",
+                "accessed_at_utc",
+                "locator",
+                "support_paraphrase"
+              ],
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "publisher": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "accessed_at_utc": {
+                  "type": "string"
+                },
+                "locator": {
+                  "type": "string"
+                },
+                "support_paraphrase": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "unknown_id",
+          "topic",
+          "question",
+          "search_attempt",
+          "why_unresolved"
+        ],
+        "properties": {
+          "unknown_id": {
+            "type": "string"
+          },
+          "topic": {
+            "enum": [
+              "river_location",
+              "tailrace_outlet",
+              "downstream_control",
+              "water_levels",
+              "geometry_bathymetry",
+              "flow_operations"
+            ]
+          },
+          "question": {
+            "type": "string"
+          },
+          "search_attempt": {
+            "type": "string"
+          },
+          "why_unresolved": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

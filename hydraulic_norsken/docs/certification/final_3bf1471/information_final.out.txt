@@ -1,0 +1,19 @@
+PASS  I1 MI, X uniform on 4, label flipped with e = 0.0 vs 1 - H2(e) (bits): 3.085e-07 (tol 2e-03)
+PASS  I1 MI, X uniform on 4, label flipped with e = 0.1 vs 1 - H2(e) (bits): 4.743e-04 (tol 2e-03)
+PASS  I1 MI, X uniform on 4, label flipped with e = 0.3 vs 1 - H2(e) (bits): 7.224e-05 (tol 2e-03)
+PASS  I1 MI of an independent label vs 0 (bits; plug-in bias 7 cells / (2 N ln 2) = 2.5e-6): 1.764e-06 (tol 2e-05)
+PASS  I2 MI with integer weights vs explicit duplication (bits): 0.000e+00 (tol 1e-12)
+PASS  I3 Sobol first-order of the deciding input vs 1 (binned, 8 quantile bins): 2.499e-04 (tol 2e-03)
+PASS  I3 Sobol first-order of an irrelevant input vs 0: 3.566e-06 (tol 1e-04)
+PASS  I4 resolve probability on a constructed table vs 0.5: 0.000e+00 (tol 1e-12)
+PASS  I4 to-suitable 0.2 and to-unsuitable 0.3: 0.000e+00 (tol 1e-12)
+PASS  I5 H716 label entropy vs H2(p_suitable) (bits; p rounded to 4 decimals): 8.051e-06 (tol 2e-03)
+PASS  I5 H716 no measurement gains more than the label entropy (count): 0.000e+00 (tol 0e+00)
+PASS  I5 H716 ranks are 1..n (0 = yes): 0.000e+00 (tol 0e+00)
+PASS  I5 H716 order by gain, ties within the documented 0.005 bits (0 = yes): 0.000e+00 (tol 0e+00)
+PASS  I5 H716 single-input measurement satellite_pass: gain = MI of w_scale at 8 bins (bits): 0.000e+00 (tol 2e-04)
+PASS  I6 campaign plan: budget exceeded or two picks at one site, 300 random instances (count): 0.000e+00 (tol 0e+00)
+NOTE  I6 greedy vs exact optimum (same constraints): mean shortfall 5.2 %, worst 54.8 %, optimal in 63 % of instances. The code documents a greedy order, not an optimum.
+
+15 pass, 0 fail
+exit 0
