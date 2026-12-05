@@ -1,0 +1,148 @@
+id,name,country,MW,type,lat,lon,Q_mean_m3s,width_m,width_source,q_mean_m2s,p_suitable,p_depth,p_velocity,class,stage_b_candidate,regulated_low_flow,note,rank_in_country
+H68,Porjus Porjus G11 - Porjus Hydroelectric Power Station Sweden,SE,455.0,HDAM,66.954281,19.796076,256.5,40.5,SWORD,6.33,0.3815,0.6315,0.9165,uncertain,True,True,,1.0
+H285,Ligga Ligga G3 - Ligga Hydroelectric Power Station Sweden,SE,175.0,HDAM,66.80939,19.896293,261.4,54.0,SWORD,4.84,0.3085,0.642,0.8845,uncertain,True,True,,2.0
+H27,Harsprånget Harspranget G1 - Harspranget Hydroelectric Power Station Sweden,SE,871.0,HDAM,66.8853089999999,19.818399,258.1,26.3,SWORD,9.8,0.2375,0.52,0.766,uncertain,True,True,,3.0
+H305,Hojum Hojum Hydroelectric Power Plant Sweden - Hojum Hydroelectric Power Plant Sweden,SE,172.0,HROR,58.2802,12.2785164999999,543.5,84.0,SWORD,6.47,0.2165,0.3885,0.762,uncertain,True,False,,4.0
+H517,Olidan Olidan Hydroelectric Power Plant Sweden - Olidan Hydroelectric Power Plant Sweden,SE,104.0,HROR,58.275,12.2726,543.5,86.5,SWORD,6.28,0.2105,0.3035,0.941,uncertain,True,False,,5.0
+H940,Untra,SE,42.0,HDAM,60.56421,17.439184,355.2,54.0,SWORD,6.58,0.157,0.434,0.6435,unsuitable,True,True,,6.0
+H450,Älvkarleby Alvkarleby Hydroelectric Power Plant Sweden - Alvkarleby Hydroelectric Power Plant Sweden,SE,125.0,HDAM,60.5636805,17.44205,355.2,54.0,SWORD,6.58,0.157,0.434,0.6435,unsuitable,True,True,,7.0
+H48,Stornorrfors Stornorrfors G1 - Stornorrfors Hydroelectric Power Station Sweden,SE,575.0,HDAM,63.85198,20.051344,494.1,88.9,W_est,5.56,0.15,0.433,0.588,unsuitable,True,True,,8.0
+H275,Laxede Laxede Hydroelectric Power Station Sweden - Laxede Hydroelectric Power Station Sweden,SE,207.0,HDAM,66.2682205,20.8259525,465.0,86.3,W_est,5.39,0.1375,0.4285,0.5735,unsuitable,True,True,,9.0
+H594,Hammarforsens,SE,85.0,HDAM,63.112909,16.354573,440.5,84.0,W_est,5.24,0.131,0.4235,0.561,unsuitable,True,True,,10.0
+H307,Bergeforsen Bergeforsen Hydroelectric Power Station Sweden - Bergeforsen Hydroelectric Power Station Sweden,SE,160.0,HROR,62.5193564999999,17.3850874999999,461.8,86.0,W_est,5.37,0.122,0.3625,0.57,unsuitable,True,False,,11.0
+H320,Midskog Vermunt Hydroelectric Power Plant Austria - Midskog Hydroelectric Power Plant Sweden,SE,155.0,HDAM,63.2411585,15.2339025,384.6,78.4,W_est,4.91,0.107,0.4135,0.5275,unsuitable,True,True,,12.0
+H707,Näverede,SE,64.0,HDAM,63.223555,15.320856,384.6,78.4,W_est,4.91,0.107,0.4135,0.5275,unsuitable,True,True,,13.0
+H641,Gammelänge,SE,78.0,HDAM,63.141944,16.161111,437.7,132.0,SWORD,3.32,0.107,0.5625,0.737,unsuitable,True,True,,14.0
+H360,Hölleforsen,SE,140.0,HDAM,62.950833,16.667778,448.9,87.0,SWORD,5.16,0.0965,0.4215,0.5485,unsuitable,True,True,,15.0
+H326,Forsmo Forsmo Hydroelectric Power Plant Sweden - Forsmo Hydroelectric Power Plant Sweden,SE,155.0,HDAM,63.266912,17.204441,334.0,91.0,SWORD,3.67,0.0865,0.5795,0.769,unsuitable,True,True,,16.0
+H71,Messaure Messaure G1 - Messaure Hydroelectric Power Station Sweden,SE,450.0,HDAM,66.691226,20.345341,275.0,66.3,W_est,4.15,0.064,0.3895,0.464,unsuitable,True,True,,17.0
+H202,Krångede Krangede Hydroelectric Power Plant Sweden - Krangede Hydroelectric Power Plant Sweden,SE,250.0,HDAM,63.14623,16.0706,437.3,141.0,SWORD,3.1,0.055,0.645,0.817,unsuitable,True,True,,18.0
+H901,Kvarnsveden,SE,45.6398512823462,HDAM,60.485803502429,15.4371428489685,278.8,94.5,SWORD,2.95,0.039,0.4205,0.654,unsuitable,True,True,,19.0
+H530,Grundfors,SE,100.0,HDAM,64.9687,17.54421,188.9,55.0,W_est,3.43,0.0285,0.365,0.3775,unsuitable,True,True,,20.0
+H533,Langbjörn Langbjorn Hydroelectric Power Plant Sweden - Langbjorn Hydroelectric Power Plant Sweden,SE,99.3630573248407,HDAM,63.6366334999999,16.7869399999999,187.0,54.7,W_est,3.42,0.028,0.364,0.3775,unsuitable,False,True,,21.0
+H882,Stensele,SE,50.0,HDAM,65.054381,17.231956,182.0,54.0,W_est,3.37,0.025,0.362,0.371,unsuitable,False,True,,22.0
+H519,Umluspen,SE,100.0,HDAM,65.095,17.101667,177.8,53.3,W_est,3.34,0.024,0.3615,0.366,unsuitable,False,True,,23.0
+H3287,Faxälven,SE,178.0,HDAM,63.1837,17.0968,177.2,63.0,SWORD,2.81,0.0235,0.6415,0.792,unsuitable,False,True,,24.0
+H628,Svarthalsforsens,SE,80.0,HDAM,63.028896,16.5693579999999,448.0,136.0,SWORD,3.29,0.0205,0.389,0.3565,unsuitable,True,True,,25.0
+H973,Tasan,SE,40.0,HDAM,59.386351,13.569723,156.7,50.1,W_est,3.13,0.016,0.353,0.339,unsuitable,False,True,,26.0
+H697,Hallby Gulsele,SE,68.0,HDAM,63.821222,17.1450079999999,166.7,72.8,SWORD,2.29,0.0135,0.5055,0.594,unsuitable,False,True,,27.0
+H676,Storfinfors Storfinnforsen Hydroelectric Power Station Sweden - Storfinnforsen Hydroelectric Power Station Sweden,SE,112.0,HROR,63.597923,16.1205894999999,150.7,49.1,W_est,3.07,0.0105,0.262,0.3365,unsuitable,False,False,,28.0
+H359,Akkats Akkats Hydroelectric Power Station Sweden - Akkats Hydroelectric Power Station Sweden,SE,149.044585987261,HDAM,66.6313945,19.8198109999999,159.8,48.0,SWORD,3.33,0.0105,0.381,0.343,unsuitable,False,True,,29.0
+H716,Solleftea,SE,62.0,HDAM,63.167911,17.277051,512.8,234.8,SWORD,2.18,0.01,0.485,0.2065,unsuitable,True,True,,30.0
+H737,Edsele,SE,60.0,HDAM,63.356465,16.597823,161.7,55.5,SWORD,2.91,0.0095,0.522,0.207,unsuitable,False,True,,31.0
+H1048,Lovons Krv,SE,37.0,HDAM,63.829583,15.642083,141.7,47.6,W_est,2.98,0.0095,0.343,0.313,unsuitable,False,True,,32.0
+H1064,Vargön,SE,35.3,HDAM,58.355556,12.374444,525.3,221.5,SWORD,2.37,0.009,0.375,0.2935,unsuitable,True,True,,33.0
+H736,Gardiken gardikfors,SE,60.0,HDAM,65.476969,15.856519,137.6,46.9,W_est,2.93,0.0085,0.342,0.3045,unsuitable,False,True,,34.0
+H1034,Skedvi,SE,38.0,HDAM,60.398171,15.808669,317.1,155.8,SWORD,2.04,0.007,0.4065,0.4845,unsuitable,True,True,,35.0
+H976,Norrange,SE,40.0,HDAM,61.489482,16.381977,126.8,45.0,W_est,2.82,0.0065,0.338,0.286,unsuitable,False,True,,36.0
+H766,Stenkullafors,SE,58.0,HDAM,64.29432,17.246873,129.3,45.5,W_est,2.84,0.0065,0.3395,0.288,unsuitable,False,True,,37.0
+H1646,Lottefors,SE,13.76,HDAM,61.4166667,16.4,127.2,45.1,W_est,2.82,0.0065,0.338,0.2865,unsuitable,False,True,,38.0
+H1669,Sils,SE,12.0,HDAM,63.3264934,14.5811578,244.2,164.0,SWORD,1.49,0.006,0.3705,0.4645,unsuitable,True,True,,39.0
+H805,Kattstrupeforsen,SE,56.0,HDAM,63.326439,14.579856,244.2,164.0,SWORD,1.49,0.006,0.3705,0.4645,unsuitable,True,True,,40.0
+H975,Langströmmen,SE,40.0,HDAM,62.106128,14.995905,95.9,36.0,SWORD,2.66,0.006,0.5655,0.616,unsuitable,False,True,,41.0
+H502,Tuggen,SE,105.0,HDAM,64.479423,18.878073,231.2,129.8,SWORD,1.78,0.006,0.411,0.4375,unsuitable,True,True,,42.0
+H977,Dönje,SE,40.0,HROR,61.389765,16.388557,127.7,74.5,SWORD,1.71,0.006,0.3195,0.655,unsuitable,False,False,,43.0
+H175,Porsi Porsi G3 - Porsi Hydroelectric Power Plant Sweden,SE,274.0,HDAM,66.428961,20.653796,174.5,84.0,SWORD,2.08,0.006,0.6075,0.6915,unsuitable,False,True,,44.0
+H1526,Bullerforsen,SE,16.6911456118294,HDAM,60.508889,15.436944,278.8,112.5,SWORD,2.48,0.005,0.3705,0.249,unsuitable,True,True,,45.0
+H706,Boden Boden Hydroelectric Power Station Sweden - Boden Hydroelectric Power Station Sweden,SE,65.3668724132495,HDAM,65.8173745,21.682987,505.3,217.5,SWORD,2.32,0.0045,0.374,0.224,unsuitable,True,True,,46.0
+H361,Lasele,SE,140.0,HDAM,63.5554079999999,16.8403049999999,188.0,118.5,SWORD,1.59,0.0045,0.6455,0.771,unsuitable,True,True,,47.0
+H378,Kvistforsen,SE,140.0,HROR,64.744883,20.863433,142.7,81.5,SWORD,1.75,0.0035,0.277,0.518,unsuitable,False,False,,48.0
+H78,Letsi Letsi G1 - Letsi Hydroelectric Power Plant Sweden,SE,435.0,HDAM,66.503203,20.380167,167.4,71.0,SWORD,2.36,0.0035,0.364,0.2205,unsuitable,False,True,,49.0
+H651,Ajaure,SE,75.0,HDAM,65.509167,15.625556,109.8,41.9,W_est,2.62,0.0025,0.332,0.248,unsuitable,False,True,,50.0
+H227,Gallejaur Gallejaur G1 - Gallejour Hydroelectric Power Plant Seweden,SE,214.0,HDAM,65.127297,19.467367,106.2,41.2,W_est,2.58,0.002,0.3315,0.241,unsuitable,False,True,,51.0
+H392,Vargfors Vargfors Hydroelectric Power Station Sweden - Vargfors Hydroelectric Power Station Sweden,SE,131.0,HDAM,65.0222165,19.682859,106.2,41.2,W_est,2.58,0.002,0.3315,0.241,unsuitable,False,True,,52.0
+H388,Stadsforsen,SE,132.0,HDAM,62.990118,16.65472,448.4,358.0,SWORD,1.25,0.0015,0.3945,0.3335,unsuitable,True,True,,53.0
+H1382,Matfors,SE,21.0,HDAM,62.291942,17.381985,101.9,40.4,W_est,2.52,0.0015,0.328,0.228,unsuitable,False,True,,54.0
+H1798,Viforsens,SE,10.0,HDAM,62.311094,17.172947,95.1,39.0,W_est,2.44,0.0015,0.325,0.212,unsuitable,False,True,,55.0
+H1436,Parki,SE,20.0,HDAM,66.830913,18.97472,100.7,40.1,W_est,2.51,0.0015,0.3275,0.227,unsuitable,False,True,,56.0
+H1049,Grytfors,SE,37.0,HDAM,65.295466,19.11352,100.6,40.1,W_est,2.51,0.0015,0.3275,0.227,unsuitable,False,True,,57.0
+H895,Skallböle,SE,46.0,HDAM,62.364099,16.962161,93.8,38.7,W_est,2.42,0.001,0.325,0.21,unsuitable,False,True,,58.0
+H1122,Karsefors,SE,31.4,HDAM,56.501729,13.11362,86.9,55.5,SWORD,1.57,0.0005,0.567,0.5795,unsuitable,False,True,,59.0
+H1287,Vittjärv Vittjarv Hydroelectric Power Station Sweden - Vittjarv Hydroelectric Power Station Sweden,SE,25.1411047743267,HDAM,65.8460274999999,21.5538235,501.4,336.5,SWORD,1.49,0.0005,0.367,0.162,unsuitable,True,True,,60.0
+H1218,Asele,SE,27.0,HDAM,64.098361,17.306503,140.7,69.0,SWORD,2.04,0.0005,0.361,0.169,unsuitable,False,True,,61.0
+H1355,Näs Nas Hydroelectric Power Plant Sweden - Nas Hydroelectric Power Plant Sweden,SE,21.3471337579617,HDAM,60.1749285,16.476273,335.2,185.0,SWORD,1.81,0.0005,0.369,0.148,unsuitable,True,True,,62.0
+H1033,Sikfors,SE,40.0,HDAM,65.525764,21.183168,162.0,211.0,SWORD,0.77,0.0,0.39,0.024,unsuitable,False,True,,63.0
+H127,Vietas Vietas G1 - Vietas Hydroelectric Power Station Sweden,SE,330.0,HDAM,67.493432,18.353512,199.2,114.4,SWORD,1.74,0.0,0.3645,0.1405,unsuitable,True,True,,64.0
+H1200,Klippen,SE,27.0,HDAM,56.123701,13.11603,13.9,14.9,W_est,0.93,0.0,0.1555,0.001,unsuitable,False,True,,65.0
+H126,Trängslet Trangslet G1 - Trängslet Hydroelectric Power Plant Sweden,SE,330.0,HDAM,61.3816449999999,13.731379,55.0,42.0,SWORD,1.31,0.0,0.345,0.058,unsuitable,False,True,,66.0
+H319,Sällsjö,SE,160.0,HDAM,64.7506673477997,20.9527945518493,142.7,129.0,SWORD,1.11,0.0,0.4765,0.342,unsuitable,False,True,,67.0
+H281,Hjälta,SE,180.0,HROR,62.983391,17.866538,0.1,1.3,W_est,0.08,0.0,0.0,0.0,unsuitable,False,False,,68.0
+H2489,Prästforsens krv,SE,3.0,HDAM,60.668611,17.076944,20.0,17.9,W_est,1.12,0.0,0.1915,0.006,unsuitable,False,True,,69.0
+H2103,Abelvattnet,SE,4.6,HDAM,65.545168,14.981899,9.5,12.3,W_est,0.77,0.0,0.112,0.0,unsuitable,False,True,,70.0
+H222,Seitevare Seitevare G1 - Seitevare Hydroelectric Power Station Sweden,SE,225.0,HDAM,66.976846,18.573706,41.8,25.4,SWORD,1.64,0.0,0.298,0.056,unsuitable,False,True,,71.0
+H2121,Kinna,SE,3.12958980221802,HDAM,57.509323,12.683843,12.5,14.1,W_est,0.88,0.0,0.1465,0.001,unsuitable,False,True,,72.0
+H234,Harrsele,SE,210.0,HROR,64.000342,19.566667,241.9,201.5,SWORD,1.2,0.0,0.261,0.1325,unsuitable,True,False,,73.0
+H1665,Skogaby,SE,12.5,HDAM,56.530556,13.183333,85.7,52.5,SWORD,1.63,0.0,0.5675,0.629,unsuitable,False,True,,74.0
+H1744,Noppikoski,SE,10.0,HDAM,61.489883,14.709516,3.1,7.0,W_est,0.44,0.0,0.02,0.0,unsuitable,False,True,,75.0
+H1741,Nissaström,SE,11.2,HDAM,56.841854,13.008626,42.7,26.1,W_est,1.64,0.0,0.2705,0.058,unsuitable,False,True,,76.0
+H1840,Vässinkoski,SE,8.69330500616118,HDAM,61.490515,14.712678,3.1,7.0,W_est,0.44,0.0,0.02,0.0,unsuitable,False,True,,77.0
+H1824,Leringsforsen,SE,9.0,HDAM,62.590859,16.40657,27.6,21.0,W_est,1.31,0.0,0.229,0.018,unsuitable,False,True,,78.0
+H1873,Storavan bergnäs krv,SE,8.0,HDAM,65.6833333,18.1666667,3.2,7.1,W_est,0.45,0.0,0.021,0.0,unsuitable,False,True,,79.0
+H1967,Balforsens krv,SE,7.30237620517539,HDAM,64.655189,18.48563,220.7,239.5,SWORD,0.92,0.0,0.3875,0.2225,unsuitable,False,True,,80.0
+H2027,Langed,SE,5.45,HDAM,58.924253,12.307601,56.6,30.1,W_est,1.88,0.0,0.2905,0.105,unsuitable,False,True,,81.0
+H2031,Svartafors,SE,4.62483826327775,HDAM,58.450011,15.491865,16.9,16.4,W_est,1.03,0.0,0.1745,0.0035,unsuitable,False,True,,82.0
+H1699,Hermansboda,SE,12.0,HDAM,62.5418,15.8434,52.1,440.5,SWORD,0.12,0.0,0.3645,0.0045,unsuitable,False,True,,83.0
+H1670,Mockfjärd,SE,12.0,HDAM,60.501506,14.964287,130.3,195.5,SWORD,0.67,0.0,0.3645,0.069,unsuitable,False,True,,84.0
+H1240,Dabbsjö,SE,26.0,HDAM,64.607742,15.465791,25.4,20.2,W_est,1.26,0.0,0.222,0.014,unsuitable,False,True,,85.0
+H1217,Öjeforsen,SE,27.0,HDAM,62.486721,16.067976,54.6,282.8,SWORD,0.19,0.0,0.3655,0.202,unsuitable,False,True,,86.0
+H1198,Parteboda,SE,30.0,HROR,62.517539,15.691329,50.5,83.0,SWORD,0.61,0.0,0.405,0.591,unsuitable,False,False,,87.0
+H137,Ritsem Ritsem G1 - Ritsem Hydro Power Station Sweden,SE,304.0,HDAM,67.729796,17.4849399999999,0.5,2.9,W_est,0.18,0.0,0.0,0.0,unsuitable,False,True,,88.0
+H1351,Hällforsens,SE,22.0,HDAM,64.58337,18.69227,228.5,467.8,SWORD,0.49,0.0,0.3605,0.0005,unsuitable,True,True,,89.0
+H1338,Halvfari,SE,24.0,HDAM,62.41656,13.531137,33.4,42.0,SWORD,0.8,0.0,0.4185,0.2005,unsuitable,False,True,,90.0
+H1389,Alfta,SE,20.0,HROR,61.341075,16.006847,23.8,30.0,SWORD,0.79,0.0,0.221,0.0125,unsuitable,False,False,,91.0
+H1383,Volgsjöfors,SE,20.0,HDAM,64.307632,15.71261,36.2,24.1,W_est,1.5,0.0,0.253,0.037,unsuitable,False,True,,92.0
+H1445,Yngeredsfors,SE,18.8,HDAM,57.0531,12.778165,51.2,28.6,W_est,1.79,0.0,0.283,0.09,unsuitable,False,True,,93.0
+H1568,Blybergs kraftverk,SE,15.0,HDAM,61.146912,14.146147,73.2,45.0,SWORD,1.63,0.0,0.3455,0.0995,unsuitable,False,True,,94.0
+H1572,Traryd,SE,14.4,HDAM,56.584337,13.756098,65.8,32.5,W_est,2.03,0.0,0.3045,0.14,unsuitable,False,True,,95.0
+H1578,Landafors,SE,14.0831541099811,HDAM,61.25,16.6333333,160.9,194.5,SWORD,0.83,0.0,0.366,0.228,unsuitable,False,True,,96.0
+H1596,Motala,SE,14.0,HDAM,58.560479,15.082435,34.5,23.5,W_est,1.47,0.0,0.2495,0.0335,unsuitable,False,True,,97.0
+H1605,Gideabacka,SE,14.0,HDAM,63.331136,19.126693,0.1,1.4,W_est,0.08,0.0,0.0,0.0,unsuitable,False,True,,98.0
+H1058,Rengard,SE,36.0,HDAM,64.933513,20.046481,137.7,169.0,SWORD,0.81,0.0,0.377,0.008,unsuitable,False,True,,99.0
+H1103,Spjutmo,SE,35.0,HDAM,61.083948,14.3180829999999,76.9,42.0,SWORD,1.83,0.0,0.359,0.124,unsuitable,False,True,,100.0
+H1063,Sveg Sveg Hydroelectric Power Plant Sweden - Sveg Hydroelectric Power Plant Sweden,SE,35.5414012738853,HDAM,62.01812,14.2453105,81.7,36.2,W_est,2.26,0.0,0.3185,0.19,unsuitable,False,True,,101.0
+H1116,Laforsen,SE,32.0,HROR,61.937373,15.521949,108.0,110.5,SWORD,0.98,0.0,0.3275,0.6005,unsuitable,False,False,,102.0
+H1133,Sädvajaur sädva,SE,31.0,HDAM,66.467003,16.549485,28.3,21.3,W_est,1.33,0.0,0.2335,0.02,unsuitable,False,True,,103.0
+H629,Bjurfors nedre krv,SE,78.0,HDAM,60.0650492615305,15.9236633777618,2.0,5.7,W_est,0.36,0.0,0.007,0.0,unsuitable,False,True,,104.0
+H482,Krokströmmen Krokstrommen Hydroelectric Power Plant Sweden - Krokstrommen Hydroelectric Power Plant Sweden,SE,113.0,HROR,63.5322,17.2946,1.7,5.2,W_est,0.32,0.0,0.004,0.0,unsuitable,False,False,,105.0
+H520,Järnvägsforsen,SE,100.0,HDAM,62.3833333,17.3166667,0.4,2.5,W_est,0.15,0.0,0.0,0.0,unsuitable,False,True,,106.0
+H497,Torpshammar,SE,110.0,HDAM,62.472822,16.325252,58.2,123.8,SWORD,0.47,0.0,0.397,0.152,unsuitable,False,True,,107.0
+H334,Hackren,SE,152.0,HDAM,63.197917,13.50875,18.9,17.4,W_est,1.09,0.0,0.1885,0.0055,unsuitable,False,True,,108.0
+H336,Ramsele,SE,150.0,HROR,63.541981,16.45496,158.1,158.8,SWORD,1.0,0.0,0.3335,0.02,unsuitable,False,False,,109.0
+H395,Korsselbränna,SE,130.0,HROR,64.4674469999999,15.532646,29.6,52.5,SWORD,0.56,0.0,0.377,0.554,unsuitable,False,False,,110.0
+H409,Höljes Holjes Hydroelectric Power Station Sweden - Holjes Hydroelectric Power Station Sweden,SE,128.0,HDAM,60.9509664999999,12.545216,84.3,37.5,SWORD,2.25,0.0,0.3405,0.1855,unsuitable,False,True,,111.0
+H402,Stalon Stalon G1 - Stalon Hydroelectric Power Station Sweden,SE,130.0,HDAM,64.945753,15.827496,50.2,42.0,SWORD,1.2,0.0,0.51,0.421,unsuitable,False,True,,112.0
+H456,Olden,SE,116.0,HDAM,63.74985,13.54035,2.7,6.5,W_est,0.41,0.0,0.015,0.0,unsuitable,False,True,,113.0
+H465,Järpströmmen,SE,114.0,HDAM,63.344498,13.4603049999999,80.8,36.0,W_est,2.25,0.0,0.3175,0.1865,unsuitable,False,True,,114.0
+H385,Moforsen Hydroelectric Power Station Sweden - Moforsen Hydroelectric Power Station Sweden,SE,135.0,HROR,63.36827,16.98765,330.1,201.0,SWORD,1.64,0.0,0.2635,0.1525,unsuitable,True,False,,115.0
+H617,Hällby,SE,84.0,HDAM,63.879154,17.21992,164.8,129.0,SWORD,1.28,0.0,0.3635,0.0775,unsuitable,False,True,,116.0
+H578,Grundsjoarna,SE,88.0,HDAM,62.532083,13.092083,7.0,10.6,W_est,0.66,0.0,0.082,0.0,unsuitable,False,True,,117.0
+H584,Mittan,SE,88.0,HROR,62.455954,13.197702,27.5,70.5,SWORD,0.39,0.0,0.2615,0.0775,unsuitable,False,False,,118.0
+H577,Järkvissle,SE,96.5,HDAM,62.80183,16.637707,454.1,401.2,SWORD,1.13,0.0,0.3665,0.07,unsuitable,True,True,,119.0
+H489,Nämforsen Namforsen Hydroelectric Power Station Sweden - Namforsen Hydroelectric Power Station Sweden,SE,113.0,HDAM,64.0448895,17.6922204999999,1.5,4.8,W_est,0.3,0.0,0.004,0.0,unsuitable,False,True,,120.0
+H654,Trangfors,SE,73.0,HDAM,59.6333333,16.2,27.9,21.1,W_est,1.32,0.0,0.23,0.0185,unsuitable,False,True,,121.0
+H757,Edensforsen,SE,60.0,HROR,63.690491,16.872475,177.6,191.5,SWORD,0.93,0.0,0.3005,0.004,unsuitable,False,False,,122.0
+H773,Kymmen,SE,56.0,HPHS,59.974327,12.757321,1.2,4.4,W_est,0.28,0.0,0.0015,0.0,unsuitable,False,False,,123.0
+H888,Frykfors Fryken,SE,47.0,HDAM,59.54375,13.299583,46.0,122.0,SWORD,0.38,0.0,0.352,0.0,unsuitable,False,True,,124.0
+H831,Krangfors,SE,53.8984910381993,HDAM,64.75,20.4666667,140.0,478.0,SWORD,0.29,0.0,0.4025,0.1005,unsuitable,False,True,,125.0
+H839,Pengfors krv,SE,51.0,HDAM,63.921437,19.667553,243.5,389.0,SWORD,0.63,0.0,0.366,0.0215,unsuitable,True,True,,126.0
+H938,Rusfors,SE,45.0,HDAM,64.717559,18.242239,220.7,518.5,SWORD,0.43,0.0,0.391,0.0605,unsuitable,True,True,,127.0
+H939,Bjurfors övre krv,SE,42.0,HDAM,60.0650492615305,15.9236633777618,2.0,5.7,W_est,0.36,0.0,0.007,0.0,unsuitable,False,True,,128.0
+H972,Batfors,SE,42.0,HDAM,64.832573,20.223732,139.9,158.2,SWORD,0.88,0.0,0.586,0.514,unsuitable,False,True,,129.0
+H974,Skagern – gullspang,SE,40.0,HDAM,58.986325,14.106716,56.9,11.0,SWORD,5.17,0.0,0.609,0.7125,unsuitable,False,True,,130.0
+H1009,Granfors,SE,40.0,HDAM,64.1833333,20.3833333,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1057,Letten,SE,36.0,HPHS,60.7122069999999,12.667535,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H125,Juktan,SE,26.0,HDAM,65.29,17.22,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1256,Juktans Storjuktan- Dammen,SE,26.0,HDAM,65.292975,17.2233,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1467,Turinge,SE,18.0,HDAM,59.2,17.45,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1484,Flasjön,SE,17.3866100123223,HDAM,60.0833333,13.9833333,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1548,Skymnäs,SE,15.6,HDAM,62.9166667,15.0166666999999,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H162,Kilforsen Kilforsen Hydroelectric Power Plant Sweden - Kilforsen Hydroelectric Power Plant Sweden,SE,275.0,HDAM,63.5493995,16.7128525,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H1862,Bassalt,SE,8.0,HDAM,56.75,13.2833333,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H2490,Långå,SE,156.0,HDAM,62.46369,13.08091,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H531,Bastusel Bastusel G1 - Bastusel Hydroelectric Power Plant Sweden,SE,100.0,HDAM,65.403606,18.673154,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H576,Stora Stensjon,SE,99.0,HDAM,59.049013,17.465807,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H590,Randi,SE,86.0,HDAM,66.706406,19.516481,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H715,Rebnisjaure rebnis krv,SE,64.0,HDAM,66.4990459999999,17.107241,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H724,Lossen,SE,62.0,HROR,65.795329,22.570443,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H733,Selsfors,SE,61.0,HDAM,64.221215,20.271177,,,,,,,,not screened,False,,no river found (tier 1 or 2),
+H772,Blasjön,SE,57.0,HROR,59.593787,14.354892,,,,,,,,not screened,False,,no river found (tier 1 or 2),

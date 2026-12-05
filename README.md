@@ -30,6 +30,7 @@ pip install -r requirements.txt -r requirements-blocks-3-5.txt
 | 18 | `18_agent_findings.py --contest <dir> --site <id>` | verified findings of research agents into the evidence log; downstream control and the reservoir's legal range become a measurement the twin applies | `sites/<id>/evidence.jsonl` |
 | 19 | `19_turbine_envelope.py` | exploration: which turbine requirement (depth, velocity) each site could meet; does not change the class | `sites/turbine_envelope.csv` |
 | 20 | `20_scan_sweden.py` | screening of every large-river kilometre in Sweden (SWORD + HydroRIVERS, cached): below existing plants and new locations | `sites/scan_SE.csv`, `sites/scan_SE.geojson` |
+| 21 | `21_screen_all_plants.py` | screening of every plant in stage A (all countries run in step 06), no stage B needed; a ranking aid, misses sites (see its docstring) | `sites/screen_all_plants.csv` |
 
 For the usual case (stage B already in `auto/`) three commands are enough:
 
